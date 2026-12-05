@@ -78,6 +78,9 @@
 ---
 
 ## Authoritative Knowledge Guides & Long-Tail Resources
+- [GSTR-9A Meaning, Applicability & Filing Guide](https://www.taxoras.online/blog/gstr-9a-filing-meaning-applicability-status): Composition scheme GSTR-9A discontinuation status from FY 2019-20, annual GSTR-4 replacement, and legacy filing steps.
+- [Total TDS by Employer of PAN for Qtr Ending Meaning](https://www.taxoras.online/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning): Exact meaning of Income Tax CPC SMS alerts, cumulative TDS checks in Form 26AS/AIS, and TDS applicability thresholds.
+- [Best gst.gov.in Alternatives in India](https://www.taxoras.online/blog/gst-portal-alternatives-india-diy-vs-assisted-filing): Comparison of GST Offline Tool, TallyPrime, Zoho Books, GSP platforms, and Taxoras managed filing from ₹799/month.
 - [GSTR-2A vs GSTR-2B ITC Reconciliation Guide](https://www.taxoras.online/blog/gstr-2a-vs-2b-itc-reconciliation-guide): Statutory differences under Section 16(2)(aa), Rule 36(4), step-by-step invoice matching workflow, and DRC-01C notice avoidance.
 - [GST Notice Reply for DRC-01B & DRC-01C Guide](https://www.taxoras.online/blog/gst-notice-reply-drc-01b-drc-01c-guide): Online procedure to answer automated mismatch notices within 7 days, Part B reason codes, and GSTR-1 unblocking.
 - [GST Return Filing Charges in India Guide](https://www.taxoras.online/blog/gst-return-filing-charges-per-month-india): Transparent comparison of national market rates vs Taxoras flat retainers.
@@ -131,6 +134,12 @@
   A: GSTR-2A is a dynamic, continuously updating statement, while GSTR-2B is a static statement frozen on the 14th of each month. Under Section 16(2)(aa) of the CGST Act, Input Tax Credit (ITC) can only be legally claimed in GSTR-3B based on GSTR-2B.
 - **Q: How to reply to GST notice DRC-01B or DRC-01C?**
   A: Log in to gst.gov.in, navigate to Services > Returns > Return Compliance, open the reference number, and submit Part B within 7 calendar days selecting the appropriate statutory reason code or paying the differential tax via DRC-03. Taxoras provides assisted 24h notice reply support via WhatsApp (+91 88103 81949).
+- **Q: What is GSTR-9A and is it still applicable in 2026?**
+  A: Form GSTR-9A was the annual return for GST Composition Scheme dealers for FY 2017-18 and FY 2018-19. It has been discontinued from FY 2019-20 onwards and replaced by annual Form GSTR-4 (alongside quarterly CMP-08).
+- **Q: What does 'Total TDS by Employer of PAN for Qtr ending' SMS mean?**
+  A: It is a routine informational SMS from the Income Tax Department (CPC) confirming the quarterly and cumulative financial-year TDS deposited by your employer against your PAN. Verify it in Form 26AS/AIS on incometax.gov.in.
+- **Q: What are the best alternatives to gst.gov.in for filing GST returns in India?**
+  A: Businesses can use the free GST Returns Offline Tool, accounting software (TallyPrime, Zoho Books), enterprise GSPs (ClearTax, IRIS), or affordable assisted compliance retainers like Taxoras (starting at ₹799/month) which include GSTR-1, GSTR-3B, and 100% GSTR-2B matching.
 - **Q: How does 100% GSTR-2B reconciliation protect business profits?**
   A: Under Section 16(4) of the CGST Act, Input Tax Credit can only be claimed if the supplier has filed GSTR-1 and the invoice appears in the buyer's auto-drafted GSTR-2B. Matching invoices prevents DRC-01C demand notices and ensures you claim every rupee of legitimate tax credit.
 

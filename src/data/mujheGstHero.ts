@@ -3,9 +3,9 @@ import { ResourceArticle } from "@/types";
 export const mujheGstHero: ResourceArticle = {
   "id": "mujhe-gst-fill-karna-hai-guide-2025",
   "slug": "mujhe-gst-fill-karna-hai-online-guide-2025",
-  "title": "Mujhe GST Fill Karna Hai: Online GST Return Filing Process, Documents & Best Services in India 2025",
+  "title": "Mujhe GST Fill Karna Hai: Online GST Filing Process & Fees (2026)",
   "category": "GST Guides",
-  "summary": "Mujhe GST fill karna hai — complete 2025 guide for Indian businesses. Learn gst return kaise file kare step-by-step, GSTR-1 vs GSTR-3B, documents, fees, due dates, nil return, and how to choose best gst filing services for small business, startups, freelancers & ecommerce sellers.",
+  "summary": "Mujhe GST fill karna hai — complete 2026 guide for Indian businesses. Learn gst return kaise file kare step-by-step, GSTR-1 vs GSTR-3B, documents, fees (from ₹799/mo), due dates, nil return, and assisted filing for small businesses, startups & freelancers.",
   "readTime": "9 min read",
   "lastReviewed": "October 2026",
   "author": "Compliance Research Desk",

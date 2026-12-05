@@ -25,10 +25,12 @@ const POPULAR_KEYWORD_GROUPS: KeywordGroup[] = [
       { text: "Monthly GST Filing Retainers", link: "/pricing" },
       { text: "GST Filing for Small Business", link: "/services/gst-return-filing" },
       { text: "GST Registration Online ₹999", link: "/services/gst-registration" },
-      { text: "GSTR-2B Purchase Matching", link: "/services/gst-return-filing" },
+      { text: "GSTR-2B Purchase Matching", link: "/blog/gstr-2a-vs-2b-itc-reconciliation-guide" },
       { text: "GSTR-9 Annual Return Filing", link: "/services/gst-annual-return-gstr-9" },
+      { text: "GSTR-9A Meaning & Applicability", link: "/blog/gstr-9a-filing-meaning-applicability-status" },
       { text: "GST Nil Return Filing Services", link: "/services/gst-nil-return-filing" },
-      { text: "GST Notice Reply DRC-01B/C", link: "/services/gst-return-filing" }
+      { text: "GST Notice Reply DRC-01B/C", link: "/blog/gst-notice-reply-drc-01b-drc-01c-guide" },
+      { text: "Best gst.gov.in Alternatives", link: "/blog/gst-portal-alternatives-india-diy-vs-assisted-filing" }
     ]
   },
   {
@@ -45,6 +47,7 @@ const POPULAR_KEYWORD_GROUPS: KeywordGroup[] = [
       { text: "Section 194C Contractor TDS", link: "/services/form-26q-filing" },
       { text: "Section 194J Professional TDS", link: "/services/form-26q-filing" },
       { text: "TDS Correction Filing Services", link: "/services/tds-correction-filing" },
+      { text: "Total TDS by Employer of PAN Meaning", link: "/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning" },
       { text: "Section 234E Late Fee Solutions", link: "/blog/tds-return-filing-24q-26q-online" }
     ]
   },

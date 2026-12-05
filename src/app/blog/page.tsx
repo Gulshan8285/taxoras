@@ -43,6 +43,39 @@ interface ArticleItem {
 
 const BLOG_ARTICLES: ArticleItem[] = [
   {
+    title: "What is GSTR-9A? Applicability, Status Update & How to File Online (2026 Guide)",
+    slug: "/blog/gstr-9a-filing-meaning-applicability-status",
+    category: "GST Annual & Composition",
+    date: "December 2026",
+    readTime: "7 min read",
+    summary:
+      "Check GSTR-9A applicability, discontinuation status from FY 2019-20 onwards, GSTR-4 vs GSTR-9A difference, and step-by-step GST portal filing for legacy periods.",
+    badge: "Trending Query Guide",
+    featured: true,
+  },
+  {
+    title: "Total TDS by Employer of PAN for Qtr Ending: Exact Meaning & What to Do (2026)",
+    slug: "/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning",
+    category: "TDS & Income Tax",
+    date: "December 2026",
+    readTime: "6 min read",
+    summary:
+      "Received an Income Tax CPC SMS saying 'Total TDS by Employer of PAN for Qtr ending...'? Understand exact meaning, cumulative TDS, Form 26AS checks, and when TDS applies.",
+    badge: "CPC SMS Explainer",
+    featured: false,
+  },
+  {
+    title: "Best gst.gov.in Alternatives in India: DIY Software vs Assisted GST Filing (2026)",
+    slug: "/blog/gst-portal-alternatives-india-diy-vs-assisted-filing",
+    category: "GST Tools & Platforms",
+    date: "December 2026",
+    readTime: "7 min read",
+    summary:
+      "Compare the official GST Offline Tool, TallyPrime, Zoho Books, ClearTax, and Taxoras managed GST compliance starting at ₹799/month.",
+    badge: "Platform Comparison",
+    featured: false,
+  },
+  {
     title: "GSTR-2A vs GSTR-2B Difference: How to Reconcile ITC in GSTR-3B & Avoid DRC-01C Notices (2026 Guide)",
     slug: "/blog/gstr-2a-vs-2b-itc-reconciliation-guide",
     category: "GST & ITC Reconciliation",

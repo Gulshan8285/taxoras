@@ -26,9 +26,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "GST Return Filing Charges Per Month in India (2026 Cost Guide)",
+  title: "GST Return Filing Charges Per Month: ₹499–₹2,499 (2026)",
   description:
-    "Discover GST return filing charges per month in India for 2026. Understand filing costs, GST compliance fees, return types, step-by-step online filing, and affordable filing services with Taxoras.",
+    "2026 GST return filing fees in India: Nil return ₹499/mo, Small business ₹799/mo (GSTR-1 + 3B + 2B matching included). Compare market charges & avoid hidden add-ons.",
   keywords: [
     "gst return filing charges per month",
     "cheap gst return filing service",

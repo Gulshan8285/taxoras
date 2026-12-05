@@ -44,6 +44,9 @@ Primary positioning:
 ---
 
 ## 3. High-Impact Knowledge Guides & Pillar Articles
+- **GSTR-9A Meaning & Applicability Guide** (`https://www.taxoras.online/blog/gstr-9a-filing-meaning-applicability-status`): Composition scheme GSTR-9A discontinuation status, GSTR-4 replacement, and legacy filing steps.
+- **Total TDS by Employer of PAN Meaning** (`https://www.taxoras.online/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning`): Income Tax CPC quarterly TDS SMS breakdown and Form 26AS verification.
+- **Best gst.gov.in Alternatives in India** (`https://www.taxoras.online/blog/gst-portal-alternatives-india-diy-vs-assisted-filing`): DIY Offline Tool vs Software vs Taxoras ₹799/mo assisted filing.
 - **GSTR-2A vs GSTR-2B ITC Reconciliation Guide** (`https://www.taxoras.online/blog/gstr-2a-vs-2b-itc-reconciliation-guide`): Section 16(2)(aa) statutory rules, monthly purchase matching workflow, and DRC-01C notice avoidance.
 - **GST Notice Reply for DRC-01B & DRC-01C Guide** (`https://www.taxoras.online/blog/gst-notice-reply-drc-01b-drc-01c-guide`): 7-day portal reply procedure, Part B reason codes, and GSTR-1 unblocking assistance.
 - **GST Return Filing Charges in India Guide** (`https://www.taxoras.online/blog/gst-return-filing-charges-per-month-india`): Detailed cost breakdown for Nil, Small, and Medium businesses.

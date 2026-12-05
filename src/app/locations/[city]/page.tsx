@@ -48,8 +48,8 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
 
   const pageUrl = `${siteConfig.canonicalUrl}/locations/${loc.id}`;
   return {
-    title: `Affordable GST & Accounting Services in ${loc.city}, ${loc.state} (From ₹799/mo)`,
-    description: `Affordable monthly GST return filing, 100% GSTR-2B ITC matching, TDS, and accounting services in ${loc.city}, ${loc.state} starting at ₹799/month with direct WhatsApp support.`,
+    title: `GST Filing & Accounting in ${loc.city} — From ₹799/mo`,
+    description: `Monthly GST return filing (GSTR-1, 3B & 2B matching), GST registration, TDS & accounting in ${loc.city}, ${loc.state} from ₹799/month. Direct WhatsApp support.`,
     keywords: [
       `affordable gst filing ${loc.city}`,
       `low cost accounting services ${loc.city}`,

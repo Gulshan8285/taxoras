@@ -983,9 +983,9 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
   {
     "id": "gstr-9-annual-return-guide",
     "slug": "gstr-9-annual-return-filing-rules-reconciliation-guide",
-    "title": "GSTR-9 & GSTR-9C Annual Return Filing: Rules, Turnover Limits & Reconciliation (2026)",
+    "title": "GSTR-9, GSTR-9A & GSTR-9C Annual Return Filing Rules & Limits (2026)",
     "category": "GST Guides",
-    "summary": "Step-by-step master guide to filing Form GSTR-9 annual return and GSTR-9C reconciliation statement. Master turnover exemption limits, Table 8A vs GSTR-2A variances, DRC-03 tax payments, and late fee caps.",
+    "summary": "Step-by-step 2026 guide to Form GSTR-9, GSTR-9A (Composition applicability & discontinuation status), and GSTR-9C reconciliation. Turnover exemptions (₹2 Cr / ₹5 Cr), Table 8A matching & late fee caps.",
     "readTime": "10 min read",
     "lastReviewed": "October 2026",
     "author": "Direct & Indirect Tax Audit Desk",
@@ -1018,10 +1018,11 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
     "sections": [
       {
         "id": "who-must-file-gstr9",
-        "title": "1. Who is Mandated to File GSTR-9 & GSTR-9C?",
+        "title": "1. Who is Mandated to File GSTR-9, GSTR-9A & GSTR-9C?",
         "paragraphs": [
           "Form GSTR-9 is an annual return filed once for each financial year by all registered regular taxpayers. It consolidates monthly declarations made in GSTR-1 and GSTR-3B.",
-          "Exemptions by Turnover: Taxpayers whose aggregate annual turnover is up to ₹2 Crore are exempt from mandatory filing of GSTR-9. Taxpayers with aggregate turnover above ₹5 Crore must file both GSTR-9 and a self-certified reconciliation statement in Form GSTR-9C."
+          "GSTR-9A Applicability Update: Form GSTR-9A was previously prescribed for Composition Scheme dealers (FY 2017-18 & 2018-19 only), and has been discontinued from FY 2019-20 onwards — replaced by annual Form GSTR-4.",
+          "Exemptions by Turnover: Regular taxpayers whose aggregate annual turnover is up to ₹2 Crore are exempt from mandatory filing of GSTR-9. Taxpayers with aggregate turnover above ₹5 Crore must file both GSTR-9 and a self-certified reconciliation statement in Form GSTR-9C."
         ]
       },
       {

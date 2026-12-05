@@ -10,6 +10,9 @@ const KEY_LOCATION = `${BASE_URL}/${INDEXNOW_KEY}.txt`;
 
 // List of blog articles
 const BLOG_SLUGS = [
+  "gstr-9a-filing-meaning-applicability-status",
+  "total-tds-by-employer-of-pan-for-qtr-ending-meaning",
+  "gst-portal-alternatives-india-diy-vs-assisted-filing",
   "gstr-2a-vs-2b-itc-reconciliation-guide",
   "gst-notice-reply-drc-01b-drc-01c-guide",
   "gst-return-filing-charges-per-month-india",
