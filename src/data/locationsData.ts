@@ -919,13 +919,23 @@ export function getServiceLocation(citySlug: string, serviceSlug: string): Servi
     return undefined;
   }
 
+  const priceHintBySlug: Record<string, string> = {
+    "gst-return-filing": "starting at ₹799/month (includes GSTR-1, GSTR-3B & 100% GSTR-2B matching)",
+    "gst-registration": "at ₹999 fixed fee for proprietorships (govt fee ₹0)",
+    "daily-accounting": "starting at ₹1,499/month (Tally/Zoho ledgers, BRS & trial balance)",
+    "tds-return-filing": "starting at ₹999/quarter (Form 24Q, 26Q, Challan 281 & Form 16/16A)",
+    "income-tax-return": "starting at ₹699 (ITR-1 to ITR-4, Section 44AD/44ADA & AIS verification)",
+    "msme-udyam-registration": "at ₹499 assisted fee (govt portal fee ₹0, Section 43B(h) protection)",
+  };
+  const priceText = priceHintBySlug[svc.slug] || "with transparent fixed-fee pricing";
+
   return {
     citySlug: loc.id,
     serviceSlug: svc.slug,
-    title: `${svc.title} Services in ${loc.city}, ${loc.state}`,
-    headline: `Professional ${svc.title} for ${loc.city} Businesses & Startups`,
-    description: `Reliable, affordable ${(svc.shortTitle || svc.title).toLowerCase()} services for businesses in ${loc.city}. Timely compliance, document review, and dedicated CA desk at transparent pricing starting at ₹799/month.`,
-    localContext: `Serving enterprises, startups, MSMEs, traders, and professionals across ${loc.city} and ${loc.state}. We ensure 100% adherence to ${loc.statePortalReference.name} regulations and Central GST guidelines with remote digital onboarding.`,
+    title: `${svc.title} in ${loc.city}, ${loc.state}`,
+    headline: `${svc.title} in ${loc.city}: Transparent Assisted Compliance`,
+    description: `Affordable ${(svc.shortTitle || svc.title).toLowerCase()} for businesses and startups in ${loc.city}, ${loc.state} ${priceText}. Direct WhatsApp support.`,
+    localContext: `Serving enterprises, startups, MSMEs, traders, and professionals across ${loc.city} and ${loc.state}. Coordinated with ${loc.statePortalReference.name} workflows, official statutory portals, and 24–48h remote digital onboarding.`,
   };
 }
 

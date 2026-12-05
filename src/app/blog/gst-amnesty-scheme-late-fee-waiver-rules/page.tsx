@@ -22,9 +22,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "GST Amnesty Scheme & Late Fee Waiver Rules: Complete Eligibility & Relief Guide (2026)",
+  title: "GST Amnesty & Late Fee Waiver Rules (₹0–₹500 Cap, 2026)",
   description:
-    "Complete breakdown of the GST Amnesty Scheme and late fee waiver rules in India. Learn maximum capped late fees for GSTR-3B, GSTR-4, GSTR-9, revocation of cancelled GSTINs, and how to file pending back-returns.",
+    "2026 GST Amnesty & late fee waiver rules: check capped late fees for GSTR-3B, GSTR-4 & GSTR-9, cancelled GSTIN revocation, and pending return filing support.",
   keywords: [
     "gst amnesty scheme 2026",
     "gst late fee waiver rules",

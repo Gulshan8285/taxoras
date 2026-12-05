@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${siteConfig.canonicalUrl}/locations`,
   },
-  title: "Pan-India GST & Tax Compliance Locations (28 States & 8 UTs)",
-  description: "Explore Taxoras accounting, GST return filing, and tax compliance coverage across all 28 Indian States & 8 Union Territories. Fast digital onboarding and nationwide CA review.",
+  title: "Pan-India GST, TDS & Accounting (From ₹799/mo)",
+  description: "Explore Taxoras GST return filing (from ₹799/mo), TDS Form 24Q/26Q (₹999/qtr), ITR, and bookkeeping across all 28 Indian States & 8 UTs with direct WhatsApp support.",
   keywords: [
     "GST filing Delhi",
     "GST services Mumbai",
@@ -177,7 +177,7 @@ export default function LocationsIndexPage() {
                     </div>
 
                     <div className="pt-4 border-t border-surface-border space-y-2">
-                      <div className="flex items-center justify-between text-xs">
+                      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs">
                         <Link
                           href={`/locations/${loc.id}/gst-return-filing`}
                           className="text-amber-400 hover:text-amber-300 font-semibold"
@@ -189,14 +189,28 @@ export default function LocationsIndexPage() {
                           href={`/locations/${loc.id}/gst-registration`}
                           className="text-amber-400 hover:text-amber-300 font-semibold"
                         >
-                          GST Registration
+                          GST Reg
+                        </Link>
+                        <span className="text-slate-400">•</span>
+                        <Link
+                          href={`/locations/${loc.id}/tds-return-filing`}
+                          className="text-amber-400 hover:text-amber-300 font-semibold"
+                        >
+                          TDS
+                        </Link>
+                        <span className="text-slate-400">•</span>
+                        <Link
+                          href={`/locations/${loc.id}/daily-accounting`}
+                          className="text-amber-400 hover:text-amber-300 font-semibold"
+                        >
+                          Accounting
                         </Link>
                         <span className="text-slate-300">•</span>
                         <Link
                           href={`/locations/${loc.id}`}
                           className="text-brand-blue hover:underline font-bold inline-flex items-center gap-0.5"
                         >
-                          <span>Explore</span>
+                          <span>Hub</span>
                           <ArrowRight className="w-3 h-3" />
                         </Link>
                       </div>
@@ -213,7 +227,7 @@ export default function LocationsIndexPage() {
               Featured Service & Regional Landing Desks
             </h2>
             <p className="text-xs text-text-muted mb-6">
-              In-depth compliance desks with state tax department references, local FAQs, and dedicated CA support
+              In-depth compliance desks with state tax department references, local FAQs, and dedicated specialist support
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">

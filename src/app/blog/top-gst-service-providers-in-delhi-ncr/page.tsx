@@ -25,9 +25,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Top 10 Best GST Service Providers in Delhi NCR: 2026 Review & Pricing",
+  title: "Best GST Consultants in Delhi NCR (From ₹799/mo, 2026)",
   description:
-    "Authoritative 2026 comparison of the top GST service providers and consultants in Delhi NCR (Delhi, Noida, Gurgaon, Faridabad). Compare published pricing, cross-border NCR filing, and GSTR-2B matching.",
+    "Compare the top 10 GST service providers across Delhi, Noida & Gurgaon (2026). Monthly GST retainers from ₹799/mo, 100% GSTR-2B matching & direct WhatsApp support.",
   keywords: [
     "top 10 gst service providers in delhi",
     "best gst consultant in delhi ncr",

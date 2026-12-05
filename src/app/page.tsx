@@ -17,8 +17,11 @@ import { PopularKeywordsSection } from "@/components/home/PopularKeywordsSection
 import { mainFaqs } from "@/data/faqsData";
 
 export const metadata: Metadata = {
-  title: `${siteConfig.businessName} | ${siteConfig.positioning}`,
-  description: siteConfig.description,
+  title: {
+    absolute: "Online GST, TDS & ITR Filing India (From ₹799/mo) | Taxoras",
+  },
+  description:
+    "Affordable GST return filing (from ₹799/mo with 100% GSTR-2B matching), GST registration (₹999), TDS Form 24Q/26Q (₹999/qtr), ITR & bookkeeping across India. Direct WhatsApp support.",
   keywords: [
     "GST Return Filing Services",
     "GST Return Filing Online India",

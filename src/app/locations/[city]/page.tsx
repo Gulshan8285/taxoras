@@ -481,11 +481,11 @@ async function CityDetailContent({ params }: CityPageProps) {
                         <td className="py-3.5 px-3 text-slate-300">Manual Sampling Only</td>
                       </tr>
                       <tr className="hover:bg-[#1E1510]/50">
-                        <td className="py-3.5 px-3 font-medium text-white">Human CA Review &amp; Oversight</td>
-                        <td className="py-3.5 px-3 font-bold text-white bg-amber-950/30">100% CA Oversight</td>
-                        <td className="py-3.5 px-3 text-slate-400">Automated Bot Only</td>
-                        <td className="py-3.5 px-3 text-slate-400">Junior Support Clerks</td>
-                        <td className="py-3.5 px-3 text-rose-400">No Qualified Review</td>
+                        <td className="py-3.5 px-3 font-medium text-white">Specialist Review &amp; Verification</td>
+                        <td className="py-3.5 px-3 font-bold text-white bg-amber-950/30">Dedicated Compliance Specialist</td>
+                        <td className="py-3.5 px-3 text-slate-400">Automated Self-Serve</td>
+                        <td className="py-3.5 px-3 text-slate-400">Ticket Queue Clerks</td>
+                        <td className="py-3.5 px-3 text-rose-400">Minimal Verification</td>
                         <td className="py-3.5 px-3 text-slate-300">Yes (Requires Visits)</td>
                       </tr>
                       <tr className="hover:bg-[#1E1510]/50">
@@ -497,11 +497,11 @@ async function CityDetailContent({ params }: CityPageProps) {
                         <td className="py-3.5 px-3 text-slate-300">Office Meetings Only</td>
                       </tr>
                       <tr className="hover:bg-[#1E1510]/50">
-                        <td className="py-3.5 px-3 font-medium text-white">Statutory Penalty Guarantee</td>
-                        <td className="py-3.5 px-3 font-bold text-amber-300 bg-amber-950/30 rounded-b-lg">₹0 Penalty Track Record</td>
-                        <td className="py-3.5 px-3 text-slate-400">No Liability</td>
-                        <td className="py-3.5 px-3 text-slate-400">No Liability</td>
-                        <td className="py-3.5 px-3 text-rose-400">High Risk of Notices</td>
+                        <td className="py-3.5 px-3 font-medium text-white">Deadline Tracking &amp; Reminders</td>
+                        <td className="py-3.5 px-3 font-bold text-amber-300 bg-amber-950/30 rounded-b-lg">Proactive 3–5 Day Advance Prep</td>
+                        <td className="py-3.5 px-3 text-slate-400">Automated Alerts Only</td>
+                        <td className="py-3.5 px-3 text-slate-400">Standard Queue</td>
+                        <td className="py-3.5 px-3 text-rose-400">High Risk of Delays</td>
                         <td className="py-3.5 px-3 text-slate-300">Informal</td>
                       </tr>
                     </tbody>

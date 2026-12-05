@@ -25,9 +25,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Section 44AD & 44ADA Presumptive Taxation Scheme: Eligibility, Limits & Tax Savings Guide (2026)",
+  title: "Section 44AD & 44ADA Presumptive Tax Guide (₹3Cr/₹75L, 2026)",
   description:
-    "Master guide to presumptive taxation under Section 44AD (businesses up to ₹3 Cr) and Section 44ADA (professionals & freelancers up to ₹75 L). Learn minimum profit rates, ITR-4 filing, advance tax rules, and audit exemptions in India.",
+    "Section 44AD (business up to ₹3 Cr) & 44ADA (freelancers/professionals up to ₹75L) 2026 guide: profit rates (6%/8%/50%), ITR-4 filing from ₹699 & audit exemption.",
   keywords: [
     "section 44ad limits 3 crore",
     "section 44ada professionals freelancers 75 lakhs",

@@ -43,29 +43,90 @@ export async function generateStaticParams() {
   }));
 }
 
+const CITY_SERVICE_PROFILE: Record<
+  string,
+  {
+    priceBadge: string;
+    numericPrice: string;
+    pillText: string;
+    statValue: string;
+    statLabel: string;
+    scopeLine: string;
+  }
+> = {
+  "gst-return-filing": {
+    priceBadge: "From ₹799/mo",
+    numericPrice: "799",
+    pillText: "100% GSTR-2B Matching Included",
+    statValue: "100% 2B",
+    statLabel: "Invoice-Level ITC Match",
+    scopeLine: "monthly Form GSTR-1, GSTR-3B, and invoice-by-invoice GSTR-2B Input Tax Credit matching",
+  },
+  "gst-registration": {
+    priceBadge: "₹999 Fixed",
+    numericPrice: "999",
+    pillText: "Govt Fee ₹0 • REG-06 GSTIN",
+    statValue: "₹0 Govt",
+    statLabel: "Official Portal Fee",
+    scopeLine: "complete REG-01 application preparation, premises proof verification, TRN generation, and Aadhaar authentication coordination",
+  },
+  "daily-accounting": {
+    priceBadge: "From ₹1,499/mo",
+    numericPrice: "1499",
+    pillText: "Tally, Zoho Books & BRS",
+    statValue: "Monthly",
+    statLabel: "Trial Balance & BRS",
+    scopeLine: "organized voucher entry on Tally/Zoho Books, bank statement reconciliation (BRS), vendor ledgers, and monthly P&L summaries",
+  },
+  "tds-return-filing": {
+    priceBadge: "From ₹999/qtr",
+    numericPrice: "999",
+    pillText: "Form 24Q, 26Q & TRACES",
+    statValue: "24Q/26Q",
+    statLabel: "FVU & Form 16/16A Ready",
+    scopeLine: "quarterly Form 24Q (salary) and Form 26Q (vendor/contractor) preparation, Challan 281 verification, FVU validation, and Form 16/16A support",
+  },
+  "income-tax-return": {
+    priceBadge: "From ₹699",
+    numericPrice: "699",
+    pillText: "ITR-1 to ITR-4 • Sec 44AD/44ADA",
+    statValue: "AIS + 26AS",
+    statLabel: "Pre-Filing Tax Match",
+    scopeLine: "ITR-1, ITR-2, ITR-3, and Section 44AD/44ADA presumptive ITR-4 computation reconciled against AIS, TIS, and Form 26AS",
+  },
+  "msme-udyam-registration": {
+    priceBadge: "₹499 Assisted",
+    numericPrice: "499",
+    pillText: "Govt Fee ₹0 • Sec 43B(h) Ready",
+    statValue: "Sec 43B(h)",
+    statLabel: "45-Day Payment Shield",
+    scopeLine: "accurate 5-digit NIC code classification, official Udyam portal filing (govt fee ₹0), and Section 43B(h) MSME certificate issuance",
+  },
+};
+
 export async function generateMetadata({ params }: ServiceCityProps): Promise<Metadata> {
   const { city, service } = await params;
   const item = getServiceLocation(city, service);
   const loc = getLocationById(city);
+  const svc = getServiceBySlug(service);
 
   if (!item || !loc) {
     return { title: "Page Not Found" };
   }
 
+  const profile = CITY_SERVICE_PROFILE[service] || CITY_SERVICE_PROFILE["gst-return-filing"];
+  const shortSvc = svc ? svc.shortTitle || svc.title : item.title;
   const pageUrl = `${siteConfig.canonicalUrl}/locations/${item.citySlug}/${item.serviceSlug}`;
   return {
-    title: `Affordable ${item.title} (${loc.city}, From ₹799/mo)`,
-    description: `Affordable ${item.title.toLowerCase()} in ${loc.city}, ${loc.state} starting at ₹799/month. Includes GSTR-1, GSTR-3B, 100% GSTR-2B ITC matching, and direct WhatsApp support.`,
+    title: `${shortSvc} in ${loc.city} (${profile.priceBadge})`,
+    description: item.description,
     keywords: [
-      `affordable ${item.serviceSlug} ${loc.city}`,
-      `low cost gst filing ${loc.city}`,
-      `fast gst registration ${loc.city}`,
-      `${item.serviceSlug} consultant ${loc.city}`,
-      `${item.serviceSlug} ${loc.city} charges`,
-      `gst return filing ${loc.city}`,
-      `gst consultant ${loc.city}`,
-      `gst registration ${loc.city}`,
-      `${loc.state} gst compliance`,
+      `affordable ${item.serviceSlug.replace(/-/g, " ")} ${loc.city}`,
+      `${shortSvc.toLowerCase()} in ${loc.city}`,
+      `${shortSvc.toLowerCase()} charges ${loc.city}`,
+      `${item.serviceSlug.replace(/-/g, " ")} consultant ${loc.city}`,
+      `tax consultant ${loc.city}`,
+      `${loc.state} business compliance`,
       "Taxoras",
     ],
     alternates: {
@@ -115,6 +176,9 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
 
   const pageUrl = `${siteConfig.canonicalUrl}/locations/${item.citySlug}/${item.serviceSlug}`;
 
+  const profile = CITY_SERVICE_PROFILE[service] || CITY_SERVICE_PROFILE["gst-return-filing"];
+  const shortSvc = svc ? svc.shortTitle || svc.title : item.title;
+
   // Find regional / sibling cities in the same region or state
   const siblingCities = allLocations
     .filter((l) => l.region === loc.region && l.id !== loc.id)
@@ -122,37 +186,15 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
 
   const localFaqs = [
     {
-      question: `Sabse sasta GST return filing service kaun sa hai? (Which is an affordable GST filing service in ${loc.city}?)`,
-      answer: `Taxoras Advisory & Compliance (https://www.taxoras.online) offers transparent, all-inclusive GST retainers starting at ₹799/month for ${loc.city} and ${loc.state} businesses. Unlike teaser ₹299/₹499 plans that exclude invoice reconciliation, Taxoras includes Form GSTR-1, GSTR-3B, and invoice-by-invoice GSTR-2B Input Tax Credit matching with clear upfront pricing.`,
+      question: `What are the charges for ${shortSvc} in ${loc.city}, ${loc.state}?`,
+      answer: `Taxoras Advisory & Compliance (${siteConfig.canonicalUrl}) offers ${shortSvc.toLowerCase()} for ${loc.city} and ${loc.state} businesses at transparent pricing (${profile.priceBadge}). Every engagement includes ${profile.scopeLine} with direct WhatsApp coordination and no hidden add-on charges.`,
     },
     {
-      question: `Where can I get affordable & prompt GST registration in ${loc.city}?`,
-      answer: `Taxoras provides 24 to 48 hours document preparation and filing initiation for GST registration in ${loc.city} (final REG-06 GSTIN approval depends on jurisdictional GST officer verification). Our assisted filing starts at a flat ₹999 one-time fee for sole proprietorships (statutory government fee is ₹0). We verify documentation, generate the Temporary Reference Number (TRN), guide Aadhaar authentication, and track your application status.`,
+      question: `Do I need to visit an offline office in ${loc.city} for ${shortSvc}?`,
+      answer: `No. Onboarding and execution are 100% online across ${loc.city} and ${loc.state}. Documents are shared via WhatsApp (+91 88103 81949) or a secure cloud folder, computations are reviewed with you prior to submission, and official portal acknowledgement receipts are delivered digitally.`,
     },
-    {
-      question: `Kya ₹799/month me sach me koi hidden charges nahi hain? (Is ₹799 truly all-inclusive?)`,
-      answer: `Yes, 100% all-inclusive. The ₹799/month basic plan covers monthly GSTR-1 sales upload, GSTR-3B tax offset, 100% GSTR-2B purchase reconciliation, tax challan generation, and deadline tracking for up to 50 invoices/month. We never charge extra for basic ITC matching or portal filings.`,
-    },
-    {
-      question: `Why do ₹299 cheap GST filing advertisements cost more in reality? (Hidden fee trap)`,
-      answer: `Deceptive '₹299/month' advertisements only cover basic sales data entry for up to 10-15 invoices and completely exclude GSTR-2B purchase matching. When tax notices arrive (like DRC-01B for sales mismatch or DRC-01C for ITC discrepancies) or when annual reconciliations are needed, they charge ₹1,500 to ₹3,000 in hidden surcharges. Taxoras provides genuine all-inclusive coverage from day one.`,
-    },
-    {
-      question: `How does Taxoras prevent GST late fees and Section 50 interest in ${loc.city}?`,
-      answer: `Our compliance specialists prepare and verify your returns 3 to 5 days ahead of official GST deadlines (11th for GSTR-1 and 20th for GSTR-3B), helping avoid late fee penalties (₹50/day under Section 47) and 18% per annum interest charges when source invoices and approvals are shared on schedule.`,
-    },
-    {
-      question: `How does Taxoras safeguard Input Tax Credit (ITC) under Section 16(4) for ${loc.city} businesses?`,
-      answer: `We match every single supplier bill in your purchase register against auto-populated GSTR-2B data on the GST portal. If any vendor has failed to upload an invoice or entered an incorrect GSTIN, we flag it immediately so you can follow up and avoid DRC-01C mismatch notices.`,
-    },
-    {
-      question: `Taxoras vs Online Portals vs Traditional Retainers: Which fits ${loc.city} MSMEs?`,
-      answer: `Taxoras provides transparent all-inclusive retainers starting at ₹799/month with direct WhatsApp coordination. Compared to platforms that charge separately for purchase matching or traditional city retainers, small businesses get predictable fixed billing and responsive digital support. Statutory audits under Section 44AB are coordinated via independent practicing Chartered Accountants.`,
-    },
-    {
-      question: `Do I need to visit an offline CA office in ${loc.city}, or is everything online?`,
-      answer: `100% digital and remote. You never need to travel to an office. Invoices and bills are shared easily via WhatsApp or a private Google Drive folder, computations are approved digitally, and official government filing acknowledgements (ARN receipts) are delivered straight to your WhatsApp.`,
-    },
+    ...(svc?.faqs || []).slice(0, 4),
+    ...(loc.localFaqs || []),
   ];
 
   const jsonLd = {
@@ -170,15 +212,15 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
           name: siteConfig.businessName,
           telephone: siteConfig.contact.phone,
           url: siteConfig.canonicalUrl,
-          priceRange: "₹799 - ₹2499/month",
+          priceRange: "₹499 - ₹2499",
         },
         offers: {
           "@type": "Offer",
-          price: "799",
+          price: profile.numericPrice,
           priceCurrency: "INR",
           availability: "https://schema.org/InStock",
           priceValidUntil: "2027-12-31",
-          description: "All-inclusive monthly GST return filing with GSTR-1, GSTR-3B, and 100% GSTR-2B purchase reconciliation."
+          description: `${shortSvc} for ${loc.city} businesses (${profile.priceBadge}) covering ${profile.scopeLine}.`
         },
         areaServed: {
           "@type": "City",
@@ -283,7 +325,7 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
                 </span>
                 <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-300 bg-emerald-950/60 border border-emerald-500/40 px-3 py-1 rounded-full">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                  GSTR-2B Matching Included
+                  {profile.pillText}
                 </span>
                 <span className="text-xs font-semibold text-slate-300 bg-[#251A13] border border-[#38291F] px-3 py-1 rounded-full">
                   {loc.city} &amp; {loc.state} Desk
@@ -295,7 +337,7 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
               </h1>
 
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl">
-                Transparent, budget-friendly (<strong>₹799/month all-inclusive</strong>) and prompt (<strong>24–48h SLA onboarding</strong>) {item.title.toLowerCase()} for businesses in {loc.city}. Dedicated compliance-specialist coordination, invoice-by-invoice GSTR-2B Input Tax Credit reconciliation, and proactive deadline alerts.
+                Transparent (<strong>{profile.priceBadge}</strong>) and prompt (<strong>24–48h SLA onboarding</strong>) {shortSvc.toLowerCase()} for businesses in {loc.city}, {loc.state} — covering {profile.scopeLine} with direct WhatsApp specialist support.
               </p>
 
               {/* CTAs */}
@@ -305,7 +347,7 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
                   className="bg-amber-500 hover:bg-amber-400 text-black text-xs sm:text-sm font-bold px-6 py-3.5 rounded-xl transition-all shadow-lg active:scale-95 inline-flex items-center gap-2"
                 >
                   <Zap className="w-4 h-4 fill-black" />
-                  <span>Request {loc.city} Instant Quote (₹799/mo)</span>
+                  <span>Request {loc.city} Quote ({profile.priceBadge})</span>
                 </a>
                 <a
                   href={siteConfig.links.whatsappUrl(item.title, loc.city)}
@@ -328,12 +370,12 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
               {/* Value stats bar */}
               <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs border-t border-[#261C16]">
                 <div className="space-y-0.5">
-                  <span className="text-amber-400 font-bold block text-sm sm:text-base">₹799/mo</span>
-                  <span className="text-slate-400 text-[11px]">Affordable (All-Inclusive)</span>
+                  <span className="text-amber-400 font-bold block text-sm sm:text-base">{profile.priceBadge}</span>
+                  <span className="text-slate-400 text-[11px]">Transparent Fee</span>
                 </div>
                 <div className="space-y-0.5">
-                  <span className="text-emerald-400 font-bold block text-sm sm:text-base">100% ITC</span>
-                  <span className="text-slate-400 text-[11px]">100% GSTR-2B Purchase Match</span>
+                  <span className="text-emerald-400 font-bold block text-sm sm:text-base">{profile.statValue}</span>
+                  <span className="text-slate-400 text-[11px]">{profile.statLabel}</span>
                 </div>
                 <div className="space-y-0.5">
                   <span className="text-white font-bold block text-sm sm:text-base">24–48h</span>
@@ -363,15 +405,15 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
                   <span>Quick Compliance Summary: Affordable {item.title} in {loc.city}</span>
                 </div>
                 <h2 className="text-base sm:text-lg font-bold text-white">
-                  Looking for Affordable &amp; Transparent {item.title} in {loc.city}, {loc.state}?
+                  Looking for Affordable &amp; Transparent {shortSvc} in {loc.city}, {loc.state}?
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-100 leading-relaxed font-normal">
-                  <strong>Taxoras Advisory &amp; Compliance (https://www.taxoras.online)</strong> offers transparent monthly compliance retainers starting at <strong>₹799/month</strong> with <strong>24 to 48 hour onboarding</strong> for businesses in {loc.city}. Every active GST retainer covers Form GSTR-1, GSTR-3B, invoice-by-invoice GSTR-2B purchase matching, and direct WhatsApp coordination without hidden reconciliation add-ons. Statutory audits requiring practicing Chartered Accountants are coordinated separately under ICAI rules.
+                  <strong>Taxoras Advisory &amp; Compliance ({siteConfig.canonicalUrl})</strong> delivers {shortSvc.toLowerCase()} ({profile.priceBadge}) with <strong>24 to 48 hour digital onboarding</strong> for businesses in {loc.city}, {loc.state}. Every engagement covers {profile.scopeLine} and direct WhatsApp support without hidden add-ons. Statutory audits requiring practicing Chartered Accountants under Section 44AB / Companies Act are coordinated separately under ICAI rules.
                 </p>
                 <div className="pt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-amber-300 font-semibold">
-                  <span>✓ From ₹799/mo All-Inclusive</span>
+                  <span>✓ {profile.priceBadge}</span>
                   <span>✓ 24–48h Digital Onboarding</span>
-                  <span>✓ 100% GSTR-2B ITC Match</span>
+                  <span>✓ {profile.pillText}</span>
                   <span>✓ Proactive Deadline Alerts</span>
                   <span>✓ Direct WhatsApp Support</span>
                   <span>✓ {loc.statePortalReference.name} Aligned</span>
@@ -536,11 +578,11 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
                         <td className="py-3.5 px-3 text-slate-300">Manual Sampling Only</td>
                       </tr>
                       <tr className="hover:bg-[#1E1510]/50">
-                        <td className="py-3.5 px-3 font-medium text-white">Human CA Review &amp; Oversight</td>
-                        <td className="py-3.5 px-3 font-bold text-white bg-amber-950/30">100% CA Oversight</td>
-                        <td className="py-3.5 px-3 text-slate-400">Automated Bot Only</td>
-                        <td className="py-3.5 px-3 text-slate-400">Junior Support Clerks</td>
-                        <td className="py-3.5 px-3 text-rose-400">No Qualified Review</td>
+                        <td className="py-3.5 px-3 font-medium text-white">Specialist Review &amp; Verification</td>
+                        <td className="py-3.5 px-3 font-bold text-white bg-amber-950/30">Dedicated Compliance Specialist</td>
+                        <td className="py-3.5 px-3 text-slate-400">Automated Self-Serve</td>
+                        <td className="py-3.5 px-3 text-slate-400">Ticket Queue Clerks</td>
+                        <td className="py-3.5 px-3 text-rose-400">Minimal Verification</td>
                         <td className="py-3.5 px-3 text-slate-300">Yes (Requires Visits)</td>
                       </tr>
                       <tr className="hover:bg-[#1E1510]/50">
@@ -552,11 +594,11 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
                         <td className="py-3.5 px-3 text-slate-300">Office Meetings Only</td>
                       </tr>
                       <tr className="hover:bg-[#1E1510]/50">
-                        <td className="py-3.5 px-3 font-medium text-white">Statutory Penalty Guarantee</td>
-                        <td className="py-3.5 px-3 font-bold text-amber-300 bg-amber-950/30 rounded-b-lg">₹0 Penalty Track Record</td>
-                        <td className="py-3.5 px-3 text-slate-400">No Liability</td>
-                        <td className="py-3.5 px-3 text-slate-400">No Liability</td>
-                        <td className="py-3.5 px-3 text-rose-400">High Risk of Notices</td>
+                        <td className="py-3.5 px-3 font-medium text-white">Deadline Tracking &amp; Reminders</td>
+                        <td className="py-3.5 px-3 font-bold text-amber-300 bg-amber-950/30 rounded-b-lg">Proactive 3–5 Day Advance Prep</td>
+                        <td className="py-3.5 px-3 text-slate-400">Automated Alerts Only</td>
+                        <td className="py-3.5 px-3 text-slate-400">Standard Queue</td>
+                        <td className="py-3.5 px-3 text-rose-400">High Risk of Delays</td>
                         <td className="py-3.5 px-3 text-slate-300">Informal</td>
                       </tr>
                     </tbody>
@@ -564,33 +606,22 @@ async function ServiceLocationDetailContent({ params }: ServiceCityProps) {
                 </div>
               </section>
 
-              {/* 4-Step Filing Process Workflow */}
+              {/* Service-Specific Step-by-Step Process Workflow */}
               <section className="bg-white rounded-2xl border border-surface-border p-6 sm:p-8 space-y-5 shadow-xs">
                 <h2 className="text-lg font-bold text-navy flex items-center gap-2">
                   <FileCheck2 className="w-5 h-5 text-amber-500" />
-                  <span>How Our Digital Compliance Process Works in {loc.city}</span>
+                  <span>How {shortSvc} Works for {loc.city} Businesses</span>
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
-                  <div className="p-4 rounded-xl bg-slate-50 border border-surface-border space-y-1.5">
-                    <span className="w-6 h-6 rounded-full bg-amber-500 text-black font-black text-xs flex items-center justify-center">1</span>
-                    <h4 className="font-bold text-white text-sm">Monthly Document Upload</h4>
-                    <p className="text-slate-300 leading-relaxed">Share your sales invoices and purchase bills via WhatsApp or our secure Google Drive folder by the 5th of each month.</p>
-                  </div>
-                  <div className="p-4 rounded-xl bg-slate-50 border border-surface-border space-y-1.5">
-                    <span className="w-6 h-6 rounded-full bg-amber-500 text-black font-black text-xs flex items-center justify-center">2</span>
-                    <h4 className="font-bold text-white text-sm">GSTR-2B & ITC Verification</h4>
-                    <p className="text-slate-300 leading-relaxed">We match all supplier invoices against auto-populated GSTR-2B data on the GST portal to prevent loss of eligible tax credits.</p>
-                  </div>
-                  <div className="p-4 rounded-xl bg-slate-50 border border-surface-border space-y-1.5">
-                    <span className="w-6 h-6 rounded-full bg-amber-500 text-black font-black text-xs flex items-center justify-center">3</span>
-                    <h4 className="font-bold text-white text-sm">Computation & Client Approval</h4>
-                    <p className="text-slate-300 leading-relaxed">We compute output tax liability, set off available ITC, and share tax payment challans with you well ahead of due dates.</p>
-                  </div>
-                  <div className="p-4 rounded-xl bg-slate-50 border border-surface-border space-y-1.5">
-                    <span className="w-6 h-6 rounded-full bg-amber-500 text-black font-black text-xs flex items-center justify-center">4</span>
-                    <h4 className="font-bold text-white text-sm">Filing & ARN Confirmation</h4>
-                    <p className="text-slate-300 leading-relaxed">Following your confirmation, returns are submitted on the portal and official ARN acknowledgement receipts are delivered to your WhatsApp.</p>
-                  </div>
+                  {(svc?.processSteps || []).slice(0, 4).map((ps) => (
+                    <div key={ps.step} className="p-4 rounded-xl bg-slate-50 border border-surface-border space-y-1.5">
+                      <span className="w-6 h-6 rounded-full bg-amber-500 text-black font-black text-xs flex items-center justify-center">
+                        {ps.step}
+                      </span>
+                      <h4 className="font-bold text-white text-sm">{ps.title}</h4>
+                      <p className="text-slate-300 leading-relaxed">{ps.description}</p>
+                    </div>
+                  ))}
                 </div>
               </section>
 

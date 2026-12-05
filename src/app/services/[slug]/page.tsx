@@ -38,6 +38,27 @@ export async function generateStaticParams() {
   }));
 }
 
+const SERVICE_PRICE_MAP: Record<string, { label: string; numeric: string }> = {
+  "gst-registration": { label: "₹999 Fixed", numeric: "999" },
+  "gst-return-filing": { label: "From ₹799/mo", numeric: "799" },
+  "tds-return-filing": { label: "From ₹999/qtr", numeric: "999" },
+  "tds-payment": { label: "From ₹499", numeric: "499" },
+  "daily-accounting": { label: "From ₹1,499/mo", numeric: "1499" },
+  "msme-udyam-registration": { label: "₹499 Assisted", numeric: "499" },
+  "bank-reconciliation": { label: "From ₹999/mo", numeric: "999" },
+  "debtors-creditors-reconciliation": { label: "From ₹999/mo", numeric: "999" },
+  "balance-sheet": { label: "From ₹2,999", numeric: "2999" },
+  "income-tax-return": { label: "From ₹699", numeric: "699" },
+  "gstr-1-filing": { label: "From ₹499/mo", numeric: "499" },
+  "gstr-3b-filing": { label: "From ₹499/mo", numeric: "499" },
+  "form-24q-filing": { label: "From ₹999/qtr", numeric: "999" },
+  "form-26q-filing": { label: "From ₹999/qtr", numeric: "999" },
+  "bookkeeping-services": { label: "From ₹1,499/mo", numeric: "1499" },
+  "gst-annual-return-gstr-9": { label: "From ₹1,999", numeric: "1999" },
+  "gst-nil-return-filing": { label: "₹499/mo", numeric: "499" },
+  "tds-correction-filing": { label: "From ₹999", numeric: "999" },
+};
+
 export async function generateMetadata({ params }: ServicePageProps): Promise<Metadata> {
   const { slug } = await params;
   const service = getServiceBySlug(slug);
@@ -48,6 +69,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
     };
   }
 
+  const priceInfo = SERVICE_PRICE_MAP[slug] || { label: "From ₹799", numeric: "799" };
   const seoData = SERVICE_SEO_MAP[slug];
   const combinedKeywords = Array.from(
     new Set([
@@ -64,8 +86,8 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   );
 
   return {
-    title: `${service.title} in India — Affordable Assisted Compliance`,
-    description: service.shortDescription,
+    title: `${service.title} Online India (${priceInfo.label})`,
+    description: `${service.title} (${priceInfo.label}): ${service.shortDescription} Direct WhatsApp support across India.`,
     keywords: combinedKeywords,
     alternates: {
       canonical: `${siteConfig.canonicalUrl}/services/${service.slug}`,
@@ -122,6 +144,7 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
     tailoredWhatsAppCta = "Stop Paying High Accounting Fees – Talk to Taxoras";
   }
 
+  const priceInfo = SERVICE_PRICE_MAP[service.slug] || { label: "From ₹799", numeric: "799" };
   const serviceUrl = `${siteConfig.canonicalUrl}/services/${service.slug}`;
   const schemaGraph: Record<string, unknown>[] = [
     {
@@ -130,6 +153,13 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
       "name": service.title,
       "url": serviceUrl,
       "description": service.shortDescription,
+      "offers": {
+        "@type": "Offer",
+        "price": priceInfo.numeric,
+        "priceCurrency": "INR",
+        "availability": "https://schema.org/InStock",
+        "url": serviceUrl
+      },
       "provider": {
         "@type": "AccountingService",
         "@id": `${siteConfig.canonicalUrl}/#organization`,
@@ -516,6 +546,53 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
                   )}
                 </section>
               )}
+
+              {/* 8C. Regional City Hubs Internal Linking Mesh */}
+              <section className="bg-white rounded-2xl border border-surface-border p-6 sm:p-8 shadow-xs space-y-4">
+                <h3 className="text-base sm:text-lg font-bold text-navy">
+                  {service.title} Across Major Indian Cities
+                </h3>
+                <p className="text-xs text-text-muted leading-relaxed">
+                  100% online onboarding and state-aligned support ({priceInfo.label}) across India&apos;s commercial hubs:
+                </p>
+                <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2 text-xs">
+                  {[
+                    { id: "delhi", name: "Delhi NCR" },
+                    { id: "mumbai", name: "Mumbai" },
+                    { id: "bengaluru", name: "Bengaluru" },
+                    { id: "noida", name: "Noida" },
+                    { id: "gurugram", name: "Gurugram" },
+                    { id: "hyderabad", name: "Hyderabad" },
+                    { id: "pune", name: "Pune" },
+                    { id: "ahmedabad", name: "Ahmedabad" },
+                    { id: "jaipur", name: "Jaipur" },
+                    { id: "lucknow", name: "Lucknow" },
+                    { id: "chennai", name: "Chennai" },
+                    { id: "kolkata", name: "Kolkata" },
+                  ].map((c) => {
+                    const mappedCitySvc = [
+                      "gst-return-filing",
+                      "gst-registration",
+                      "daily-accounting",
+                      "tds-return-filing",
+                      "income-tax-return",
+                      "msme-udyam-registration",
+                    ].includes(service.slug)
+                      ? `/locations/${c.id}/${service.slug}`
+                      : `/locations/${c.id}`;
+                    return (
+                      <Link
+                        key={c.id}
+                        href={mappedCitySvc}
+                        className="px-3 py-2 rounded-lg border border-surface-border hover:border-brand-blue text-navy hover:text-brand-blue font-medium transition-colors flex items-center justify-between"
+                      >
+                        <span>{c.name}</span>
+                        <ArrowRight className="w-3 h-3 shrink-0" />
+                      </Link>
+                    );
+                  })}
+                </div>
+              </section>
 
               {/* 9. Regulatory Disclaimer */}
               <div className="p-4 rounded-xl bg-slate-100/70 border border-slate-200 text-[11px] text-text-muted leading-relaxed">

@@ -22,9 +22,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "GST Return Filing Cost Per Month in India: Complete Guide",
+  title: "Monthly GST Return Filing Cost in India (₹499–₹2,499, 2026)",
   description:
-    "Discover GST return filing costs per month in India, pricing factors, filing requirements and how to choose a cheap GST return filing service with transparent retainers.",
+    "How much does GST return filing cost per month in India? Nil ₹499/mo, Regular ₹799/mo (GSTR-1 + 3B + 2B matching included). Compare DIY vs assisted retainers.",
   keywords: [
     "gst return filing cost per month in india",
     "gst return filing cost per month",
