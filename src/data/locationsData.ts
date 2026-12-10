@@ -886,10 +886,10 @@ const customServiceLocations: ServiceLocationPage[] = [
   {
     citySlug: "jaipur",
     serviceSlug: "daily-accounting",
-    title: "Day-to-Day Accounting & Bookkeeping Services in Jaipur",
-    headline: "Organized Bookkeeping & Ledgers for Jaipur Traders and Exporters",
-    description: "Keep your sales vouchers, expense bills, and bank accounts balanced without hiring an expensive in-house accountant in Jaipur.",
-    localContext: "From handicraft exporters in Sitapura to jewelers in Johari Bazar, our digital bookkeeping system keeps ledgers audit-ready with monthly trial balance summaries.",
+    title: "Accounting, Bookkeeping & Payroll Compliance Services in Jaipur",
+    headline: "Accounting, Payroll TDS & Bookkeeping for Jaipur Traders and Exporters",
+    description: "Affordable monthly accounting, salary payroll TDS (Form 24Q), expense ledgers, and bank reconciliation in Jaipur starting at ₹1,499/month. Rajasthan ₹1L/₹2L E-Way Bill aligned.",
+    localContext: "From handicraft and textile exporters in Sitapura Industrial Area to jewelers in Johari Bazar and IT agencies in Malviya Nagar, our digital bookkeeping desk keeps Tally/Zoho ledgers, employee payroll TDS registers, and Rajasthan E-Way Bill dispatches audit-ready.",
   },
   {
     citySlug: "pune",

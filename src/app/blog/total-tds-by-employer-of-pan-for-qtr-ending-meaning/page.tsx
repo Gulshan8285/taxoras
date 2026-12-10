@@ -16,17 +16,19 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Total TDS by Employer of PAN for Qtr Ending Meaning (CPC SMS Guide)",
+  title: "Total TDS by Employer of PAN Meaning (₹0 Check & हिंदी)",
   description:
-    "Received an Income Tax SMS saying 'Total TDS by Employer of PAN for Qtr ending...'? Understand exact meaning, cumulative TDS, how to verify in Form 26AS/AIS, and when TDS is applicable.",
+    "Got 'Total TDS by Employer of PAN for Qtr ending' SMS showing Rs 0 or mismatch? Check meaning in English & हिंदी, verify Form 26AS/AIS credit & claim ITR refund.",
   keywords: [
     "total tds by employer of pan for qtr ending meaning",
-    "total tds by employer of pan sms",
+    "total tds by employer of pan for qtr ending meaning in hindi",
+    "total tds of employer of pan message",
+    "total tds by employer of pan",
+    "tds by employer of pan means",
+    "what is total tds by employer of pan message",
     "when tds is applicable",
     "cumulative tds for fy meaning",
-    "income tax tds sms alert check",
-    "form 26as tds mismatch",
-    "tds return filing form 24q"
+    "form 26as tds mismatch"
   ],
   alternates: {
     canonical: "https://www.taxoras.online/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning",
@@ -309,6 +311,40 @@ export default function TotalTdsEmployerPanGuidePage() {
                 </span>
               </li>
             </ul>
+          </section>
+
+          {/* 3-Scenario Action Matrix + Hindi Guide */}
+          <section className="bg-[#1C140E] border border-amber-500/40 rounded-2xl p-6 sm:p-7 space-y-5">
+            <h2 className="text-xl sm:text-2xl font-bold text-amber-300">
+              4. हिंदी में मतलब (Meaning in Hindi) — अगर ₹0 या Mismatch दिखे तो क्या करें?
+            </h2>
+            <p className="text-xs sm:text-sm text-[#FAF4EF]/90 leading-relaxed">
+              <strong>आसान शब्दों में:</strong> यह इनकम टैक्स विभाग (CPC-TDS) का कोई नोटिस या जुर्माना <strong>नहीं</strong> है। आपकी कंपनी (Employer) हर 3 महीने में <strong>Form 24Q</strong> भरकर सरकार को बताती है कि आपकी सैलरी से कितना TDS काटा और जमा किया गया है। जैसे ही कंपनी रिटर्न फाइल करती है, इनकम टैक्स विभाग आपके PAN से जुड़े मोबाइल नंबर पर यह कन्फर्मेशन SMS भेजता है:
+            </p>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+              <div className="p-4 rounded-xl bg-[#140F0B] border border-[#3D2B1F] space-y-1.5">
+                <strong className="text-emerald-400 block">Case 1: SMS में Rs 0 दिख रहा है</strong>
+                <p className="text-[#C5A880] leading-relaxed">
+                  घबराएं नहीं — अगर आपकी सालाना टैक्सेबल सैलरी छूट सीमा (New Regime ₹7L/₹12L rebate या Old Regime deductions) से कम है, तो कंपनी ₹0 TDS रिपोर्ट करती है।
+                </p>
+              </div>
+              <div className="p-4 rounded-xl bg-[#140F0B] border border-rose-500/40 space-y-1.5">
+                <strong className="text-rose-300 block">Case 2: सैलरी स्लिप से कम अमाउंट है</strong>
+                <p className="text-[#C5A880] leading-relaxed">
+                  अगर सैलरी से टैक्स कटा है पर SMS या <strong>Form 26AS / AIS</strong> में कम या ₹0 दिख रहा है, तो तुरंत अपने HR/Payroll से कहें कि वे गलत PAN या चालान को <strong>Form 24Q Correction</strong> से ठीक करें।
+                </p>
+              </div>
+              <div className="p-4 rounded-xl bg-[#140F0B] border border-amber-500/40 space-y-1.5">
+                <strong className="text-amber-300 block">Case 3: ज्यादा TDS कट गया है</strong>
+                <p className="text-[#C5A880] leading-relaxed">
+                  अगर सैलरी से ज्यादा TDS जमा हो गया है, तो साल के अंत में{" "}
+                  <Link href="/services/income-tax-return" className="text-amber-300 underline">
+                    ITR फाइल करके 100% रिफंड
+                  </Link>{" "}
+                  सीधे अपने बैंक खाते में वापस पा सकते हैं (Taxoras ITR सहायता ₹699 से शुरू)।
+                </p>
+              </div>
+            </div>
           </section>
 
           {/* CTA */}

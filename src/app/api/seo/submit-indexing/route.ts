@@ -10,6 +10,10 @@ const KEY_LOCATION = `${BASE_URL}/${INDEXNOW_KEY}.txt`;
 
 // List of blog articles
 const BLOG_SLUGS = [
+  "gstr-9c-applicability-turnover-limit-ret00009-error-fix",
+  "best-tds-filing-software-vs-online-etds-service-india",
+  "gst-tds-tcs-accounts-reconciliation-services-india",
+  "nri-foreign-business-india-tax-itr-gst-bookkeeping-services",
   "gstr-9a-filing-meaning-applicability-status",
   "total-tds-by-employer-of-pan-for-qtr-ending-meaning",
   "gst-portal-alternatives-india-diy-vs-assisted-filing",
@@ -38,6 +42,7 @@ function getAllSiteUrls(): string[] {
   const urls: string[] = [
     `${BASE_URL}`,
     `${BASE_URL}/pricing`,
+    `${BASE_URL}/tools`,
     `${BASE_URL}/locations`,
     `${BASE_URL}/industries`,
     `${BASE_URL}/who-we-help`,

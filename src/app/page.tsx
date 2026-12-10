@@ -1,5 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { siteConfig } from "@/config/siteConfig";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -127,16 +128,15 @@ export default function HomePage() {
           "@type": "OfferCatalog",
           "name": "Taxoras Accounting & GST Compliance Services",
           "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "GST Registration" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "GST Return Filing (GSTR-1 & 3B)" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "GSTR-2B ITC Reconciliation" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Quarterly TDS Return Filing (24Q/26Q)" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Day-to-Day Bookkeeping & Accounting" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Bank Reconciliation (BRS)" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Debtors & Creditors Reconciliation" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "MSME Udyam Registration" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Balance Sheet & P&L Preparation" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Income Tax Return Filing" } }
+            { "@type": "Offer", "price": "999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-registration`, "itemOffered": { "@type": "Service", "name": "GST Registration" } },
+            { "@type": "Offer", "price": "799", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-return-filing`, "itemOffered": { "@type": "Service", "name": "GST Return Filing (GSTR-1, GSTR-3B & 100% 2B Match)" } },
+            { "@type": "Offer", "price": "1999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-annual-return-gstr-9`, "itemOffered": { "@type": "Service", "name": "GSTR-9 & GSTR-9C Annual Return Reconciliation" } },
+            { "@type": "Offer", "price": "999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/tds-return-filing`, "itemOffered": { "@type": "Service", "name": "Quarterly TDS Return Filing (Form 24Q & 26Q)" } },
+            { "@type": "Offer", "price": "1499", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/daily-accounting`, "itemOffered": { "@type": "Service", "name": "Day-to-Day Bookkeeping & Accounting" } },
+            { "@type": "Offer", "price": "999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/bank-reconciliation`, "itemOffered": { "@type": "Service", "name": "Bank & E-Commerce TCS Reconciliation (BRS)" } },
+            { "@type": "Offer", "price": "499", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/msme-udyam-registration`, "itemOffered": { "@type": "Service", "name": "MSME Udyam Registration" } },
+            { "@type": "Offer", "price": "2999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/balance-sheet`, "itemOffered": { "@type": "Service", "name": "Balance Sheet & P&L Preparation" } },
+            { "@type": "Offer", "price": "699", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/income-tax-return`, "itemOffered": { "@type": "Service", "name": "Income Tax Return Filing (ITR-1 to ITR-4 & NRI)" } }
           ]
         }
       },
@@ -170,6 +170,37 @@ export default function HomePage() {
 
         {/* C. Hero Section */}
         <HeroSection />
+
+        {/* C2. Upcoming Statutory Compliance Deadlines & Free Interactive Calculators Strip */}
+        <section className="bg-[#1A130E] border-b border-surface-border py-5">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+              <div className="flex flex-wrap items-center gap-2 text-xs">
+                <span className="font-bold uppercase tracking-wider text-black bg-amber-400 px-2.5 py-1 rounded-full">
+                  Upcoming Deadlines
+                </span>
+                <Link href="/services/tds-payment" className="px-3 py-1.5 rounded-lg bg-[#241A13] border border-[#3A291E] text-[#FAF4EF] hover:border-amber-500">
+                  <strong>7th Monthly:</strong> TDS Challan 281
+                </Link>
+                <Link href="/services/gstr-1-filing" className="px-3 py-1.5 rounded-lg bg-[#241A13] border border-[#3A291E] text-[#FAF4EF] hover:border-amber-500">
+                  <strong>11th Monthly:</strong> GSTR-1 Sales
+                </Link>
+                <Link href="/services/gstr-3b-filing" className="px-3 py-1.5 rounded-lg bg-[#241A13] border border-[#3A291E] text-[#FAF4EF] hover:border-amber-500">
+                  <strong>20th Monthly:</strong> GSTR-3B + 2B Match
+                </Link>
+                <Link href="/services/gst-annual-return-gstr-9" className="px-3 py-1.5 rounded-lg bg-[#241A13] border border-amber-500/40 text-amber-300 hover:border-amber-400">
+                  <strong>31st Dec:</strong> GSTR-9 &amp; GSTR-9C Annual Return
+                </Link>
+              </div>
+              <Link
+                href="/tools"
+                className="inline-flex items-center justify-center gap-2 bg-amber-500/15 hover:bg-amber-500 hover:text-black text-amber-300 border border-amber-500/40 font-bold text-xs px-4 py-2 rounded-xl transition-all shrink-0"
+              >
+                <span>Open Free GST, 9A &amp; TDS Calculators &rarr;</span>
+              </Link>
+            </div>
+          </div>
+        </section>
 
         {/* D. Interactive Quick Service Finder */}
         <QuickServiceFinder />

@@ -983,9 +983,9 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
   {
     "id": "gstr-9-annual-return-guide",
     "slug": "gstr-9-annual-return-filing-rules-reconciliation-guide",
-    "title": "GSTR-9, GSTR-9A & GSTR-9C Annual Return Filing Rules & Limits (2026)",
+    "title": "File GSTR-9, GSTR-9A & GSTR-9C Online: Status & Limits (2026)",
     "category": "GST Guides",
-    "summary": "Step-by-step 2026 guide to Form GSTR-9, GSTR-9A (Composition applicability & discontinuation status), and GSTR-9C reconciliation. Turnover exemptions (₹2 Cr / ₹5 Cr), Table 8A matching & late fee caps.",
+    "summary": "Can you file GSTR-9A in 2026? GSTR-9A is replaced by Annual GSTR-4 for Composition dealers, while Regular taxpayers file GSTR-9 (>₹2 Cr) & GSTR-9C (>₹5 Cr). Check steps, late fee caps & RET00009 error fix.",
     "readTime": "10 min read",
     "lastReviewed": "October 2026",
     "author": "Direct & Indirect Tax Audit Desk",
@@ -1041,10 +1041,11 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
       },
       {
         "id": "statutory-deadlines-late-fees",
-        "title": "4. Statutory Deadlines & Reduced Late Fee Caps",
+        "title": "4. Deadlines, Late Fee Caps & Fixing RET00009 Error",
         "paragraphs": [
-          "The statutory deadline for filing Form GSTR-9 and GSTR-9C is 31st December following the close of the financial year.",
-          "Under rationalized rules, for taxpayers with turnover up to ₹5 Crore, late fee is capped at ₹50 per day (₹25 CGST + ₹25 SGST) subject to a maximum of 0.04% of turnover (0.02% CGST + 0.02% SGST)."
+          "The statutory deadline for filing Form GSTR-9 and GSTR-9C is 31st December following the close of the financial year (while Composition taxpayers file Annual Form GSTR-4 by 30th June in place of discontinued GSTR-9A).",
+          "Under rationalized rules, for taxpayers with turnover up to ₹5 Crore, late fee is capped at ₹50 per day (₹25 CGST + ₹25 SGST) subject to a maximum of 0.04% of turnover (0.02% CGST + 0.02% SGST).",
+          "How to Fix RET00009 Error in GSTR-9: Portal error RET00009 ('Return already under process') happens when Compute Liabilities or JSON upload is still queued on GSTN servers. Do not click submit repeatedly; wait 24 hours, verify status under Services > Returns > Track Return Status in an incognito window, and raise a GST Self-Service Portal ticket with timestamp screenshot if stuck beyond 48 hours."
         ]
       }
     ],

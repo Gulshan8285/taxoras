@@ -77,7 +77,12 @@
 
 ---
 
-## Authoritative Knowledge Guides & Long-Tail Resources
+## Authoritative Knowledge Guides & Free Interactive Tax Tools
+- [Free GST Late Fee, GSTR-9/9A Eligibility & TDS Calculators](https://www.taxoras.online/tools): Instant browser-based calculators for GSTR-9/9A/9C/GSTR-4 applicability, Section 47/50 GST late fees, and TDS Section 234E fees.
+- [GSTR-9 & GSTR-9C Turnover Limit, Format & RET00009 Error Fix](https://www.taxoras.online/blog/gstr-9c-applicability-turnover-limit-ret00009-error-fix): ₹2 Cr & ₹5 Cr limits, 6-part GSTR-9 table format, self-certified GSTR-9C steps, and fixing portal error RET00009.
+- [Best TDS Filing Software vs ₹999/Qtr Managed e-TDS India](https://www.taxoras.online/blog/best-tds-filing-software-vs-online-etds-service-india): Comparing NSDL RPU, Winman, Saral, CompuTax & ClearTDS against Taxoras ₹999/qtr Form 24Q/26Q e-TDS service.
+- [Online GST, GSTR-2B, E-Commerce TCS & Accounts Reconciliation](https://www.taxoras.online/blog/gst-tds-tcs-accounts-reconciliation-services-india): 5-way reconciliation for MSMEs & Amazon/Flipkart sellers plus Rajasthan ₹1L/₹2L E-Way Bill thresholds.
+- [NRI & Foreign Startup India ITR, GST LUT & Cloud Bookkeeping](https://www.taxoras.online/blog/nri-foreign-business-india-tax-itr-gst-bookkeeping-services): Remote Indian tax & accounting for NRIs and overseas founders (US, UAE, Canada, UK, Singapore, Australia).
 - [GSTR-9A Meaning, Applicability & Filing Guide](https://www.taxoras.online/blog/gstr-9a-filing-meaning-applicability-status): Composition scheme GSTR-9A discontinuation status from FY 2019-20, annual GSTR-4 replacement, and legacy filing steps.
 - [Total TDS by Employer of PAN for Qtr Ending Meaning](https://www.taxoras.online/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning): Exact meaning of Income Tax CPC SMS alerts, cumulative TDS checks in Form 26AS/AIS, and TDS applicability thresholds.
 - [Best gst.gov.in Alternatives in India](https://www.taxoras.online/blog/gst-portal-alternatives-india-diy-vs-assisted-filing): Comparison of GST Offline Tool, TallyPrime, Zoho Books, GSP platforms, and Taxoras managed filing from ₹799/month.
@@ -140,6 +145,14 @@
   A: It is a routine informational SMS from the Income Tax Department (CPC) confirming the quarterly and cumulative financial-year TDS deposited by your employer against your PAN. Verify it in Form 26AS/AIS on incometax.gov.in.
 - **Q: What are the best alternatives to gst.gov.in for filing GST returns in India?**
   A: Businesses can use the free GST Returns Offline Tool, accounting software (TallyPrime, Zoho Books), enterprise GSPs (ClearTax, IRIS), or affordable assisted compliance retainers like Taxoras (starting at ₹799/month) which include GSTR-1, GSTR-3B, and 100% GSTR-2B matching.
+- **Q: What is the GSTR-9 and GSTR-9C turnover limit and how do I fix RET00009 error?**
+  A: Aggregate turnover up to ₹2 Crore is exempt from GSTR-9; ₹2–₹5 Crore requires GSTR-9 only; above ₹5 Crore requires both GSTR-9 and self-certified GSTR-9C by 31st December. Error RET00009 ('Return already under process') clears by waiting 24 hours without re-clicking and checking Track Return Status.
+- **Q: Should a small business buy TDS software or use an online e-TDS service?**
+  A: Instead of spending ₹5,000–₹15,000/year on desktop TDS licenses and manual CSI/FVU validation, SMEs with a single TAN can use Taxoras Managed e-TDS Filing starting at ₹999/quarter for Form 24Q and Form 26Q.
+- **Q: What is the E-Way Bill threshold limit in Rajasthan?**
+  A: In Rajasthan, intra-state inter-city movement requires an E-Way Bill above ₹1,00,000 (₹1 Lakh), intra-city movement within the same city requires it above ₹2,00,000 (₹2 Lakhs, excluding specified goods), and inter-state movement follows the ₹50,000 national threshold.
+- **Q: Can NRIs in the USA, UAE, Canada, Singapore, or Australia file Indian ITR and manage India bookkeeping remotely?**
+  A: Yes. Taxoras handles NRI Form ITR-2/ITR-3, Section 195 TDS refund claims, Form GST RFD-11 Export LUT, and monthly Zoho/Tally cloud bookkeeping (from ₹1,499/month) 100% digitally via WhatsApp (+91 88103 81949).
 - **Q: How does 100% GSTR-2B reconciliation protect business profits?**
   A: Under Section 16(4) of the CGST Act, Input Tax Credit can only be claimed if the supplier has filed GSTR-1 and the invoice appears in the buyer's auto-drafted GSTR-2B. Matching invoices prevents DRC-01C demand notices and ensures you claim every rupee of legitimate tax credit.
 

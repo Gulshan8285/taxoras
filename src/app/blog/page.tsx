@@ -43,6 +43,50 @@ interface ArticleItem {
 
 const BLOG_ARTICLES: ArticleItem[] = [
   {
+    title: "GSTR-9 & GSTR-9C Turnover Limit, Applicability, Format & RET00009 Error Fix (2026)",
+    slug: "/blog/gstr-9c-applicability-turnover-limit-ret00009-error-fix",
+    category: "GST Annual Audit & Limits",
+    date: "December 2026",
+    readTime: "8 min read",
+    summary:
+      "Exact ₹2 Crore and ₹5 Crore turnover thresholds under Section 44, complete 6-part GSTR-9 table structure, self-certified GSTR-9C filing steps, and fixing portal error RET00009.",
+    badge: "31 Dec Deadline Pillar",
+    featured: true,
+  },
+  {
+    title: "Best TDS Filing Software in India vs ₹999/Quarter Managed e-TDS Service (2026)",
+    slug: "/blog/best-tds-filing-software-vs-online-etds-service-india",
+    category: "Direct Tax & TDS Tools",
+    date: "December 2026",
+    readTime: "7 min read",
+    summary:
+      "Compare NSDL RPU, Winman, Saral TDS, CompuTax, and ClearTDS across Bengaluru, Chennai & Kolkata against Taxoras ₹999/quarter done-for-you Form 24Q/26Q e-TDS service.",
+    badge: "Software vs Managed",
+    featured: false,
+  },
+  {
+    title: "Online Accounts, GSTR-2B, E-Commerce TCS & Bank Reconciliation Services in India (2026)",
+    slug: "/blog/gst-tds-tcs-accounts-reconciliation-services-india",
+    category: "Reconciliation & E-Way Bills",
+    date: "December 2026",
+    readTime: "7 min read",
+    summary:
+      "5-way monthly business reconciliation: GSTR-2B ITC, Amazon/Flipkart Section 52 TCS cash credits, Bank BRS, 43B(h) vendor aging, and Rajasthan ₹1L/₹2L E-Way Bill limits.",
+    badge: "5-Way Reconciliation",
+    featured: false,
+  },
+  {
+    title: "NRI & Overseas Founders Guide: Affordable India ITR, GST Export LUT & Cloud Bookkeeping (2026)",
+    slug: "/blog/nri-foreign-business-india-tax-itr-gst-bookkeeping-services",
+    category: "NRI & Cross-Border Desk",
+    date: "December 2026",
+    readTime: "7 min read",
+    summary:
+      "100% digital Indian ITR-2/3 filing, GST RFD-11 Export LUT, TDS 24Q/26Q, and Zoho/Tally bookkeeping for NRIs and overseas founders in the US, UAE, Canada, UK, Singapore & Australia.",
+    badge: "Global & NRI Desk",
+    featured: false,
+  },
+  {
     title: "What is GSTR-9A? Applicability, Status Update & How to File Online (2026 Guide)",
     slug: "/blog/gstr-9a-filing-meaning-applicability-status",
     category: "GST Annual & Composition",

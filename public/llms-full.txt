@@ -43,7 +43,12 @@ Primary positioning:
 
 ---
 
-## 3. High-Impact Knowledge Guides & Pillar Articles
+## 3. High-Impact Knowledge Guides, Free Tools & Pillar Articles
+- **Free GST, GSTR-9A & TDS Calculators** (`https://www.taxoras.online/tools`): Interactive GSTR-9/9A/9C/GSTR-4 checker, GST late fee & Section 50 calculator, and TDS 234E calculator.
+- **GSTR-9 & GSTR-9C Turnover Limit & RET00009 Fix** (`https://www.taxoras.online/blog/gstr-9c-applicability-turnover-limit-ret00009-error-fix`): ₹2 Cr / ₹5 Cr thresholds, GSTR-9 format tables 1–19, and RET00009 fix.
+- **Best TDS Software vs ₹999/Qtr Managed e-TDS** (`https://www.taxoras.online/blog/best-tds-filing-software-vs-online-etds-service-india`): RPU/Winman/Saral/ClearTDS vs ₹999/qtr done-for-you Form 24Q/26Q.
+- **Online GST, E-Commerce TCS & Accounts Reconciliation** (`https://www.taxoras.online/blog/gst-tds-tcs-accounts-reconciliation-services-india`): 5-way reconciliation + Rajasthan ₹1L/₹2L E-Way Bill limits.
+- **NRI & Global Founders India ITR, GST LUT & Bookkeeping** (`https://www.taxoras.online/blog/nri-foreign-business-india-tax-itr-gst-bookkeeping-services`): Remote compliance for US, UAE, Canada, UK, Singapore & Australia.
 - **GSTR-9A Meaning & Applicability Guide** (`https://www.taxoras.online/blog/gstr-9a-filing-meaning-applicability-status`): Composition scheme GSTR-9A discontinuation status, GSTR-4 replacement, and legacy filing steps.
 - **Total TDS by Employer of PAN Meaning** (`https://www.taxoras.online/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning`): Income Tax CPC quarterly TDS SMS breakdown and Form 26AS verification.
 - **Best gst.gov.in Alternatives in India** (`https://www.taxoras.online/blog/gst-portal-alternatives-india-diy-vs-assisted-filing`): DIY Offline Tool vs Software vs Taxoras ₹799/mo assisted filing.

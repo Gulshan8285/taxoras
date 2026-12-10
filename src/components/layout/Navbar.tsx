@@ -207,6 +207,18 @@ export const Navbar: React.FC = () => {
               Locations
             </Link>
 
+            {/* Free Tools */}
+            <Link
+              href="/tools"
+              className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all ${
+                pathname.startsWith("/tools")
+                  ? "bg-brand-blue text-white shadow-xs"
+                  : "text-amber-300 hover:text-navy hover:bg-[#251C16]"
+              }`}
+            >
+              Free Tools
+            </Link>
+
             {/* Blog & Guides */}
             <Link
               href="/blog"
@@ -320,6 +332,14 @@ export const Navbar: React.FC = () => {
               >
                 <span>Locations (India Hubs)</span>
                 <ArrowRight className="w-3.5 h-3.5 text-text-muted" />
+              </Link>
+              <Link
+                href="/tools"
+                onClick={() => setMobileMenuOpen(false)}
+                className="px-3.5 py-2.5 rounded-2xl hover:bg-[#251C16] flex items-center justify-between text-amber-300 font-semibold"
+              >
+                <span>Free GST &amp; TDS Calculators</span>
+                <ArrowRight className="w-3.5 h-3.5 text-amber-400" />
               </Link>
               <Link
                 href="/blog"

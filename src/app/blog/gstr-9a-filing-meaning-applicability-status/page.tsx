@@ -16,9 +16,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "GSTR-9A Meaning, Applicability & How to File (2026 Update)",
+  title: "File GSTR-9A Online: Discontinued Status & GSTR-4 Rule (2026)",
   description:
-    "What is GSTR-9A? Check GSTR-9A applicability, discontinuation status from FY 2019-20 onwards, GSTR-4 vs GSTR-9A difference, and step-by-step GST portal filing for pending FY 2017-18 & 2018-19 periods.",
+    "Trying to file GSTR-9A on gst.gov.in? GSTR-9A was discontinued from FY 2019-20 & replaced by Annual GSTR-4. Check your exact form in 10 seconds + legacy FY 17-19 steps.",
   keywords: [
     "what is gstr 9a",
     "file gstr 9a",
@@ -216,8 +216,17 @@ export default function Gstr9aGuidePage() {
                 <strong>What is GSTR-9A?</strong> Form GSTR-9A was the annual consolidated return for businesses registered under the <strong>GST Composition Scheme</strong> (Section 10).
               </p>
               <p>
-                <strong>Current Status (Important):</strong> <strong>GSTR-9A is discontinued from FY 2019-20 onwards.</strong> Composition taxpayers now file quarterly <strong>CMP-08</strong> challans and one annual <strong>Form GSTR-4</strong> (due 30th April / extended dates) instead of GSTR-9A. Form GSTR-9A only existed for <strong>FY 2017-18 and FY 2018-19</strong> (where it was also made optional via Notification 47/2019-CT).
+                <strong>Current Status (Important):</strong> <strong>GSTR-9A is discontinued from FY 2019-20 onwards.</strong> Composition taxpayers now file quarterly <strong>CMP-08</strong> challans and one annual <strong>Form GSTR-4</strong> (due 30th June) instead of GSTR-9A. Form GSTR-9A only existed for <strong>FY 2017-18 and FY 2018-19</strong> (where it was also made optional via Notification 47/2019-CT).
               </p>
+              <div className="pt-2">
+                <Link
+                  href="/tools#gstr9a-checker"
+                  className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-2.5 rounded-xl transition-colors"
+                >
+                  <span>Open Free GSTR-9 / 9A / GSTR-4 Eligibility Checker</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
             </div>
           </section>
 
