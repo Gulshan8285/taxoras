@@ -10,6 +10,10 @@ const KEY_LOCATION = `${BASE_URL}/${INDEXNOW_KEY}.txt`;
 
 // List of blog articles
 const BLOG_SLUGS = [
+  "online-gst-registration-return-filing-consultant-near-me-india",
+  "form-24q-vs-26q-difference-due-dates-tds-filing-guide",
+  "affordable-tax-return-preparation-24-hour-online-accountant-india",
+  "state-wise-eway-bill-limit-india-rajasthan-maharashtra-skd-ckd-rules",
   "gstr-9c-applicability-turnover-limit-ret00009-error-fix",
   "best-tds-filing-software-vs-online-etds-service-india",
   "gst-tds-tcs-accounts-reconciliation-services-india",

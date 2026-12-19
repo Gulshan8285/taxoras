@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${siteConfig.canonicalUrl}/about`,
   },
-  title: "About Us | Professional Accounting & Compliance Advisory",
-  description: "Learn about Taxoras Advisory. Our mission, service philosophy, document security standards, and honest approach to business accounting and tax compliance.",
+  title: "About Taxoras Advisory New Delhi — GST, TDS & ITR (From ₹699)",
+  description: "Taxoras Advisory & Compliance (Connaught Place, New Delhi): independent online GST (₹799/mo), TDS (₹999/qtr), ITR (₹699) & bookkeeping desk serving businesses across India.",
   openGraph: {
     title: "About Taxoras Advisory & Compliance",
     description: "Our mission, service philosophy, document security standards, and honest approach to business accounting and tax compliance.",
@@ -144,6 +144,9 @@ export default function AboutPage() {
             </p>
             <p>
               Where client assignments involve statutory certifications, tax audit reports under Section 44AB of the Income Tax Act, or company audits under the Companies Act 2013, such statutory assignments are coordinated through independent qualified practicing Chartered Accountants in strict accordance with ICAI regulations.
+            </p>
+            <p>
+              <strong>Brand Disambiguation:</strong> Taxoras Advisory &amp; Compliance operates exclusively via <code className="text-navy">https://www.taxoras.online</code> from Connaught Place, New Delhi 110001 (+91 88103 81949), and is independent of ORAS Delhi portals or similarly named entities (such as Taxora Solutions Private Limited) in other states.
             </p>
           </section>
 

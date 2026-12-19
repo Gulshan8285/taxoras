@@ -26,14 +26,21 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "gst nil return filing online",
       "gstr 2b reconciliation online",
       "gst late fee calculator 2026",
-      "gst notice reply charges"
+      "gst notice reply charges",
+      "gst return filing services near me",
+      "gst filing near me",
+      "gst return consultant near me",
+      "gst near me",
+      "gst service provider near me",
+      "gst billing service near me"
     ],
     popularQueries: [
       "Where can I get affordable GST return filing services in India?",
       "What is the cheapest way to file GST returns for small business?",
       "How much does GST return filing cost per month in India?",
       "What happens if GST returns are filed late by 6 months?",
-      "How does 100% GSTR-2B purchase matching prevent tax penalties?"
+      "How does 100% GSTR-2B purchase matching prevent tax penalties?",
+      "Do I need a physical GST return filing office near me or can I file 100% online on WhatsApp?"
     ],
     commercialHighlights: [
       "Retainers from ₹799/month (All-Inclusive)",
@@ -111,13 +118,19 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "gst threshold limit for services 2026",
       "voluntary gst registration benefits",
       "gst clarification notice reply service",
-      "gst biometric aadhaar authentication process"
+      "gst biometric aadhaar authentication process",
+      "gst registration office near me",
+      "gst maker near me",
+      "gst registration agent near me",
+      "online gst registration near me",
+      "new gst registration near me"
     ],
     popularQueries: [
       "What are the documents required for proprietorship GST registration?",
       "Is GST registration free on the government portal?",
       "How long does it take to get a GSTIN certificate (REG-06)?",
-      "Can I get GST registration on a co-working space or virtual address?"
+      "Can I get GST registration on a co-working space or virtual address?",
+      "Can an online GST consultant replace a local GST registration agent near me?"
     ],
     commercialHighlights: [
       "Fixed ₹999 Assisted Registration Fee",
@@ -139,13 +152,18 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "c3 correction in tds return",
       "traces registration and justification report",
       "section 234e late fee waiver options",
-      "tds late filing fee 200 per day calculator"
+      "tds late filing fee 200 per day calculator",
+      "automated e-tds filing solutions",
+      "24q and 26q difference",
+      "tds filing near me",
+      "online etds return filing service india"
     ],
     popularQueries: [
       "Who provides affordable quarterly TDS return filing in India?",
       "What are the quarterly due dates for TDS returns (Q1, Q2, Q3, Q4)?",
       "How much is the penalty per day under Section 234E for late TDS filing?",
-      "How do I generate Form 16 and Form 16A from TRACES?"
+      "How do I generate Form 16 and Form 16A from TRACES?",
+      "What is the difference between Form 24Q and Form 26Q in TDS filing?"
     ],
     commercialHighlights: [
       "Quarterly Retainers Starting from ₹999",
@@ -163,10 +181,14 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "form 24q annexure ii salary computation",
       "payroll tds return filing",
       "salary tax deduction statement",
-      "nsdl fvu salary file validation"
+      "nsdl fvu salary file validation",
+      "tds 24q means",
+      "form 24q",
+      "total tds by employer of pan for qtr ending meaning"
     ],
     popularQueries: [
       "What is Form 24Q and who needs to file it?",
+      "What does TDS 24Q mean and how does it differ from Form 26Q?",
       "When is Annexure II mandatory in Form 24Q filing?",
       "How can an employer generate Form 16 Part A and Part B?",
       "What is the penalty if Form 24Q is filed after 31st July?"
@@ -187,7 +209,9 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "section 194i rent tds return filing",
       "form 16a download from traces online",
       "vendor payment tds compliance consultant",
-      "lower deduction certificate section 197"
+      "lower deduction certificate section 197",
+      "form 26q tds",
+      "24q vs 26q tds return"
     ],
     popularQueries: [
       "What vendor payments require Form 26Q TDS return filing?",
@@ -260,13 +284,16 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "trial balance finalization consultant",
       "payroll accounting and salary slip service",
       "gst and accounting monthly bundle",
-      "mis reporting services for startups"
+      "mis reporting services for startups",
+      "24 hour accountant bengaluru",
+      "day to day accounting",
+      "online accountant for small business india"
     ],
     popularQueries: [
       "Where can startups get affordable accounting and ledger services in India?",
       "What is included in daily accounting retainer packages?",
       "How often should an SME reconcile their sales register with GST?",
-      "Do I get a dedicated accountant for daily queries?"
+      "Do I get a dedicated 24-hour WhatsApp accountant for daily queries in Bengaluru or across India?"
     ],
     commercialHighlights: [
       "Ledger Upkeep & Journal Voucher Entries",
@@ -283,7 +310,10 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "bank statement conversion to excel tally",
       "cost of bank reconciliation for micro business",
       "brs discrepancy resolution service",
-      "bank ledger vs statement reconciliation"
+      "bank ledger vs statement reconciliation",
+      "bank reconciliation outsourcing services",
+      "tcs reconciliation",
+      "gst tds tcs bank statement reconciliation"
     ],
     popularQueries: [
       "What is a Bank Reconciliation Statement (BRS) and why is it mandatory?",
@@ -356,13 +386,17 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "itr filing last date 2026 india",
       "belated itr filing penalty section 234f",
       "ais and tis matching for itr filing",
-      "capital gains itr filing services"
+      "capital gains itr filing services",
+      "cheap tax return",
+      "tax return preparation and filing",
+      "salaried itr tds refund claim form 26as check",
+      "nri income tax return filing india"
     ],
     popularQueries: [
+      "Where can I get cheap tax return preparation and filing online in India?",
       "How can software freelancers save tax under Section 44ADA Presumptive Taxation?",
       "What is the penalty under Section 234F for late ITR filing?",
-      "How to reconcile AIS, TIS and Form 26AS with bank interest?",
-      "Which ITR form is applicable for business with turnover under 2 crore?"
+      "How to reconcile AIS, TIS and Form 26AS with bank interest and employer TDS SMS?"
     ],
     commercialHighlights: [
       "Section 44AD / 44ADA Presumptive Filing from ₹999",
@@ -406,7 +440,9 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "gstr 9 filing charges india",
       "gstr 9 applicability turnover limit 2 crore",
       "table 8a vs 8b gstr 9 reconciliation",
-      "gstr 9 late fee section 47"
+      "gstr 9 late fee section 47",
+      "gstr 9a filing meaning composition taxpayers",
+      "ret00009 gstr 9c error fix"
     ],
     popularQueries: [
       "What is the turnover limit for mandatory GSTR-9 and GSTR-9C?",

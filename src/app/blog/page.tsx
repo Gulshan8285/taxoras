@@ -43,6 +43,50 @@ interface ArticleItem {
 
 const BLOG_ARTICLES: ArticleItem[] = [
   {
+    title: "Searching for a 'GST Registration or Filing Consultant Near Me'? Why Online Filing Saves 50%+ Fees (2026)",
+    slug: "/blog/online-gst-registration-return-filing-consultant-near-me-india",
+    category: "Pan-India Online GST Desk",
+    date: "December 2026",
+    readTime: "7 min read",
+    summary:
+      "Compare local offline GST offices vs 100% online GSTIN registration (₹999 fixed, govt fee ₹0) and monthly GSTR-1 + GSTR-3B + 100% GSTR-2B matching from ₹799/mo across every PIN code in India.",
+    badge: "Pan-India Near-Me Guide",
+    featured: true,
+  },
+  {
+    title: "Form 24Q vs Form 26Q Difference: Meaning, Sections, Due Dates & Online Filing (2026)",
+    slug: "/blog/form-24q-vs-26q-difference-due-dates-tds-filing-guide",
+    category: "Direct Tax & Employer TDS",
+    date: "December 2026",
+    readTime: "6 min read",
+    summary:
+      "Clear side-by-side breakdown of Form 24Q (Employee Salary TDS) vs Form 26Q (Contractor, Professional & Rent TDS), Form 16 vs 16A certificates, and ₹999/quarter online filing.",
+    badge: "24Q vs 26Q Comparison",
+    featured: false,
+  },
+  {
+    title: "Affordable Tax Return Preparation & 24–48h Online Accountant Services in India (2026)",
+    slug: "/blog/affordable-tax-return-preparation-24-hour-online-accountant-india",
+    category: "ITR & Cloud Accounting",
+    date: "December 2026",
+    readTime: "6 min read",
+    summary:
+      "How startups, freelancers, and MSMEs across Bengaluru, Delhi NCR, Mumbai & India get ITR filing from ₹699, GST from ₹799/mo, and day-to-day Zoho/Tally bookkeeping from ₹1,499/mo.",
+    badge: "24–48h SLA Accounting",
+    featured: false,
+  },
+  {
+    title: "State-Wise E-Way Bill Threshold Limits in India (2026): Maharashtra, Rajasthan & SKD/CKD Rules",
+    slug: "/blog/state-wise-eway-bill-limit-india-rajasthan-maharashtra-skd-ckd-rules",
+    category: "GST Logistics & E-Way Bill",
+    date: "December 2026",
+    readTime: "7 min read",
+    summary:
+      "Complete 2026 intra-state vs inter-state E-Way Bill threshold table (Maharashtra ₹1L, Rajasthan ₹1L/₹2L, Delhi ₹1L, WB ₹50k) plus CGST Rule 55(5) SKD/CKD multi-vehicle rules.",
+    badge: "State Limits & SKD/CKD",
+    featured: false,
+  },
+  {
     title: "GSTR-9 & GSTR-9C Turnover Limit, Applicability, Format & RET00009 Error Fix (2026)",
     slug: "/blog/gstr-9c-applicability-turnover-limit-ret00009-error-fix",
     category: "GST Annual Audit & Limits",

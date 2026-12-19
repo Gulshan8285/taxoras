@@ -884,6 +884,14 @@ const customServiceLocations: ServiceLocationPage[] = [
     localContext: "Serving wholesale distributors in Burrabazar, manufacturing foundries in Howrah, and IT enterprises in Salt Lake Sector V and New Town. Direct alignment with Directorate of Commercial Taxes West Bengal (wbcomtax.gov.in) and deadline-focused preparation.",
   },
   {
+    citySlug: "bengaluru",
+    serviceSlug: "daily-accounting",
+    title: "24–48h Online Accountant & Daily Bookkeeping in Bengaluru",
+    headline: "24–48h Online Accountant, Zoho/Tally Bookkeeping & BRS in Bengaluru",
+    description: "Need a responsive 24–48h online accountant in Bengaluru? Monthly Zoho Books & Tally bookkeeping, vendor ledgers, payroll TDS & BRS starting at ₹1,499/month.",
+    localContext: "Built for fast-moving founders, SaaS startups, D2C brands, and service agencies across Koramangala, HSR Layout, Indiranagar, Whitefield, and Electronic City with 24–48h digital ledger turnaround and direct WhatsApp accountant access.",
+  },
+  {
     citySlug: "jaipur",
     serviceSlug: "daily-accounting",
     title: "Accounting, Bookkeeping & Payroll Compliance Services in Jaipur",

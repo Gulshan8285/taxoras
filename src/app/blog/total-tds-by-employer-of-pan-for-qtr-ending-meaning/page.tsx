@@ -16,16 +16,19 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Total TDS by Employer of PAN Meaning (₹0 Check & हिंदी)",
+  title: "Total TDS by Employer of PAN Meaning (₹0, 26AS Check & हिंदी)",
   description:
-    "Got 'Total TDS by Employer of PAN for Qtr ending' SMS showing Rs 0 or mismatch? Check meaning in English & हिंदी, verify Form 26AS/AIS credit & claim ITR refund.",
+    "Got 'Total TDS by Employer of PAN... view Form 26AS/AIS for details. ITD Team' SMS? Check exact meaning in English & हिंदी, fix ₹0/mismatch & claim ₹699 ITR refund.",
   keywords: [
     "total tds by employer of pan for qtr ending meaning",
     "total tds by employer of pan for qtr ending meaning in hindi",
     "total tds of employer of pan message",
     "total tds by employer of pan",
     "tds by employer of pan means",
+    "tds employer of pan means",
+    "what is tds by employer of pan",
     "what is total tds by employer of pan message",
+    "view form 26as ais for details itd team",
     "when tds is applicable",
     "cumulative tds for fy meaning",
     "form 26as tds mismatch"
@@ -203,18 +206,35 @@ export default function TotalTdsEmployerPanGuidePage() {
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 space-y-10">
           {/* Direct Answer Box */}
-          <section className="bg-[#1C140E] border-2 border-emerald-600/40 rounded-2xl p-6 sm:p-7 shadow-lg">
-            <div className="flex items-center gap-2.5 mb-3">
+          <section className="bg-[#1C140E] border-2 border-emerald-600/40 rounded-2xl p-6 sm:p-7 shadow-lg space-y-3">
+            <div className="flex items-center gap-2.5">
               <div className="w-8 h-8 rounded-lg bg-emerald-600/20 flex items-center justify-center text-emerald-400">
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <h2 className="text-base sm:text-lg font-bold text-emerald-300">
-                Quick Answer: Not a Notice — It&apos;s a Routine Confirmation Alert
+                Quick Answer: Not a Tax Notice — Exact &quot;ITD Team&quot; SMS Decoded
               </h2>
             </div>
             <p className="text-xs sm:text-sm text-[#FAF4EF]/90 leading-relaxed">
-              The SMS <em>&quot;Total TDS by Employer of PAN [Employer PAN] for Qtr ending [Date] is Rs [X] and cumulative TDS for FY is Rs [Y]&quot;</em> is an automated alert from the <strong>Income Tax Department (CPC)</strong>. It simply confirms that your employer filed their quarterly TDS return (Form 24Q) and deposited that tax against your PAN. You do <strong>not</strong> need to pay anything because of this SMS.
+              If you received an SMS like: <em>&quot;Total TDS by Employer of PAN XXXXX1234X for Qtr ending Sep 30 / Dec 31 is Rs 822 and cumulative TDS for FY 26-27 is Rs 822. View Form 26AS/AIS for details. ITD Team&quot;</em> — this is a <strong>routine confirmation alert</strong> from the Income Tax Department. It confirms your employer deposited that TDS against your PAN in Form 24Q. You do <strong>not</strong> owe any penalty.
             </p>
+            <div className="bg-[#140F0B] border border-amber-500/40 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="text-xs space-y-0.5">
+                <strong className="text-amber-300 block text-sm">Want to Claim Your TDS Refund or Fix a 26AS Mismatch?</strong>
+                <span className="text-[#C5A880]">Get your Form 26AS / AIS verified &amp; Salaried ITR filed accurately (Starts at ₹699).</span>
+              </div>
+              <a
+                href={`https://wa.me/${siteConfig.contact.whatsappRaw}?text=${encodeURIComponent(
+                  "Hello Taxoras, I received the 'Total TDS by Employer of PAN' SMS and want help checking my Form 26AS / claiming my ITR TDS refund (₹699). Please assist."
+                )}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl shrink-0 shadow-md"
+              >
+                <span>Check My Refund on WhatsApp</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </a>
+            </div>
           </section>
 
           {/* Word-by-Word Breakdown */}

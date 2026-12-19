@@ -1,5 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
+import Link from "next/link";
 import { siteConfig } from "@/config/siteConfig";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -10,18 +11,15 @@ import {
   MapPin,
   Phone,
   Mail,
-  Clock,
-  ShieldCheck,
-  Building2,
-  Calendar
+  Clock
 } from "lucide-react";
 
 export const metadata: Metadata = {
   alternates: {
     canonical: `${siteConfig.canonicalUrl}/contact`,
   },
-  title: "Contact Us | Office Location, Phone & WhatsApp Support",
-  description: "Get in touch with Taxoras Advisory. Office address in New Delhi, direct helpline number, WhatsApp enquiry desk, and operating hours.",
+  title: "Contact Taxoras New Delhi — WhatsApp & GST/TDS Desk (+91 88103 81949)",
+  description: "Contact Taxoras Advisory & Compliance (Barakhamba Road, Connaught Place, New Delhi). Instant WhatsApp tax desk (+91 88103 81949) for GST ₹799/mo, TDS ₹999/qtr & ITR ₹699.",
   openGraph: {
     title: "Contact Taxoras | New Delhi & Pan-India GST Support",
     description: "Office at Barakhamba Road, CP - Delhi. WhatsApp +91 88103 81949. Mon-Sat 9:30 AM - 6:30 PM.",
@@ -39,8 +37,32 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
+  const contactUrl = `${siteConfig.canonicalUrl}/contact`;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ContactPage",
+        "@id": `${contactUrl}#contactpage`,
+        "url": contactUrl,
+        "name": "Contact Taxoras Advisory & Compliance — New Delhi & Pan-India Tax Desk",
+        "description": "Direct WhatsApp, phone helpline, and New Delhi Connaught Place office details for GST return filing, TDS 24Q/26Q, ITR, and bookkeeping across India.",
+        "mainEntity": { "@id": `${siteConfig.canonicalUrl}/#organization` }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": `${contactUrl}#breadcrumb`,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": siteConfig.canonicalUrl },
+          { "@type": "ListItem", "position": 2, "name": "Contact Compliance Desk", "item": contactUrl }
+        ]
+      }
+    ]
+  };
+
   return (
     <div className="min-h-screen flex flex-col bg-surface-bg text-text-main">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Navbar />
 
       <main className="flex-1 pb-16">
@@ -160,15 +182,39 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Map Placeholder Graphic */}
-              <div className="bg-white rounded-2xl border border-surface-border p-5 text-center space-y-2">
-                <div className="w-full h-40 bg-slate-100 rounded-xl flex flex-col items-center justify-center text-text-muted text-xs border border-dashed border-slate-300">
-                  <Building2 className="w-8 h-8 text-slate-400 mb-1" />
-                  <span className="font-semibold text-navy">Connaught Place Central Hub</span>
-                  <span className="text-[11px]">New Delhi 110001, India</span>
+              {/* Direct Service Desks & Brand Identity Clarity */}
+              <div className="bg-white rounded-2xl border border-surface-border p-6 space-y-4 text-xs">
+                <h2 className="text-sm font-bold text-navy">
+                  Direct Pan-India Service Desks (24–48h Digital Onboarding)
+                </h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <Link href="/services/gst-return-filing" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
+                    GST Return Filing (₹799/mo) &rarr;
+                  </Link>
+                  <Link href="/services/gst-registration" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
+                    GST Registration (₹999) &rarr;
+                  </Link>
+                  <Link href="/services/tds-return-filing" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
+                    TDS 24Q &amp; 26Q (₹999/qtr) &rarr;
+                  </Link>
+                  <Link href="/services/balance-sheet" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
+                    Balance Sheet &amp; P&amp;L &rarr;
+                  </Link>
+                  <Link href="/services/debtors-creditors-reconciliation" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
+                    Debtors/Creditors Reconcile &rarr;
+                  </Link>
+                  <Link href="/locations/mumbai/gst-return-filing" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
+                    Mumbai GST Desk &rarr;
+                  </Link>
+                  <Link href="/locations/bengaluru/gst-return-filing" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
+                    Bengaluru GST Desk &rarr;
+                  </Link>
+                  <Link href="/locations/gurugram/daily-accounting" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
+                    Gurugram Accounting Desk &rarr;
+                  </Link>
                 </div>
-                <p className="text-[11px] text-text-muted">
-                  Client consultations by prior appointment.
+                <p className="text-[11px] text-text-muted leading-relaxed pt-2 border-t border-surface-border">
+                  <strong>Official Identity Note:</strong> Taxoras Advisory &amp; Compliance (<code className="text-navy">www.taxoras.online</code>), Connaught Place, New Delhi 110001, is an independent online tax &amp; accounting consultancy and is unaffiliated with ORAS Delhi portals or similarly named entities in other states.
                 </p>
               </div>
 

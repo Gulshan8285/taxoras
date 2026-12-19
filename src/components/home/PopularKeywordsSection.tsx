@@ -17,6 +17,8 @@ const POPULAR_KEYWORD_GROUPS: KeywordGroup[] = [
     targetUrl: "/services/gst-return-filing",
     queries: [
       { text: "GST Return Filing Services", link: "/services/gst-return-filing" },
+      { text: "GST Return Filing Services Near Me", link: "/blog/online-gst-registration-return-filing-consultant-near-me-india" },
+      { text: "GST Registration Office Near Me (₹999)", link: "/services/gst-registration" },
       { text: "GST Return Filing Online India", link: "/services/gst-return-filing" },
       { text: "Cheapest GST Filing Services", link: "/blog/cheap-gst-services-india-affordable-filing-comparison" },
       { text: "GST Return Filing Charges Per Month", link: "/blog/gst-return-filing-charges-per-month-india" },
@@ -30,6 +32,7 @@ const POPULAR_KEYWORD_GROUPS: KeywordGroup[] = [
       { text: "GSTR-9 & 9C Turnover Limit & RET00009 Fix", link: "/blog/gstr-9c-applicability-turnover-limit-ret00009-error-fix" },
       { text: "File GSTR-9A Online Status", link: "/blog/gstr-9a-filing-meaning-applicability-status" },
       { text: "Free GST Late Fee & 9A Calculator", link: "/tools" },
+      { text: "State-Wise E-Way Bill Limits & SKD/CKD", link: "/blog/state-wise-eway-bill-limit-india-rajasthan-maharashtra-skd-ckd-rules" },
       { text: "GST Nil Return Filing Services", link: "/services/gst-nil-return-filing" },
       { text: "GST Notice Reply DRC-01B/C", link: "/blog/gst-notice-reply-drc-01b-drc-01c-guide" },
       { text: "Best gst.gov.in Alternatives", link: "/blog/gst-portal-alternatives-india-diy-vs-assisted-filing" }
@@ -43,6 +46,7 @@ const POPULAR_KEYWORD_GROUPS: KeywordGroup[] = [
       { text: "TDS Return Filing Services", link: "/services/tds-return-filing" },
       { text: "TDS Return Filing Online", link: "/services/tds-return-filing" },
       { text: "Form 24Q Salary TDS Return", link: "/services/form-24q-filing" },
+      { text: "Form 24Q vs 26Q Difference", link: "/blog/form-24q-vs-26q-difference-due-dates-tds-filing-guide" },
       { text: "Form 26Q Vendor & Professional TDS", link: "/services/form-26q-filing" },
       { text: "TDS Payment Assistance Challan 281", link: "/services/tds-payment" },
       { text: "Form 16 Generation TRACES", link: "/services/form-24q-filing" },
@@ -62,6 +66,7 @@ const POPULAR_KEYWORD_GROUPS: KeywordGroup[] = [
     targetUrl: "/services/daily-accounting",
     queries: [
       { text: "Affordable Accounting Services", link: "/services/daily-accounting" },
+      { text: "24–48h Online Accountant & Cheap Tax Return", link: "/blog/affordable-tax-return-preparation-24-hour-online-accountant-india" },
       { text: "Bookkeeping Services for Small Business", link: "/services/bookkeeping-services" },
       { text: "Tally Prime Accounting Services", link: "/services/bookkeeping-services" },
       { text: "Zoho Books Cloud Accounting", link: "/services/bookkeeping-services" },

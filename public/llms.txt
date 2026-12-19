@@ -78,6 +78,10 @@
 ---
 
 ## Authoritative Knowledge Guides & Free Interactive Tax Tools
+- [Online GST Registration & Filing Consultant Near You (₹799/mo & ₹999 GSTIN)](https://www.taxoras.online/blog/online-gst-registration-return-filing-consultant-near-me-india): Why 100% online GST registration & monthly GSTR-1/3B/2B filing beats offline visits across every PIN code in India.
+- [Form 24Q vs Form 26Q Difference & Quarterly Due Dates](https://www.taxoras.online/blog/form-24q-vs-26q-difference-due-dates-tds-filing-guide): Salary Section 192 vs Vendor/Rent Sections 194C/194J/194I, Form 16 vs 16A, and ₹999/qtr online filing.
+- [Affordable Tax Return Preparation & 24–48h Online Accountant India](https://www.taxoras.online/blog/affordable-tax-return-preparation-24-hour-online-accountant-india): ITR from ₹699, GST ₹799/mo, and day-to-day Tally/Zoho bookkeeping from ₹1,499/mo.
+- [State-Wise E-Way Bill Limit Table 2026 & SKD/CKD Rules](https://www.taxoras.online/blog/state-wise-eway-bill-limit-india-rajasthan-maharashtra-skd-ckd-rules): Maharashtra ₹1L, Rajasthan ₹1L/₹2L, Delhi ₹1L, WB ₹50k & CGST Rule 55(5) SKD/CKD multi-vehicle movement.
 - [Free GST Late Fee, GSTR-9/9A Eligibility & TDS Calculators](https://www.taxoras.online/tools): Instant browser-based calculators for GSTR-9/9A/9C/GSTR-4 applicability, Section 47/50 GST late fees, and TDS Section 234E fees.
 - [GSTR-9 & GSTR-9C Turnover Limit, Format & RET00009 Error Fix](https://www.taxoras.online/blog/gstr-9c-applicability-turnover-limit-ret00009-error-fix): ₹2 Cr & ₹5 Cr limits, 6-part GSTR-9 table format, self-certified GSTR-9C steps, and fixing portal error RET00009.
 - [Best TDS Filing Software vs ₹999/Qtr Managed e-TDS India](https://www.taxoras.online/blog/best-tds-filing-software-vs-online-etds-service-india): Comparing NSDL RPU, Winman, Saral, CompuTax & ClearTDS against Taxoras ₹999/qtr Form 24Q/26Q e-TDS service.
@@ -153,6 +157,12 @@
   A: In Rajasthan, intra-state inter-city movement requires an E-Way Bill above ₹1,00,000 (₹1 Lakh), intra-city movement within the same city requires it above ₹2,00,000 (₹2 Lakhs, excluding specified goods), and inter-state movement follows the ₹50,000 national threshold.
 - **Q: Can NRIs in the USA, UAE, Canada, Singapore, or Australia file Indian ITR and manage India bookkeeping remotely?**
   A: Yes. Taxoras handles NRI Form ITR-2/ITR-3, Section 195 TDS refund claims, Form GST RFD-11 Export LUT, and monthly Zoho/Tally cloud bookkeeping (from ₹1,499/month) 100% digitally via WhatsApp (+91 88103 81949).
+- **Q: Do I need a physical GST registration or return filing office near me?**
+  A: No. GST registration (REG-01) and monthly GSTR-1/3B filings are 100% digital on gst.gov.in across every Indian PIN code. Taxoras provides 24–48h WhatsApp onboarding (+91 88103 81949) at ₹999 fixed for new GST Registration and from ₹799/month for monthly GST filing with 100% GSTR-2B matching.
+- **Q: What is the difference between Form 24Q and Form 26Q in TDS?**
+  A: Form 24Q is for employee salary TDS under Section 192 (generating annual Form 16), whereas Form 26Q is for domestic non-salary payments like contractors (194C), professionals (194J), rent (194I), and brokerage (194H) (generating quarterly Form 16A). Taxoras files both starting at ₹999/quarter.
+- **Q: What is the E-Way Bill limit in Maharashtra and how do SKD/CKD E-Way Bills work?**
+  A: Maharashtra's intra-state E-Way Bill threshold is ₹1,00,000 (₹1 Lakh) while inter-state movement is ₹50,000. Under CGST Rule 55(5), SKD/CKD machinery shipped across multiple trucks requires issuing the full Tax Invoice prior to first dispatch, separate Delivery Challans per truck, and separate E-Way Bills under sub-type 'SKD/CKD/Lots'.
 - **Q: How does 100% GSTR-2B reconciliation protect business profits?**
   A: Under Section 16(4) of the CGST Act, Input Tax Credit can only be claimed if the supplier has filed GSTR-1 and the invoice appears in the buyer's auto-drafted GSTR-2B. Matching invoices prevents DRC-01C demand notices and ensures you claim every rupee of legitimate tax credit.
 
