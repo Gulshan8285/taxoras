@@ -91,8 +91,32 @@ export const Navbar: React.FC = () => {
     }
   ];
 
+  const blogsWithInlineForm = [
+    "/blog/top-gst-service-providers-in-india",
+    "/blog/top-gst-service-providers-in-bangalore",
+    "/blog/top-gst-service-providers-in-mumbai",
+    "/blog/top-gst-service-providers-in-delhi-ncr",
+    "/blog/gst-return-filing-charges-per-month-india",
+    "/blog/cheap-gst-services-india-affordable-filing-comparison",
+    "/blog/best-tds-filing-software-vs-online-etds-service-india",
+    "/blog/gstr-9a-filing-meaning-applicability-status",
+  ];
+
+  const quoteHref =
+    pathname === "/"
+      ? "#enquire"
+      : pathname.startsWith("/services/")
+      ? "#service-enquiry"
+      : pathname === "/contact"
+      ? "#enquiry-form"
+      : pathname.startsWith("/locations/") && pathname.split("/").filter(Boolean).length === 3
+      ? "#enquiry-form"
+      : blogsWithInlineForm.includes(pathname)
+      ? "#blog-enquiry"
+      : "/contact#enquiry-form";
+
   return (
-    <div className="sticky top-3 sm:top-5 z-50 w-full px-4 sm:px-6 lg:px-8 pointer-events-none transition-all duration-200">
+    <div className="sticky top-0 pt-2.5 sm:pt-4 pb-2 z-50 w-full px-4 sm:px-6 lg:px-8 pointer-events-none transition-all duration-200">
       <div className="max-w-7xl mx-auto pointer-events-auto">
         
         {/* Systematic Floating Glassmorphic Capsule Navbar */}
@@ -272,13 +296,13 @@ export const Navbar: React.FC = () => {
             </a>
 
             {/* Get a Quote Capsule Button */}
-            <Link
-              href="/#enquire"
+            <a
+              href={quoteHref}
               className="inline-flex items-center gap-1.5 bg-brand-blue hover:bg-brand-blue-hover text-white text-xs font-bold px-4 py-2.5 rounded-full transition-all shadow-md hover:shadow-lg active:scale-95"
             >
               <span>Get a Quote</span>
               <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
+            </a>
           </div>
 
           {/* Mobile Actions: WhatsApp Icon + Hamburger Pill */}
@@ -379,14 +403,14 @@ export const Navbar: React.FC = () => {
                 <span>Enquire on WhatsApp</span>
               </a>
 
-              <Link
-                href="/#enquire"
+              <a
+                href={quoteHref}
                 onClick={() => setMobileMenuOpen(false)}
                 className="w-full flex items-center justify-center gap-2 bg-brand-blue hover:bg-brand-blue-hover text-white text-xs font-bold py-3 rounded-full shadow-md"
               >
                 <span>Get a Quote</span>
                 <ArrowRight className="w-4 h-4" />
-              </Link>
+              </a>
             </div>
           </div>
         )}

@@ -276,9 +276,12 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
         <section className="bg-white border-b border-surface-border py-10 sm:py-14">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">
-              <div className="flex items-center gap-2 mb-3">
+              <div className="flex flex-wrap items-center gap-2 mb-3">
                 <span className="text-xs font-bold text-teal bg-teal-light px-3 py-1 rounded-full uppercase tracking-wider">
                   {service.categoryLabel}
+                </span>
+                <span className="text-xs font-extrabold text-emerald-300 bg-emerald-950/70 border border-emerald-500/40 px-3 py-1 rounded-full">
+                  Transparent Fee: {priceInfo.label}
                 </span>
                 {service.heroBadge && (
                   <span className="text-xs font-semibold text-brand-blue bg-blue-50 px-3 py-1 rounded-full">
@@ -287,8 +290,9 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
                 )}
               </div>
 
-              <h1 className="text-2xl sm:text-4xl font-extrabold text-navy tracking-tight mb-4">
-                {service.title}
+              <h1 className="text-2xl sm:text-4xl font-extrabold text-navy tracking-tight mb-3">
+                {service.title}{" "}
+                <span className="text-amber-400 text-xl sm:text-2xl font-bold">({priceInfo.label})</span>
               </h1>
 
               <p className="text-sm sm:text-base text-text-muted leading-relaxed mb-6">
@@ -298,21 +302,29 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center gap-3">
                 <a
-                  href="#service-enquiry"
-                  className="inline-flex items-center gap-2 bg-brand-blue hover:bg-brand-blue-hover text-white text-xs sm:text-sm font-bold px-5 py-3 rounded-xl transition-all shadow-md active:scale-95"
+                  href={siteConfig.links.whatsappUrl(`${service.title} (${priceInfo.label})`)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white text-xs sm:text-sm font-bold px-5 py-3.5 rounded-xl transition-all shadow-md active:scale-95"
                 >
-                  <span>{service.ctaText}</span>
+                  <WhatsAppIcon className="w-4 h-4 shrink-0" />
+                  <span>{tailoredWhatsAppCta} ({priceInfo.label})</span>
+                </a>
+
+                <a
+                  href="#service-enquiry"
+                  className="inline-flex items-center gap-2 bg-brand-blue hover:bg-brand-blue-hover text-white text-xs sm:text-sm font-bold px-5 py-3.5 rounded-xl transition-all shadow-md active:scale-95"
+                >
+                  <span>Request Phone Callback</span>
                   <ArrowRight className="w-4 h-4" />
                 </a>
 
                 <a
-                  href={siteConfig.links.whatsappUrl(service.title)}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold px-5 py-3 rounded-xl transition-colors shadow-sm"
+                  href={siteConfig.links.phoneUrl}
+                  className="inline-flex items-center gap-2 bg-[#221A15] hover:bg-[#2C211B] text-[#FAF4EF] text-xs sm:text-sm font-semibold px-4 py-3.5 rounded-xl border border-surface-border transition-colors"
                 >
-                  <WhatsAppIcon className="w-4 h-4 shrink-0" />
-                  <span>{tailoredWhatsAppCta}</span>
+                  <Phone className="w-4 h-4 text-amber-400" />
+                  <span>{siteConfig.contact.phoneFormatted}</span>
                 </a>
               </div>
             </div>
@@ -464,11 +476,16 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
 
               {/* 8. Transparent Pricing & Scope */}
               <section className="bg-white rounded-2xl border border-surface-border p-6 sm:p-8 shadow-xs">
-                <h2 className="text-lg sm:text-xl font-bold text-navy mb-2">
-                  Transparent Pricing Approach
-                </h2>
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <h2 className="text-lg sm:text-xl font-bold text-navy">
+                    Transparent Pricing Approach
+                  </h2>
+                  <span className="text-xs font-extrabold text-emerald-300 bg-emerald-950/70 border border-emerald-500/40 px-3 py-1 rounded-full">
+                    Published Fee: {priceInfo.label}
+                  </span>
+                </div>
                 <p className="text-xs font-semibold text-brand-blue mb-4">
-                  Fee Structure: {service.pricingApproach.model}
+                  Fee Structure: {service.pricingApproach.model} ({priceInfo.label})
                 </p>
                 <p className="text-xs text-text-muted leading-relaxed mb-4">
                   {service.pricingApproach.description}
@@ -613,23 +630,36 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
             </div>
 
             {/* Right 4 Columns: Sticky Quick Contact, Related Services */}
-            <div className="lg:col-span-4 space-y-6">
+            <div className="lg:col-span-4 space-y-6 pb-16">
               
               {/* Quick Contact Card */}
               <div className="bg-white rounded-2xl border border-surface-border p-6 shadow-xs sticky top-24 space-y-5">
-                <h3 className="text-base font-bold text-navy pb-3 border-b border-surface-border">
-                  Quick Service Action
-                </h3>
+                <div className="pb-3 border-b border-surface-border flex items-center justify-between gap-2">
+                  <h3 className="text-base font-bold text-navy">
+                    Quick Service Action
+                  </h3>
+                  <span className="text-xs font-extrabold text-amber-300 bg-amber-950/70 border border-amber-500/40 px-2.5 py-1 rounded-lg">
+                    {priceInfo.label}
+                  </span>
+                </div>
 
-                <div className="space-y-3">
+                <div className="space-y-2.5">
                   <a
-                    href={siteConfig.links.whatsappUrl(service.title)}
+                    href={siteConfig.links.whatsappUrl(`${service.title} (${priceInfo.label})`)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold py-3 px-4 rounded-xl transition-colors shadow-sm text-center"
+                    className="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white text-xs font-bold py-3 px-4 rounded-xl transition-colors shadow-sm text-center"
                   >
                     <WhatsAppIcon className="w-4 h-4 shrink-0" />
-                    <span>{tailoredWhatsAppCta}</span>
+                    <span>WhatsApp Quote ({priceInfo.label})</span>
+                  </a>
+
+                  <a
+                    href="#service-enquiry"
+                    className="w-full flex items-center justify-center gap-2 bg-brand-blue hover:bg-brand-blue-hover text-white text-xs font-bold py-2.5 px-4 rounded-xl transition-colors text-center"
+                  >
+                    <span>Request Phone Callback</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
                   </a>
 
                   <a

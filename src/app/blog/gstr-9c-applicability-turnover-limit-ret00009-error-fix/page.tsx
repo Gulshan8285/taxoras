@@ -27,6 +27,7 @@ export const metadata: Metadata = {
     "what is gstr 9c",
     "gstr 9 format",
     "ret00009 error in gstr 9",
+    "ret00009 error in cmp 08",
     "how to file gstr 9 return",
     "gstr 9 due date"
   ],
@@ -184,10 +185,18 @@ export default function Gstr9cTurnoverRet00009GuidePage() {
               <li>&bull; <strong>Turnover above ₹5 Crore:</strong> <strong>Both GSTR-9 &amp; Self-Certified GSTR-9C are Mandatory</strong> (Due Date: <strong>31st December</strong>).</li>
               <li>&bull; <strong>Composition Dealers:</strong> File Annual <strong>Form GSTR-4</strong> (GSTR-9A is discontinued from FY 2019-20).</li>
             </ul>
-            <div className="pt-2">
-              <Link href="/tools#gstr9a-checker" className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-2.5 rounded-xl">
-                <span>Check Your Exact Annual Return Form Free</span>
+            <div className="pt-2 flex flex-wrap items-center gap-2.5">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-md"
+              >
+                <span>File GSTR-9 / 9C Before 31st Dec (WhatsApp)</span>
                 <ArrowRight className="w-3.5 h-3.5" />
+              </a>
+              <Link href="/tools#gstr9a-checker" className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-2.5 rounded-xl">
+                <span>Check Annual Return Form Free</span>
               </Link>
             </div>
           </section>
@@ -267,16 +276,16 @@ export default function Gstr9cTurnoverRet00009GuidePage() {
           <section className="bg-rose-950/25 border border-rose-500/40 rounded-2xl p-6 space-y-3">
             <div className="flex items-center gap-2 text-rose-300 font-bold text-base sm:text-lg">
               <AlertTriangle className="w-5 h-5 text-rose-400" />
-              <span>3. How to Fix &quot;RET00009: Return Already Under Process&quot; Error in GSTR-9</span>
+              <span>3. How to Fix &quot;RET00009: Return Already Under Process&quot; Error in GSTR-9 &amp; CMP-08</span>
             </div>
             <p className="text-xs sm:text-sm text-[#FAF4EF]/90 leading-relaxed">
-              During peak December filing days, clicking <em>Compute Liabilities</em> or <em>Proceed to File</em> on GSTR-9 can trigger error <strong>RET00009</strong>. Follow this exact 4-step recovery:
+              During peak deadline days, clicking <em>Compute Liabilities</em>, <em>Set-Off Liability</em>, or <em>Proceed to File</em> on <strong>GSTR-9</strong> or quarterly Composition <strong>Form CMP-08</strong> can trigger error <strong>RET00009</strong>. Follow this exact 4-step recovery:
             </p>
             <ol className="list-decimal pl-5 space-y-1.5 text-xs sm:text-sm text-[#D4A373]">
-              <li><strong>Stop Clicking Immediately:</strong> Repeated submissions re-queue your GSTIN lock and extend the freeze.</li>
-              <li><strong>Wait 24 Hours &amp; Check Track Return Status:</strong> Log in via an Incognito window and check <em>Services &rarr; Returns &rarr; Track Return Status</em> to see if status moved to &quot;Ready to File&quot;.</li>
-              <li><strong>Re-Download System Computed GSTR-9 PDF:</strong> Once unlocked, verify Table 8A and Table 9 figures did not reset before clicking Proceed to File.</li>
-              <li><strong>Raise Self-Service Grievance (If Stuck &gt; 48h):</strong> Submit a ticket on <code className="text-amber-300">selfservice.gstsystem.in</code> under category <em>GSTR-9 Technical Error RET00009</em> with full-screen timestamp proof so your filing attempt prior to deadline is documented.</li>
+              <li><strong>Stop Clicking Immediately:</strong> Repeated submissions re-queue your GSTIN lock on both GSTR-9 and CMP-08 and extend the backend freeze.</li>
+              <li><strong>Wait 24 Hours &amp; Check Track Return Status:</strong> Log in via an Incognito window and check <em>Services &rarr; Returns &rarr; Track Return Status</em> (and Electronic Cash Ledger for CMP-08 challan PMT-06 credit) to see if status moved to &quot;Ready to File&quot;.</li>
+              <li><strong>Re-Download System Computed PDF:</strong> Once unlocked, verify Table 8A/9 (for GSTR-9) or Table 3 outward/RCM tax offset (for CMP-08) did not reset before clicking Proceed to File.</li>
+              <li><strong>Raise Self-Service Grievance (If Stuck &gt; 48h):</strong> Submit a ticket on <code className="text-amber-300">selfservice.gstsystem.in</code> under category <em>Technical Error RET00009 (GSTR-9 / CMP-08)</em> with full-screen timestamp proof so your timely filing attempt is documented.</li>
             </ol>
           </section>
 

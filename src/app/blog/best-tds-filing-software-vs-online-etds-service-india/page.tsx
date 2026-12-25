@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/common/FloatingWhatsApp";
+import { EnquiryForm } from "@/components/common/EnquiryForm";
 import { siteConfig } from "@/config/siteConfig";
 import {
   HelpCircle,
@@ -15,13 +16,17 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Best TDS Filing Software vs ₹999 Online e-TDS India (2026)",
+  title: "TDS Software Price India vs ₹999/Qtr Managed e-TDS (2026)",
   description:
-    "Comparing TDS software in Bangalore, Chennai, Kolkata & India (NSDL RPU, Winman, Saral TDS, CompuTax, ClearTDS) vs Taxoras ₹999/qtr managed Form 24Q & 26Q e-TDS service.",
+    "Compare 2026 TDS software price in Bangalore, Chennai, Delhi & Kolkata (RPU ₹0 vs Winman/Saral/ClearTDS ₹5k–₹15k/yr) vs Taxoras ₹999/qtr done-for-you 24Q/26Q filing.",
   keywords: [
+    "tds software",
+    "tds software price",
     "tds software bangalore",
     "tds software in bangalore",
     "tds software in chennai",
+    "tds software chennai",
+    "tds software in delhi",
     "tds software in kolkata",
     "e tds filing in bangalore",
     "best tds filing software india",
@@ -171,13 +176,37 @@ export default function TdsSoftwareVsManagedEtdsPage() {
             <p className="text-xs sm:text-sm text-[#FAF4EF]/90 leading-relaxed">
               <strong>CA Practices &amp; 500+ Employee Corporates</strong> benefit from multi-TAN desktop/cloud suites like <strong>Saral TDS, Winman TDS, CompuTax, or ClearTDS</strong>. However, <strong>Startups, SMEs &amp; Agencies (1 TAN)</strong> save both license fees (₹5,000–₹15,000/yr) and FVU/TRACES errors by using <strong>Taxoras Assisted e-TDS Filing (From ₹999/quarter)</strong> — simply share salary/vendor Excel + Challan 281, and get your filed token &amp; Form 16/16A ready.
             </p>
-            <div className="pt-1">
-              <Link href="/tools#tds-calculator" className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-2.5 rounded-xl">
-                <span>Calculate TDS Rate &amp; Sec 234E Late Fee Free</span>
+            <div className="pt-2 flex flex-wrap items-center gap-2.5">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-md"
+              >
+                <span>Outsource e-TDS @ ₹999/Qtr (WhatsApp)</span>
                 <ArrowRight className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href="#blog-enquiry"
+                className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-2.5 rounded-xl"
+              >
+                <span>Request Phone Callback</span>
+              </a>
+              <Link href="/tools#tds-calculator" className="inline-flex items-center gap-1.5 bg-[#2A1E15] hover:bg-[#38281C] text-amber-300 font-semibold text-xs px-3.5 py-2.5 rounded-xl border border-[#3D2B1F]">
+                <span>Free TDS Calculator</span>
               </Link>
             </div>
           </section>
+
+          <div id="blog-enquiry" className="scroll-mt-24">
+            <EnquiryForm
+              compact
+              initialService="TDS Return Filing"
+              sourceContext="blog_tds_software_vs_managed"
+              title="Skip ₹10,000/yr TDS Software — File 24Q & 26Q @ ₹999/Quarter"
+              subtitle="Share salary/vendor Excel + Challan 281. Our compliance desk validates CSI, generates FVU & readies Form 16/16A."
+            />
+          </div>
 
           {/* Software Comparison Table */}
           <section className="space-y-4">
@@ -204,7 +233,7 @@ export default function TdsSoftwareVsManagedEtdsPage() {
                   <tr>
                     <td className="p-3 sm:p-4 font-bold text-amber-200">Saral TDS / Winman / CompuTax</td>
                     <td className="p-3 sm:p-4 text-[#C5A880]">Windows Desktop License</td>
-                    <td className="p-3 sm:p-4 text-[#C5A880]">CA firms &amp; multi-client tax desks in Bengaluru/Chennai</td>
+                    <td className="p-3 sm:p-4 text-[#C5A880]">Multi-client tax practices &amp; multi-TAN desks in Bengaluru/Chennai/Delhi</td>
                     <td className="p-3 sm:p-4 text-[#C5A880]">Automated FVU (Requires trained staff)</td>
                   </tr>
                   <tr>

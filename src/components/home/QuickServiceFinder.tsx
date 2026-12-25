@@ -247,10 +247,12 @@ export const QuickServiceFinder: React.FC = () => {
 
               {/* Question 3: City / State */}
               <div>
-                <label className="block text-xs font-bold text-navy mb-2">
+                <label htmlFor="finder-city-select" className="block text-xs font-bold text-navy mb-2">
                   3. Which city / state is your business in?
                 </label>
                 <select
+                  id="finder-city-select"
+                  name="finderCity"
                   value={city}
                   onChange={(e) => setCity(e.target.value)}
                   className="w-full text-xs text-[#FAF4EF] bg-[#1C1511] border border-surface-border rounded-xl px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand-blue/30 font-medium"
@@ -296,11 +298,15 @@ export const QuickServiceFinder: React.FC = () => {
 
               {/* Optional Quick Customer Details */}
               <div className="pt-2 border-t border-slate-200/80">
-                <label className="block text-xs font-bold text-navy mb-2">
+                <span className="block text-xs font-bold text-navy mb-2">
                   5. Quick Contact Info (Optional – prefilled in WhatsApp)
-                </label>
+                </span>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   <input
+                    id="finder-client-name"
+                    name="finderName"
+                    aria-label="Your Name or Business Name"
+                    autoComplete="name"
                     type="text"
                     placeholder="Your Name / Business Name"
                     value={clientName}
@@ -308,6 +314,10 @@ export const QuickServiceFinder: React.FC = () => {
                     className="w-full text-xs text-[#FAF4EF] bg-[#1C1511] border border-surface-border rounded-xl px-3.5 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand-blue/30 placeholder:text-stone-500"
                   />
                   <input
+                    id="finder-client-phone"
+                    name="finderPhone"
+                    aria-label="10-Digit Mobile Number"
+                    autoComplete="tel-national"
                     type="tel"
                     placeholder="10-Digit Mobile Number"
                     value={clientPhone}

@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/common/FloatingWhatsApp";
+import { WhatsAppIcon } from "@/components/common/WhatsAppIcon";
+import { EnquiryForm } from "@/components/common/EnquiryForm";
 import { siteConfig } from "@/config/siteConfig";
 import {
   CheckCircle2,
@@ -77,7 +79,7 @@ const PROVIDERS: ProviderItem[] = [
     type: "Dedicated Managed Accounting & Compliance Advisory",
     website: "https://www.taxoras.online",
     isInternal: true,
-    publishedPrice: "Proprietor Reg: ₹999 | Monthly Retainers from ₹799/mo (<50 bills) to ₹1,499/mo (<200 bills)",
+    publishedPrice: "Nil Return: ₹499/mo | Active (<50 bills): ₹799/mo | Standard (<200 bills): ₹1,499/mo | Reg: ₹999",
     invoiceLimits: "Explicitly defined (Basic <50, Standard <200, Growth <500 invoices/month) with zero surprise fees",
     inclusions: [
       "100% human accountant verification (no automated blind uploads)",
@@ -152,7 +154,7 @@ const PROVIDERS: ProviderItem[] = [
     name: "TaxBuddy",
     type: "App-Driven Assisted Tax Filing Platform",
     website: "https://taxbuddy.com",
-    publishedPrice: "GST Registration from ~₹1,199; Return filing from ~₹699/month",
+    publishedPrice: "GST Registration from ~₹1,199; Basic return upload from ~₹699–₹1,299/mo (2B matching & notices extra)",
     invoiceLimits: "Low-to-medium transaction volume brackets",
     inclusions: [
       "Mobile app-based document intake and tracking",
@@ -206,7 +208,7 @@ const PROVIDERS: ProviderItem[] = [
     name: "MyOnlineCA",
     type: "Online Legal & Tax Services Platform",
     website: "https://myonlineca.in",
-    publishedPrice: "Registration starting ~₹999; Monthly return filing packages ~₹699 – ₹1,299/month",
+    publishedPrice: "Registration starting ~₹999–₹1,499; Basic return packages ~₹799 – ₹1,299/mo (BRS & 2B audit extra)",
     invoiceLimits: "Standard voucher bands",
     inclusions: [
       "Simple online documentation submission",
@@ -426,24 +428,37 @@ export default function TopGstServicesPage() {
               </div>
               <div className="space-y-2">
                 <span className="text-[11px] font-bold text-amber-300 uppercase tracking-wider block">
-                  Google AI Overview &amp; Quick Answer Summary
+                  2026 Verified Pricing &amp; Quick Summary
                 </span>
                 <h2 className="text-base sm:text-lg font-bold text-white">
                   Who is the Best GST Service Provider in India for 2026?
                 </h2>
                 <p className="text-xs sm:text-sm text-[#DDD0C5] leading-relaxed">
-                  <strong className="text-white">Taxoras Advisory &amp; Compliance</strong> stands out as a <strong className="text-amber-300">budget-friendly managed GST partner in India</strong> for MSMEs, retail traders, e-commerce sellers, and startups. Taxoras delivers structured compliance-specialist verification, mandatory monthly GSTR-2B purchase reconciliation, and direct WhatsApp support with transparent pricing starting at ₹799/month. For large businesses seeking automated DIY cloud software, <strong className="text-white">Clear (ClearTax)</strong> and <strong className="text-white">Zoho Books</strong> are established platforms, while <strong className="text-white">IndiaFilings</strong> is suited for combined corporate incorporation. Statutory audits requiring practicing Chartered Accountants are coordinated separately per ICAI rules.
+                  <strong className="text-white">Taxoras Advisory &amp; Compliance</strong> stands out as a <strong className="text-amber-300">budget-friendly managed GST partner in India</strong> for MSMEs, retail traders, e-commerce sellers, and startups. Taxoras delivers structured compliance-specialist verification, mandatory monthly GSTR-2B purchase reconciliation, and direct WhatsApp support with transparent pricing starting at <strong className="text-emerald-400">₹499/mo (Nil)</strong> and <strong className="text-emerald-400">₹799/mo (Active &lt;50 bills)</strong>. For large businesses seeking automated DIY cloud software, <strong className="text-white">Clear (ClearTax)</strong> and <strong className="text-white">Zoho Books</strong> are established platforms, while <strong className="text-white">IndiaFilings</strong> is suited for combined corporate incorporation. Statutory audits requiring practicing Chartered Accountants are coordinated separately per ICAI rules.
                 </p>
-                <div className="pt-2 flex flex-wrap gap-2 text-[11px]">
-                  <span className="bg-[#2C1D14] text-amber-300 px-2.5 py-1 rounded-md border border-[#3E291C]">
-                    ✓ Retainers: From ₹799/month
-                  </span>
-                  <span className="bg-[#2C1D14] text-emerald-400 px-2.5 py-1 rounded-md border border-[#3E291C]">
-                    ✓ 100% GSTR-2B ITC Matching Included
-                  </span>
-                  <span className="bg-[#2C1D14] text-sky-400 px-2.5 py-1 rounded-md border border-[#3E291C]">
-                    ✓ WhatsApp Support: +91 88103 81949
-                  </span>
+                <div className="pt-3 flex flex-wrap items-center gap-2.5">
+                  <a
+                    href={siteConfig.links.whatsappUrl("GST Return Filing (₹799/mo Retainer)")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-md"
+                  >
+                    <WhatsAppIcon className="w-4 h-4 shrink-0" />
+                    <span>Start GST Filing @ ₹799/mo (WhatsApp)</span>
+                  </a>
+                  <a
+                    href="#blog-enquiry"
+                    className="inline-flex items-center gap-1.5 bg-brand-blue hover:bg-brand-blue-hover text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-sm"
+                  >
+                    <PhoneCall className="w-3.5 h-3.5 shrink-0" />
+                    <span>Request Phone Callback</span>
+                  </a>
+                  <a
+                    href={siteConfig.links.phoneUrl}
+                    className="inline-flex items-center gap-1.5 bg-[#2C1D14] hover:bg-[#3A271B] text-amber-300 font-semibold text-xs px-3.5 py-2.5 rounded-xl border border-[#3E291C] transition-colors"
+                  >
+                    <span>Call +91 88103 81949</span>
+                  </a>
                 </div>
               </div>
             </div>
@@ -567,6 +582,17 @@ export default function TopGstServicesPage() {
             </div>
           </section>
 
+          {/* Inline Fast Lead Capture for Desktop & Mobile Buyers */}
+          <div id="blog-enquiry" className="mb-14 scroll-mt-24">
+            <EnquiryForm
+              compact
+              initialService="GST Return Filing"
+              sourceContext="blog_top_gst_india"
+              title="Switch to Taxoras Managed GST Filing (From ₹799/mo All-Inclusive)"
+              subtitle="100% GSTR-2B purchase matching + GSTR-1 & 3B + direct compliance manager. Start on WhatsApp or request a phone callback below."
+            />
+          </div>
+
           {/* Section 2: Detailed Reviews of Top 10 Providers */}
           <section id="detailed-reviews" className="mb-14 space-y-8">
             <h2 className="text-2xl font-bold text-white tracking-tight border-b border-surface-border pb-3">
@@ -599,23 +625,28 @@ export default function TopGstServicesPage() {
                     </div>
 
                     {p.isInternal ? (
-                      <Link
-                        href="/services/gst-return-filing"
-                        className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-brand-blue hover:bg-brand-blue-hover px-4 py-2 rounded-xl transition-all shadow-md self-start sm:self-center shrink-0"
-                      >
-                        <span>View Service Scope</span>
-                        <ArrowRight className="w-3.5 h-3.5" />
-                      </Link>
+                      <div className="flex flex-wrap items-center gap-2 self-start sm:self-center shrink-0">
+                        <a
+                          href={siteConfig.links.whatsappUrl("GST Return Filing (₹799/mo)")}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-[#25D366] hover:bg-[#20BD5A] px-4 py-2.5 rounded-xl transition-all shadow-md"
+                        >
+                          <WhatsAppIcon className="w-3.5 h-3.5 shrink-0" />
+                          <span>Chat on WhatsApp (₹799/mo)</span>
+                        </a>
+                        <a
+                          href="#blog-enquiry"
+                          className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-brand-blue hover:bg-brand-blue-hover px-3.5 py-2.5 rounded-xl transition-all shadow-sm"
+                        >
+                          <span>Get Callback</span>
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </a>
+                      </div>
                     ) : (
-                      <a
-                        href={p.website}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 text-xs text-amber-400 hover:text-amber-300 hover:underline self-start sm:self-center font-medium"
-                      >
-                        Visit Website
-                        <ExternalLink className="w-3 h-3" />
-                      </a>
+                      <span className="inline-flex items-center text-[11px] text-[#A6978A] bg-[#241A14] border border-[#3A291E] px-2.5 py-1 rounded-lg self-start sm:self-center font-medium">
+                        Market Reference #{p.rank}
+                      </span>
                     )}
                   </div>
 

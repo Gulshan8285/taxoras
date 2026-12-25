@@ -91,6 +91,47 @@ export const HeroSection: React.FC = () => {
               </a>
             </div>
 
+            {/* Direct Core Money Service Quick-Jump Pills (Passes #1 Homepage Crawl Priority & 1-Click Price Clarity) */}
+            <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2 pt-1 text-xs">
+              <Link
+                href="/services/gst-return-filing"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-amber-300 border border-amber-600/30 font-semibold transition-colors"
+              >
+                <span>GST Return Filing (₹799/mo)</span>
+                <ArrowRight className="w-3 h-3" />
+              </Link>
+              <Link
+                href="/services/gst-registration"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
+              >
+                <span>GST Registration (₹999)</span>
+              </Link>
+              <Link
+                href="/services/tds-return-filing"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
+              >
+                <span>TDS 24Q/26Q (₹999/qtr)</span>
+              </Link>
+              <Link
+                href="/services/daily-accounting"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
+              >
+                <span>Accounting (₹1,499/mo)</span>
+              </Link>
+              <Link
+                href="/services/income-tax-return"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
+              >
+                <span>ITR Filing (₹699+)</span>
+              </Link>
+              <Link
+                href="/services/balance-sheet"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
+              >
+                <span>Balance Sheet &amp; P&amp;L</span>
+              </Link>
+            </div>
+
             {/* 4 Supporting Value Points */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-6 border-t border-surface-border text-left">
               <div className="bg-white/80 p-2.5 rounded-xl border border-surface-border/70 shadow-xs">

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/common/FloatingWhatsApp";
+import { EnquiryForm } from "@/components/common/EnquiryForm";
 import { siteConfig } from "@/config/siteConfig";
 import {
   HelpCircle,
@@ -218,17 +219,41 @@ export default function Gstr9aGuidePage() {
               <p>
                 <strong>Current Status (Important):</strong> <strong>GSTR-9A is discontinued from FY 2019-20 onwards.</strong> Composition taxpayers now file quarterly <strong>CMP-08</strong> challans and one annual <strong>Form GSTR-4</strong> (due 30th June) instead of GSTR-9A. Form GSTR-9A only existed for <strong>FY 2017-18 and FY 2018-19</strong> (where it was also made optional via Notification 47/2019-CT).
               </p>
-              <div className="pt-2">
-                <Link
-                  href="/tools#gstr9a-checker"
+              <div className="pt-2 flex flex-wrap items-center gap-2.5">
+                <a
+                  href={whatsappInquiryUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-colors shadow-md"
+                >
+                  <span>File Composition GSTR-4 / CMP-08 / GSTR-9 (WhatsApp)</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </a>
+                <a
+                  href="#blog-enquiry"
                   className="inline-flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs px-4 py-2.5 rounded-xl transition-colors"
                 >
-                  <span>Open Free GSTR-9 / 9A / GSTR-4 Eligibility Checker</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
+                  <span>Request Phone Callback</span>
+                </a>
+                <Link
+                  href="/tools#gstr9a-checker"
+                  className="inline-flex items-center gap-1.5 bg-[#2A1E15] hover:bg-[#38281C] text-amber-300 font-semibold text-xs px-3.5 py-2.5 rounded-xl border border-[#3D2B1F]"
+                >
+                  <span>Free GSTR-9 / GSTR-4 Checker</span>
                 </Link>
               </div>
             </div>
           </section>
+
+          <div id="blog-enquiry" className="scroll-mt-24">
+            <EnquiryForm
+              compact
+              initialService="GST Annual Return Filing (GSTR-9 & 9C)"
+              sourceContext="blog_gstr_9a_status"
+              title="Need Composition GSTR-4 / CMP-08 or Annual GSTR-9 Filing?"
+              subtitle="From ₹799 for quarterly CMP-08 / monthly GST and ₹1,999 for 12-month GSTR-9 reconciliation. Start on WhatsApp or request a callback."
+            />
+          </div>
 
           {/* Comparison Table */}
           <section className="space-y-4">

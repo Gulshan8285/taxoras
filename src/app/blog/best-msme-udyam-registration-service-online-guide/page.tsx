@@ -230,24 +230,30 @@ export default function BestMsmeUdyamRegistrationPage() {
               </div>
               <div className="space-y-2">
                 <span className="text-[11px] font-bold text-amber-300 uppercase tracking-wider block">
-                  Google AI Overview &amp; Quick Answer Summary
+                  2026 Verified Fee &amp; Quick Summary
                 </span>
                 <h2 className="text-base sm:text-lg font-bold text-white">
                   What is the Best MSME Udyam Registration Service in India?
                 </h2>
                 <p className="text-xs sm:text-sm text-[#DDD0C5] leading-relaxed">
-                  <strong className="text-white">Taxoras Advisory &amp; Compliance</strong> is the <strong className="text-amber-300">#1 assisted MSME Udyam registration service in India</strong> for small businesses, retail traders, manufacturers, and startups. While the Ministry of MSME levies <strong className="text-white">₹0 government fee</strong> on the official portal (<code className="text-amber-300">udyamregistration.gov.in</code>), thousands of businesses experience application rejection due to incorrect 5-digit NIC code mapping or PAN-Aadhaar verification mismatches. For a modest professional assistance fee (₹499 to ₹999), Taxoras handles end-to-end data verification, coordinates Aadhaar OTP validation, ensures legal protection under the <strong className="text-white">Section 43B(h) 45-day payment rule</strong>, and delivers your official QR-coded Udyam Certificate within 24 hours.
+                  <strong className="text-white">Taxoras Advisory &amp; Compliance</strong> is a trusted <strong className="text-amber-300">assisted MSME Udyam registration service in India</strong> for small businesses, retail traders, manufacturers, and startups. While the Ministry of MSME levies <strong className="text-white">₹0 government fee</strong> on the official portal (<code className="text-amber-300">udyamregistration.gov.in</code>), thousands of businesses experience application rejection due to incorrect 5-digit NIC code mapping or PAN-Aadhaar verification mismatches. For a transparent professional assistance fee (<strong className="text-emerald-400">₹499 flat</strong>), Taxoras handles end-to-end NIC verification, coordinates Aadhaar OTP validation, ensures eligibility under the <strong className="text-white">Section 43B(h) 45-day payment rule</strong>, and delivers your official QR-coded Udyam Certificate within 24 hours.
                 </p>
-                <div className="pt-2 flex flex-wrap gap-2 text-[11px]">
-                  <span className="bg-[#2C1D14] text-amber-300 px-2.5 py-1 rounded-md border border-[#3E291C]">
-                    ✓ Official Govt Fee: ₹0
-                  </span>
-                  <span className="bg-[#2C1D14] text-emerald-400 px-2.5 py-1 rounded-md border border-[#3E291C]">
-                    ✓ Turnaround: Under 24 Hours
-                  </span>
-                  <span className="bg-[#2C1D14] text-sky-400 px-2.5 py-1 rounded-md border border-[#3E291C]">
-                    ✓ WhatsApp Support: +91 88103 81949
-                  </span>
+                <div className="pt-3 flex flex-wrap items-center gap-2.5">
+                  <a
+                    href={siteConfig.links.whatsappUrl("MSME Udyam Registration (₹499 Assisted)")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-md"
+                  >
+                    <span>Get Udyam Certificate @ ₹499 (WhatsApp)</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </a>
+                  <a
+                    href={siteConfig.links.phoneUrl}
+                    className="inline-flex items-center gap-1.5 bg-[#2C1D14] hover:bg-[#3A271B] text-amber-300 font-semibold text-xs px-3.5 py-2.5 rounded-xl border border-[#3E291C] transition-colors"
+                  >
+                    <span>Call +91 88103 81949</span>
+                  </a>
                 </div>
               </div>
             </div>

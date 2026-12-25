@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/common/FloatingWhatsApp";
+import { WhatsAppIcon } from "@/components/common/WhatsAppIcon";
+import { EnquiryForm } from "@/components/common/EnquiryForm";
 import { siteConfig } from "@/config/siteConfig";
 import {
   CheckCircle2,
@@ -260,7 +262,7 @@ export default function GstReturnFilingChargesIndiaPage() {
                 <Clock className="w-3.5 h-3.5 text-amber-400" /> 10 min read
               </span>
               <span className="text-xs font-semibold text-emerald-300 bg-emerald-950/60 border border-emerald-600/30 px-2.5 py-0.5 rounded-full flex items-center gap-1">
-                <UserCheck className="w-3 h-3 text-emerald-400" /> CA Reviewed
+                <UserCheck className="w-3 h-3 text-emerald-400" /> Specialist Verified
               </span>
             </div>
 
@@ -295,7 +297,7 @@ export default function GstReturnFilingChargesIndiaPage() {
               </div>
               <div>
                 <span className="text-[11px] font-bold text-amber-300 uppercase tracking-wider block">
-                  Google AI Overview &amp; Quick Answer Summary
+                  2026 Verified Fee Schedule &amp; Quick Summary
                 </span>
                 <h2 className="text-lg sm:text-xl font-bold text-white">
                   How Much Are GST Return Filing Charges Per Month in India?
@@ -304,19 +306,32 @@ export default function GstReturnFilingChargesIndiaPage() {
             </div>
 
             <p className="text-xs sm:text-sm text-[#DDD0C5] leading-relaxed">
-              In India for 2026, <strong className="text-white font-semibold">GST return filing charges per month</strong> average between <strong className="text-white">₹500 to ₹3,000 per month</strong> for small businesses and traders, while nil filers pay around <strong className="text-white">₹200 to ₹500</strong>. At <strong className="text-amber-300">Taxoras Advisory &amp; Compliance</strong>, monthly retainers are transparently fixed at <strong className="text-emerald-400 font-bold">₹799/month</strong> for up to 50 invoices and <strong className="text-white font-bold">₹1,499/month</strong> for up to 200 invoices, with <strong className="text-white">100% GSTR-2B Input Tax Credit (ITC) reconciliation and WhatsApp CA support included</strong> at no extra cost.
+              In India for 2026, <strong className="text-white font-semibold">GST return filing charges per month</strong> average between <strong className="text-white">₹500 to ₹3,000 per month</strong> for small businesses and traders, while nil filers pay around <strong className="text-white">₹200 to ₹500</strong>. At <strong className="text-amber-300">Taxoras Advisory &amp; Compliance</strong>, monthly retainers are transparently fixed at <strong className="text-emerald-400 font-bold">₹499/mo (Nil)</strong>, <strong className="text-emerald-400 font-bold">₹799/month</strong> for up to 50 invoices, and <strong className="text-white font-bold">₹1,499/month</strong> for up to 200 invoices, with <strong className="text-white">100% GSTR-2B Input Tax Credit (ITC) reconciliation and dedicated WhatsApp compliance support included</strong> at no extra cost.
             </p>
 
-            <div className="pt-2 flex flex-wrap gap-2 text-[11px]">
-              <span className="bg-[#2C1D14] text-amber-300 px-3 py-1 rounded-md border border-[#3E291C] font-semibold">
-                ✓ Nil Filers: ₹499/mo
-              </span>
-              <span className="bg-[#2C1D14] text-emerald-400 px-3 py-1 rounded-md border border-[#3E291C] font-semibold">
-                ✓ Small Business (&lt;50 bills): ₹799/mo flat
-              </span>
-              <span className="bg-[#2C1D14] text-sky-400 px-3 py-1 rounded-md border border-[#3E291C] font-semibold">
-                ✓ WhatsApp Support: +91 88103 81949
-              </span>
+            <div className="pt-2 flex flex-wrap items-center gap-2.5">
+              <a
+                href={siteConfig.links.whatsappUrl("Monthly GST Return Filing (₹499 Nil / ₹799 Active)")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-md"
+              >
+                <WhatsAppIcon className="w-4 h-4 shrink-0" />
+                <span>Start GST Filing @ ₹499–₹799/mo (WhatsApp)</span>
+              </a>
+              <a
+                href="#blog-enquiry"
+                className="inline-flex items-center gap-1.5 bg-brand-blue hover:bg-brand-blue-hover text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-sm"
+              >
+                <span>Request Phone Callback</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href={siteConfig.links.phoneUrl}
+                className="inline-flex items-center gap-1.5 bg-[#2C1D14] hover:bg-[#3A271B] text-amber-300 font-semibold text-xs px-3.5 py-2.5 rounded-xl border border-[#3E291C] transition-colors"
+              >
+                <span>Call +91 88103 81949</span>
+              </a>
             </div>
           </section>
 
@@ -413,6 +428,16 @@ export default function GstReturnFilingChargesIndiaPage() {
               </table>
             </div>
           </section>
+
+          <div id="blog-enquiry" className="scroll-mt-24">
+            <EnquiryForm
+              compact
+              initialService="GST Return Filing"
+              sourceContext="blog_gst_charges_per_month"
+              title="Lock In Your Fixed Monthly GST Retainer (₹499 Nil | ₹799 Active)"
+              subtitle="Zero hidden GSTR-2B reconciliation add-ons. Get your exact monthly fee on WhatsApp or request a phone callback."
+            />
+          </div>
 
           {/* Section: Different GST Returns & Filing Schedules */}
           <section className="bg-[#1B1410] rounded-2xl border border-[#2C211A] p-6 sm:p-8 space-y-6 shadow-xl">

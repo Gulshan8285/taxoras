@@ -3,6 +3,8 @@ import Link from "next/link";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/common/FloatingWhatsApp";
+import { WhatsAppIcon } from "@/components/common/WhatsAppIcon";
+import { EnquiryForm } from "@/components/common/EnquiryForm";
 import { siteConfig } from "@/config/siteConfig";
 import {
   CheckCircle2,
@@ -105,8 +107,8 @@ const MUMBAI_PROVIDERS: MumbaiProviderItem[] = [
     type: "Enterprise SaaS & Self-Service Filing Software",
     location: "National Cloud Platform (Offices in Mumbai & Bengaluru)",
     website: "https://cleartax.in",
-    publishedPrice: "DIY Software from ₹4,999/yr; Assisted CA Filing from ₹1,200 to ₹3,500/month",
-    turnaroundTime: "Instant software computation; 2 to 4 working days for CA assisted review",
+    publishedPrice: "DIY Software from ₹4,999/yr; Assisted Specialist Filing from ₹1,200 to ₹3,500/month",
+    turnaroundTime: "Instant software computation; 2 to 4 working days for assisted review",
     inclusions: [
       "Automated Tally, Busy, and ERP Excel integrations",
       "GSTR-1, GSTR-3B auto-population engine",
@@ -114,7 +116,7 @@ const MUMBAI_PROVIDERS: MumbaiProviderItem[] = [
       "Basic AI matching for vendor discrepancies"
     ],
     limitations: [
-      "Assisted CA plan requires higher subscription tiers",
+      "Assisted plan requires higher subscription tiers",
       "Communication routed via central helpdesk ticketing rather than direct WhatsApp accountant",
       "Add-on charges apply for notice replies and past return rectifications"
     ],
@@ -416,15 +418,49 @@ export default function TopGstServiceProvidersInMumbaiPage() {
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 space-y-12">
           
           {/* Quick Summary Callout */}
-          <section className="bg-blue-50/70 rounded-2xl border border-blue-200 p-6 sm:p-8 space-y-3">
+          <section className="bg-blue-50/70 rounded-2xl border border-blue-200 p-6 sm:p-8 space-y-4">
             <h2 className="text-base font-bold text-navy flex items-center gap-2">
               <Sparkles className="w-5 h-5 text-brand-blue" />
-              <span>Key Takeaway: The Mumbai GST Landscape in 2026</span>
+              <span>2026 Mumbai GST Pricing &amp; Quick Summary</span>
             </h2>
             <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-              While full-service South Mumbai CA firms charge ₹5,000 to ₹15,000/month, and some online aggregators charge extra for purchase reconciliations, <strong>Taxoras Advisory & Compliance</strong> offers structured compliance-specialist review, GSTR-2B purchase matching, and Maharashtra Professional Tax coordination at a transparent fixed fee of <strong>₹799 to ₹1,499/month</strong> (with statutory audits coordinated separately via practicing CAs).
+              While full-service South Mumbai CA firms charge ₹5,000 to ₹15,000/month, and some online aggregators charge extra for purchase reconciliations, <strong>Taxoras Advisory &amp; Compliance</strong> offers structured compliance-specialist review, GSTR-2B purchase matching, and Maharashtra Professional Tax (PTEC/PTRC) coordination at a transparent fixed fee of <strong>₹499/mo (Nil) and ₹799 to ₹1,499/month (Active)</strong> (with statutory audits coordinated separately via practicing CAs).
             </p>
+            <div className="flex flex-wrap items-center gap-2.5 pt-1">
+              <a
+                href={siteConfig.links.whatsappUrl("GST Return Filing", "Mumbai")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-md"
+              >
+                <WhatsAppIcon className="w-4 h-4 shrink-0" />
+                <span>WhatsApp Mumbai GST Desk (₹799/mo)</span>
+              </a>
+              <a
+                href="#blog-enquiry"
+                className="inline-flex items-center gap-1.5 bg-brand-blue hover:bg-brand-blue-hover text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-sm"
+              >
+                <PhoneCall className="w-3.5 h-3.5 shrink-0" />
+                <span>Request Phone Callback</span>
+              </a>
+              <a
+                href={siteConfig.links.phoneUrl}
+                className="inline-flex items-center gap-1.5 bg-[#241A14] text-amber-300 font-semibold text-xs px-3.5 py-2.5 rounded-xl border border-surface-border transition-colors"
+              >
+                <span>Call +91 88103 81949</span>
+              </a>
+            </div>
           </section>
+
+          <div id="blog-enquiry" className="scroll-mt-24">
+            <EnquiryForm
+              compact
+              initialService="GST Return Filing"
+              sourceContext="blog_top_gst_mumbai"
+              title="Get Mumbai, Thane & Navi Mumbai GST Filing (From ₹799/mo)"
+              subtitle="Includes GSTR-1, GSTR-3B, 100% GSTR-2B matching & PTEC/PTRC coordination. Start on WhatsApp or request a phone callback."
+            />
+          </div>
 
           {/* Detailed Provider List */}
           <div className="space-y-8">

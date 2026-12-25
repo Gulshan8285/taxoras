@@ -276,7 +276,7 @@ export default function TdsReturnFilingGuidePage() {
               </div>
               <div>
                 <span className="text-[11px] font-bold text-amber-300 uppercase tracking-wider block">
-                  Google AI Overview &amp; Quick Summary
+                  2026 Verified Fee &amp; Quick Summary
                 </span>
                 <h2 className="text-lg sm:text-xl font-bold text-white">
                   How Does Online TDS Return Filing Work for 24Q &amp; 26Q?
@@ -288,16 +288,22 @@ export default function TdsReturnFilingGuidePage() {
               TDS return filing is a mandatory quarterly compliance for any employer or business that deducts tax at source. <strong className="text-white font-semibold">Form 24Q</strong> reports salary deductions under Section 192, while <strong className="text-white font-semibold">Form 26Q</strong> covers non-salary payments such as contractor charges (194C), professional retainers (194J), and commercial rent (194I). Filing is completed electronically on the Income Tax e-Filing portal after preparing and validating files via the official NSDL/TRACES FVU utility. Missing the quarterly deadline triggers a mandatory <strong className="text-rose-400 font-bold">Section 234E late fee of ₹200 per day</strong>.
             </p>
 
-            <div className="pt-2 flex flex-wrap gap-2 text-[11px]">
-              <span className="bg-[#2C1D14] text-amber-300 px-3 py-1 rounded-md border border-[#3E291C] font-semibold">
-                ✓ Form 24Q: Salary TDS
-              </span>
-              <span className="bg-[#2C1D14] text-emerald-400 px-3 py-1 rounded-md border border-[#3E291C] font-semibold">
-                ✓ Form 26Q: Vendor / Professional TDS
-              </span>
-              <span className="bg-[#2C1D14] text-sky-400 px-3 py-1 rounded-md border border-[#3E291C] font-semibold">
-                ✓ Taxoras Filing: From ₹999/quarter
-              </span>
+            <div className="pt-2 flex flex-wrap items-center gap-2.5">
+              <a
+                href={siteConfig.links.whatsappUrl("Quarterly TDS Return 24Q / 26Q (₹999/qtr)")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-md"
+              >
+                <span>File Form 24Q / 26Q @ ₹999/Qtr (WhatsApp)</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </a>
+              <a
+                href={siteConfig.links.phoneUrl}
+                className="inline-flex items-center gap-1.5 bg-[#2C1D14] hover:bg-[#3A271B] text-amber-300 font-semibold text-xs px-3.5 py-2.5 rounded-xl border border-[#3E291C] transition-colors"
+              >
+                <span>Call +91 88103 81949</span>
+              </a>
             </div>
           </section>
 

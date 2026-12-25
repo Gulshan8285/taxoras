@@ -1,11 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
+import os from "os";
 import { CustomerEnquiry } from "@/types";
 
-const ENQUIRIES_FILE = path.join(process.cwd(), "data", "enquiries.json");
+const SEED_ENQUIRIES_FILE = path.join(process.cwd(), "data", "enquiries.json");
+const RUNTIME_ENQUIRIES_FILE = path.join(os.tmpdir(), "taxoras-enquiries.json");
 
-// Ensure enquiries.json exists with initial demo enquiries
 function getInitialEnquiries(): CustomerEnquiry[] {
   return [
     {
@@ -80,13 +81,15 @@ function getInitialEnquiries(): CustomerEnquiry[] {
 
 function readEnquiries(): CustomerEnquiry[] {
   try {
-    if (!fs.existsSync(ENQUIRIES_FILE)) {
-      const initial = getInitialEnquiries();
-      fs.writeFileSync(ENQUIRIES_FILE, JSON.stringify(initial, null, 2));
-      return initial;
+    if (fs.existsSync(RUNTIME_ENQUIRIES_FILE)) {
+      const runtimeData = fs.readFileSync(RUNTIME_ENQUIRIES_FILE, "utf-8");
+      return JSON.parse(runtimeData);
     }
-    const data = fs.readFileSync(ENQUIRIES_FILE, "utf-8");
-    return JSON.parse(data);
+    if (fs.existsSync(SEED_ENQUIRIES_FILE)) {
+      const seedData = fs.readFileSync(SEED_ENQUIRIES_FILE, "utf-8");
+      return JSON.parse(seedData);
+    }
+    return getInitialEnquiries();
   } catch (err) {
     console.error("Error reading enquiries file:", err);
     return getInitialEnquiries();
@@ -95,13 +98,13 @@ function readEnquiries(): CustomerEnquiry[] {
 
 function saveEnquiries(list: CustomerEnquiry[]): void {
   try {
-    fs.writeFileSync(ENQUIRIES_FILE, JSON.stringify(list, null, 2));
+    fs.writeFileSync(RUNTIME_ENQUIRIES_FILE, JSON.stringify(list, null, 2));
   } catch (err) {
-    console.error("Error writing enquiries file:", err);
+    console.error("Error writing runtime enquiries file:", err);
   }
 }
 
-export async function GET(req: NextRequest) {
+export async function GET() {
   const enquiries = readEnquiries();
   return NextResponse.json({ success: true, enquiries });
 }
@@ -121,36 +124,31 @@ export async function POST(req: NextRequest) {
       mobile,
       email,
       city,
+      state,
       businessType,
       serviceRequired,
       transactionVolume,
       preferredContact,
       additionalDetails,
+      sourceContext,
     } = body;
 
-    // Server-side validation
     if (!fullName || fullName.trim().length < 2) {
       return NextResponse.json({ success: false, error: "Full Name is required (minimum 2 characters)" }, { status: 422 });
     }
 
-    // Indian mobile format: 10 digits starting with 6, 7, 8, or 9
     const cleanMobile = (mobile || "").replace(/[^0-9]/g, "");
     const mobileRegex = /^[6-9]\d{9}$/;
     if (!mobileRegex.test(cleanMobile)) {
       return NextResponse.json({ success: false, error: "Please provide a valid 10-digit Indian mobile number (e.g., 9876543210)" }, { status: 422 });
     }
 
-    if (!city || city.trim().length < 2) {
-      return NextResponse.json({ success: false, error: "City is required" }, { status: 422 });
-    }
-
-    if (!serviceRequired) {
-      return NextResponse.json({ success: false, error: "Please select a service required" }, { status: 422 });
-    }
+    const resolvedService = (serviceRequired || "GST Return Filing").trim();
+    const resolvedCity = city && city.trim().length >= 2 ? city.trim() : (state && state.trim() ? state.trim() : "Pan-India");
 
     if (email && email.trim().length > 0) {
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!emailRegex.test(email)) {
+      if (!emailRegex.test(email.trim())) {
         return NextResponse.json({ success: false, error: "Please provide a valid email address or leave blank" }, { status: 422 });
       }
     }
@@ -161,25 +159,45 @@ export async function POST(req: NextRequest) {
       businessName: businessName ? businessName.trim() : undefined,
       mobile: cleanMobile,
       email: email ? email.trim() : undefined,
-      city: city.trim(),
+      city: resolvedCity,
       businessType: businessType || "Sole Proprietorship",
-      serviceRequired: serviceRequired,
+      serviceRequired: resolvedService,
       transactionVolume: transactionVolume || "Not specified",
-      preferredContact: preferredContact || "WhatsApp",
-      additionalDetails: additionalDetails ? additionalDetails.trim() : undefined,
+      preferredContact: preferredContact || "Phone Call",
+      additionalDetails: [
+        additionalDetails ? additionalDetails.trim() : "",
+        sourceContext ? `Source: ${sourceContext}` : "",
+      ].filter(Boolean).join(" | ") || undefined,
       status: "New",
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString(),
       notes: [],
     };
 
+    // Structured durable log line in Vercel Function Logs for zero-loss monitoring
+    console.info("[TAXORAS_NEW_LEAD]", JSON.stringify(newEnquiry));
+
     const existing = readEnquiries();
     existing.unshift(newEnquiry);
     saveEnquiries(existing);
 
+    // Optional external webhook forwarding (Slack / Telegram / Google Apps Script) when configured
+    const webhookUrl = process.env.LEAD_WEBHOOK_URL;
+    if (webhookUrl) {
+      try {
+        await fetch(webhookUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(newEnquiry),
+        });
+      } catch (webhookErr) {
+        console.error("Optional lead webhook dispatch error:", webhookErr);
+      }
+    }
+
     return NextResponse.json({
       success: true,
-      message: "Enquiry submitted successfully! A compliance specialist will contact you.",
+      message: "Enquiry submitted successfully! Our compliance desk will call you shortly.",
       enquiryId: newEnquiry.id,
       lead: newEnquiry
     });
