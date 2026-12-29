@@ -29,9 +29,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Cheapest GST Services in India: Low-Cost GST Filing & Registration Comparison (2026)",
+  title: "Cheapest GST Services in India 2027: ₹299 Nil & ₹499 Active Filing",
   description:
-    "Looking for cheap GST services in India? Compare verified pricing, hidden charges in ₹299/mo plans, GSTR-2B matching costs, and discover why Taxoras offers the most affordable, transparent GST compliance from ₹799/mo.",
+    "Looking for cheap GST services in India for 2027? Compare hidden charges in aggregator plans vs Taxoras ₹499/mo all-inclusive GST filing (Nil ₹299/mo, Reg ₹699) with 100% 2B matching.",
   keywords: [
     "cheap gst services in india",
     "cheapest gst return filing in india",
@@ -77,8 +77,8 @@ interface PricingComparisonItem {
 const PRICING_MODELS: PricingComparisonItem[] = [
   {
     model: "Taxoras Advisory (Managed Assistance)",
-    advertisedPrice: "₹799/month (Basic) | ₹1,499/month (Standard)",
-    actualMonthlyCost: "₹799 to ₹1,499/mo flat (zero hidden fees)",
+    advertisedPrice: "₹499/month (Basic) | ₹999/month (Standard) | Nil ₹299",
+    actualMonthlyCost: "₹299 to ₹999/mo flat (zero hidden fees)",
     gstr2bIncluded: "100% Included in all retainers",
     noticeSupport: "Drafting support for REG-03 & ASMT-10 included",
     humanAccountant: "Dedicated Compliance Specialist & WhatsApp manager",
@@ -322,17 +322,17 @@ export default function CheapGstServicesIndiaPage() {
                   What is the Cheapest &amp; Most Cost-Effective GST Service in India?
                 </h2>
                 <p className="text-xs sm:text-sm text-[#DDD0C5] leading-relaxed">
-                  For businesses seeking <strong className="text-white">assisted professional GST filing</strong> where a dedicated specialist handles returns and purchase matching, <strong className="text-amber-300">Taxoras Advisory &amp; Compliance</strong> is India&apos;s most affordable and transparent option. Taxoras provides complete GSTR-1, GSTR-3B, mandatory monthly GSTR-2B ITC reconciliation, and WhatsApp support starting at <strong className="text-emerald-400">₹499/mo (Nil)</strong> and <strong className="text-emerald-400">₹799/month (Active &lt;50 bills)</strong> with zero surprise surcharges. While the <strong className="text-white">Government Portal (gst.gov.in)</strong> is 100% free (₹0), it requires manual self-filing. In contrast, misleading &quot;₹299/mo&quot; aggregator plans typically charge extra for purchase matching, invoice caps, and notice defense, causing actual monthly costs to reach ₹1,500–₹2,000.
+                  For businesses seeking <strong className="text-white">assisted professional GST filing</strong> where a dedicated specialist handles returns and purchase matching, <strong className="text-amber-300">Taxoras Advisory &amp; Compliance</strong> is India&apos;s most affordable and transparent 2027 option. Taxoras provides complete GSTR-1, GSTR-3B, mandatory monthly GSTR-2B ITC reconciliation, and WhatsApp support starting at <strong className="text-emerald-400">₹299/mo (Nil)</strong> and <strong className="text-emerald-400">₹499/month (Active &lt;50 bills)</strong> with zero surprise surcharges. While the <strong className="text-white">Government Portal (gst.gov.in)</strong> is 100% free (₹0), it requires manual self-filing. In contrast, unbundled aggregator plans charge extra for purchase matching, invoice caps, and notice defense, causing actual monthly costs to reach ₹1,500–₹2,000.
                 </p>
                 <div className="pt-3 flex flex-wrap items-center gap-2.5">
                   <a
-                    href={siteConfig.links.whatsappUrl("Affordable GST Filing (₹499 Nil / ₹799 Active)")}
+                    href={siteConfig.links.whatsappUrl("Affordable GST Filing (2027 Plan: ₹299 Nil / ₹499 Active)")}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-md"
                   >
                     <WhatsAppIcon className="w-4 h-4 shrink-0" />
-                    <span>Get ₹799/mo All-Inclusive GST Plan (WhatsApp)</span>
+                    <span>Get ₹499/mo All-Inclusive GST Plan (WhatsApp)</span>
                   </a>
                   <a
                     href="#blog-enquiry"
@@ -358,7 +358,7 @@ export default function CheapGstServicesIndiaPage() {
               compact
               initialService="GST Return Filing"
               sourceContext="blog_cheap_gst_india"
-              title="Stop Paying Hidden Add-On Fees — Get Fixed ₹799/mo GST Filing"
+              title="Stop Paying Hidden Add-On Fees — Get Fixed ₹499/mo GST Filing (Nil ₹299)"
               subtitle="Includes GSTR-1, GSTR-3B & 100% GSTR-2B purchase matching. Start on WhatsApp or request a phone callback."
             />
           </div>

@@ -25,19 +25,19 @@ interface EnquiryFormProps {
 }
 
 const SERVICE_OPTIONS = [
-  "GST Return Filing (From ₹799/mo)",
-  "GST Registration (₹999 Fixed)",
-  "GST Nil Return Filing (₹499/mo)",
-  "GST Annual Return (GSTR-9 & 9C)",
-  "TDS Return Filing 24Q / 26Q (From ₹999/qtr)",
-  "TDS Payment Assistance (Challan 281)",
-  "TDS Return Correction & Default Resolution",
-  "Day-to-Day Accounting (From ₹1,499/mo)",
-  "Income Tax Return / ITR Filing (From ₹699)",
-  "MSME / Udyam Registration (₹499 Assisted)",
-  "Bank Reconciliation (From ₹999/mo)",
-  "Debtors & Creditors Reconciliation",
-  "Balance Sheet / Financial Statements",
+  "GST Return Filing (From ₹499/mo)",
+  "GST Nil Return Filing (₹299/mo)",
+  "GST Registration (₹699 Fixed)",
+  "GST Annual Return (GSTR-9 & 9C — From ₹1,499)",
+  "TDS Return Filing 24Q / 26Q (From ₹699/qtr)",
+  "TDS Payment Assistance (Challan 281 — ₹349)",
+  "TDS Return Correction & Default Resolution (₹699)",
+  "Day-to-Day Accounting (From ₹999/mo)",
+  "Income Tax Return / ITR Filing (From ₹499)",
+  "MSME / Udyam Registration (₹399 Assisted)",
+  "Bank Reconciliation (From ₹699/mo)",
+  "Debtors & Creditors Reconciliation (₹699/mo)",
+  "Balance Sheet / Financial Statements (₹1,999)",
   "Multiple Services",
   "Other"
 ];
@@ -354,7 +354,7 @@ export const EnquiryForm: React.FC<EnquiryFormProps> = ({
       <div className="mb-5">
         <div className="inline-flex items-center gap-2 text-[11px] font-bold text-emerald-300 bg-emerald-950/60 border border-emerald-500/30 px-2.5 py-1 rounded-full mb-2">
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-          <span>Takes 10 Seconds • Direct Compliance Specialist Desk (No Call-Center Bots)</span>
+          <span>₹0 Free First Check • Pay Only After Scope Confirmation</span>
         </div>
         <h3 className="text-lg sm:text-2xl font-bold text-navy tracking-tight">
           {title}

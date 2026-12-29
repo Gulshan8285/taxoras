@@ -19,10 +19,10 @@ import { mainFaqs } from "@/data/faqsData";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Online GST, TDS & ITR Filing India (From ₹799/mo) | Taxoras",
+    absolute: "Online GST, TDS & ITR Filing India 2027 (From ₹499/mo) | Taxoras",
   },
   description:
-    "Affordable GST return filing (from ₹799/mo with 100% GSTR-2B matching), GST registration (₹999), TDS Form 24Q/26Q (₹999/qtr), ITR & bookkeeping across India. Direct WhatsApp support.",
+    "2027 Easy-Start Tax & Accounting India: GST return filing from ₹499/mo (Nil ₹299/mo, 100% 2B match), GST registration ₹699, TDS 24Q/26Q ₹699/qtr, ITR ₹499 & accounting ₹999/mo. ₹0 free WhatsApp check.",
   keywords: [
     "GST Return Filing Services",
     "GST Return Filing Online India",
@@ -126,17 +126,18 @@ export default function HomePage() {
         },
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
-          "name": "Taxoras Accounting & GST Compliance Services",
+          "name": "Taxoras 2027 Accounting & GST Compliance Services",
           "itemListElement": [
-            { "@type": "Offer", "price": "999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-registration`, "itemOffered": { "@type": "Service", "name": "GST Registration" } },
-            { "@type": "Offer", "price": "799", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-return-filing`, "itemOffered": { "@type": "Service", "name": "GST Return Filing (GSTR-1, GSTR-3B & 100% 2B Match)" } },
-            { "@type": "Offer", "price": "1999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-annual-return-gstr-9`, "itemOffered": { "@type": "Service", "name": "GSTR-9 & GSTR-9C Annual Return Reconciliation" } },
-            { "@type": "Offer", "price": "999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/tds-return-filing`, "itemOffered": { "@type": "Service", "name": "Quarterly TDS Return Filing (Form 24Q & 26Q)" } },
-            { "@type": "Offer", "price": "1499", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/daily-accounting`, "itemOffered": { "@type": "Service", "name": "Day-to-Day Bookkeeping & Accounting" } },
-            { "@type": "Offer", "price": "999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/bank-reconciliation`, "itemOffered": { "@type": "Service", "name": "Bank & E-Commerce TCS Reconciliation (BRS)" } },
-            { "@type": "Offer", "price": "499", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/msme-udyam-registration`, "itemOffered": { "@type": "Service", "name": "MSME Udyam Registration" } },
-            { "@type": "Offer", "price": "2999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/balance-sheet`, "itemOffered": { "@type": "Service", "name": "Balance Sheet & P&L Preparation" } },
-            { "@type": "Offer", "price": "699", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/income-tax-return`, "itemOffered": { "@type": "Service", "name": "Income Tax Return Filing (ITR-1 to ITR-4 & NRI)" } }
+            { "@type": "Offer", "price": "699", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-registration`, "itemOffered": { "@type": "Service", "name": "GST Registration" } },
+            { "@type": "Offer", "price": "499", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-return-filing`, "itemOffered": { "@type": "Service", "name": "GST Return Filing (GSTR-1, GSTR-3B & 100% 2B Match)" } },
+            { "@type": "Offer", "price": "299", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-nil-return-filing`, "itemOffered": { "@type": "Service", "name": "GST Nil Return Filing (Zero-Sale GSTR-1 & 3B)" } },
+            { "@type": "Offer", "price": "1499", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/gst-annual-return-gstr-9`, "itemOffered": { "@type": "Service", "name": "GSTR-9 & GSTR-9C Annual Return Reconciliation" } },
+            { "@type": "Offer", "price": "699", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/tds-return-filing`, "itemOffered": { "@type": "Service", "name": "Quarterly TDS Return Filing (Form 24Q & 26Q)" } },
+            { "@type": "Offer", "price": "999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/daily-accounting`, "itemOffered": { "@type": "Service", "name": "Day-to-Day Bookkeeping & Accounting" } },
+            { "@type": "Offer", "price": "699", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/bank-reconciliation`, "itemOffered": { "@type": "Service", "name": "Bank & E-Commerce TCS Reconciliation (BRS)" } },
+            { "@type": "Offer", "price": "399", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/msme-udyam-registration`, "itemOffered": { "@type": "Service", "name": "MSME Udyam Registration" } },
+            { "@type": "Offer", "price": "1999", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/balance-sheet`, "itemOffered": { "@type": "Service", "name": "Balance Sheet & P&L Preparation" } },
+            { "@type": "Offer", "price": "499", "priceCurrency": "INR", "url": `${siteConfig.canonicalUrl}/services/income-tax-return`, "itemOffered": { "@type": "Service", "name": "Income Tax Return Filing (ITR-1 to ITR-4 & NRI, AY 2027-28)" } }
           ]
         }
       },

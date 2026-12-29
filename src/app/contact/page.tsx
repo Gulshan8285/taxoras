@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     canonical: `${siteConfig.canonicalUrl}/contact`,
   },
   title: "Contact Taxoras New Delhi — WhatsApp & GST/TDS Desk (+91 88103 81949)",
-  description: "Contact Taxoras Advisory & Compliance (Barakhamba Road, Connaught Place, New Delhi). Instant WhatsApp tax desk (+91 88103 81949) for GST ₹799/mo, TDS ₹999/qtr & ITR ₹699.",
+  description: "Contact Taxoras Advisory & Compliance (Barakhamba Road, Connaught Place, New Delhi). Instant WhatsApp tax desk (+91 88103 81949) for 2027 GST ₹499/mo, TDS ₹699/qtr & ITR ₹499.",
   openGraph: {
     title: "Contact Taxoras | New Delhi & Pan-India GST Support",
     description: "Office at Barakhamba Road, CP - Delhi. WhatsApp +91 88103 81949. Mon-Sat 9:30 AM - 6:30 PM.",
@@ -189,13 +189,13 @@ export default function ContactPage() {
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   <Link href="/services/gst-return-filing" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
-                    GST Return Filing (₹799/mo) &rarr;
+                    GST Return Filing (₹499/mo) &rarr;
                   </Link>
                   <Link href="/services/gst-registration" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
-                    GST Registration (₹999) &rarr;
+                    GST Registration (₹699) &rarr;
                   </Link>
                   <Link href="/services/tds-return-filing" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
-                    TDS 24Q &amp; 26Q (₹999/qtr) &rarr;
+                    TDS 24Q &amp; 26Q (₹699/qtr) &rarr;
                   </Link>
                   <Link href="/services/balance-sheet" className="p-2.5 rounded-lg border border-surface-border hover:border-brand-blue font-semibold text-navy">
                     Balance Sheet &amp; P&amp;L &rarr;

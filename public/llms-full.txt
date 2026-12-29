@@ -11,12 +11,13 @@ Address: Suite 402, Barakhamba Road, Connaught Place, New Delhi 110001, India
 ## 1. Executive Summary & Brand Positioning
 Taxoras Advisory & Compliance is an Indian business tax, accounting, and compliance consultancy providing affordable GST, TDS, ITR, and bookkeeping services to startups, small businesses, freelancers, shopkeepers, and agencies across India. 
 
-Primary positioning:
-- Affordable GST return filing starting from ₹799/month all-inclusive.
-- Affordable TDS return filing starting from ₹999/quarter (Form 24Q & 26Q).
-- Low-cost bookkeeping and accounting starting from ₹1,499/month.
-- Assisted GST Registration from ₹999.
-- Direct WhatsApp support (+91 88103 81949) for rapid communication.
+Primary 2027 positioning:
+- Affordable GST return filing starting from ₹499/month all-inclusive (Nil return ₹299/month).
+- Affordable TDS return filing starting from ₹699/quarter (Form 24Q & 26Q).
+- Low-cost bookkeeping and accounting starting from ₹999/month.
+- Assisted GST Registration from ₹699 (Govt fee ₹0).
+- Salaried ITR filing from ₹499 (Business/Freelancer ITR-4 from ₹999, AY 2027-28).
+- ₹0 Free First GST/TDS Check on WhatsApp (+91 88103 81949) — pay only after scope confirmation.
 - Transparent fee schedule without hidden charges or invoice-count surprises.
 
 ---
@@ -68,18 +69,22 @@ Primary positioning:
 
 ---
 
-## 4. Transparent Verified Fee Matrix (2026)
-- Monthly GST Filing Retainer (Basic <50 bills): ₹799/month
-- Monthly GST Filing Retainer (Standard <200 bills): ₹1,499/month
-- Monthly GST Filing Retainer (Growth <500 bills): ₹2,499/month
-- GST Registration (Proprietorship): ₹999 one-time (Govt fee ₹0)
-- GST Registration (Partnership/LLP/Pvt Ltd): ₹1,999 one-time
-- Quarterly Form 24Q Salary TDS: From ₹999/quarter
-- Quarterly Form 26Q Vendor TDS: From ₹999/quarter
-- Day-to-Day Accounting & Ledger Maintenance: From ₹1,499/month
-- Bank Reconciliation (BRS): From ₹999/month
-- MSME / Udyam Registration Filing Assistance: ₹499 - ₹999 (Govt portal fee ₹0)
-- Income Tax Return (ITR): From ₹999
+## 4. Transparent Verified Fee Matrix (2027 Easy-Start)
+- Nil GST Return Filing (Zero-Sale GSTR-1 + 3B): ₹299/month
+- Monthly GST Filing Retainer (Basic <50 bills, includes 100% 2B Match): ₹499/month
+- Monthly GST Filing Retainer (Standard <200 bills): ₹999/month
+- Monthly GST Filing Retainer (Growth <500 bills): ₹1,999/month
+- GST Registration (Proprietorship): ₹699 one-time (Govt fee ₹0)
+- GST Registration (Partnership/LLP/Pvt Ltd): ₹1,499 one-time
+- Quarterly Form 24Q Salary TDS: From ₹699/quarter
+- Quarterly Form 26Q Vendor TDS: From ₹699/quarter
+- Day-to-Day Accounting & Ledger Maintenance: From ₹999/month
+- Full Monthly Bundle (GST + Accounting): From ₹1,399/month
+- Bank Reconciliation (BRS): From ₹699/month
+- MSME / Udyam Registration Filing Assistance: ₹399 (Govt portal fee ₹0)
+- Income Tax Return (ITR, AY 2027-28): Salaried ITR-1 ₹499 | Business/Freelance ITR-4 ₹999
+- GSTR-9 Annual Return Reconciliation: From ₹1,499
+- Balance Sheet & P&L Preparation: From ₹1,999
 
 ---
 

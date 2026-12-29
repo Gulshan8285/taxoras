@@ -59,8 +59,8 @@ export const QuickServiceFinder: React.FC = () => {
         return {
           service: "GST Registration Assistance",
           slug: "gst-registration",
-          indicativePrice: "Starting at ₹999",
-          billing: "One-Time Fixed Assistance Fee",
+          indicativePrice: "Starting at ₹699",
+          billing: "One-Time Fixed Assistance Fee (Govt Fee ₹0)",
           turnaround: "3 – 5 working days",
           description: "Full preparation of Form GST REG-01, premise documentation review, and Aadhaar authentication coordination."
         };
@@ -68,17 +68,17 @@ export const QuickServiceFinder: React.FC = () => {
       return {
         service: "Monthly GST Return Filing (GSTR-1 & 3B)",
         slug: "gst-return-filing",
-        indicativePrice: "Starting at ₹799 / month",
-        billing: "Monthly Retainer",
+        indicativePrice: "Starting at ₹499 / month (Nil ₹299)",
+        billing: "2027 Monthly Retainer • Zero Advance to Start",
         turnaround: "Filed 3 days before monthly cutoffs",
-        description: "Monthly GSTR-1 preparation, GSTR-2B purchase credit matching, and net cash challan calculation."
+        description: "Monthly GSTR-1 preparation, 100% GSTR-2B purchase credit matching, and net cash challan calculation."
       };
     } else if (need === "accounting") {
       return {
         service: "Day-to-Day Accounting & Ledgers",
         slug: "daily-accounting",
-        indicativePrice: "Starting at ₹1,499 / month",
-        billing: "Monthly Retainer",
+        indicativePrice: "Starting at ₹999 / month",
+        billing: "Monthly Retainer (Tally / Zoho Books)",
         turnaround: "Books finalized by 10th of following month",
         description: "Sales/purchase entry, bank ledger balancing, vendor matching, and monthly Trial Balance summaries."
       };
@@ -86,26 +86,26 @@ export const QuickServiceFinder: React.FC = () => {
       return {
         service: "Quarterly TDS Return Filing (24Q / 26Q)",
         slug: "tds-return-filing",
-        indicativePrice: "Starting at ₹999 / quarter",
-        billing: "Per Quarter",
+        indicativePrice: "Starting at ₹699 / quarter",
+        billing: "Per Quarter (Includes FVU & Form 16/16A)",
         turnaround: "FVU validation & 24-hr portal upload",
         description: "Quarterly deductee reconciliation, challan mapping, FVU file validation, and Form 16/16A generation."
       };
     } else if (need === "itr") {
       return {
-        service: "Income Tax Return Filing (ITR-3 / 4 / 5 / 6)",
+        service: "Income Tax Return Filing (ITR-1 to ITR-4, AY 2027-28)",
         slug: "income-tax-return",
-        indicativePrice: "Starting at ₹1,499",
+        indicativePrice: "Starting at ₹499 (Business ₹999)",
         billing: "Annual Return Assistance",
-        turnaround: "Computation shared in 48 hours",
-        description: "Tax computation, 26AS / AIS reconciliation, depreciation schedules, and electronic acknowledgment receipt."
+        turnaround: "Computation shared in 24–48 hours",
+        description: "Tax computation, 26AS / AIS reconciliation, Section 44AD/44ADA optimization, and ITR-V acknowledgement."
       };
     } else {
       return {
-        service: "Full Monthly Compliance Retainer (GST + Accounting)",
+        service: "Full Monthly Compliance Bundle (GST + Accounting)",
         slug: "daily-accounting",
-        indicativePrice: "Starting at ₹2,199 / month",
-        billing: "Integrated Monthly Retainer",
+        indicativePrice: "Starting at ₹1,399 / month",
+        billing: "Integrated 2027 Monthly Retainer",
         turnaround: "Ongoing monthly management",
         description: "Complete peace of mind: invoice bookkeeping, GSTR-1, GSTR-3B, monthly BRS, and quarterly compliance reviews."
       };

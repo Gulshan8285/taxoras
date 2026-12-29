@@ -16,9 +16,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "TDS Software Price India vs ₹999/Qtr Managed e-TDS (2026)",
+  title: "TDS Software Price India 2027 vs ₹699/Qtr Managed e-TDS",
   description:
-    "Compare 2026 TDS software price in Bangalore, Chennai, Delhi & Kolkata (RPU ₹0 vs Winman/Saral/ClearTDS ₹5k–₹15k/yr) vs Taxoras ₹999/qtr done-for-you 24Q/26Q filing.",
+    "Compare 2027 TDS software price in Bangalore, Chennai, Delhi & Kolkata (RPU ₹0 vs Winman/Saral/ClearTDS ₹5k–₹15k/yr) vs Taxoras ₹699/qtr done-for-you 24Q/26Q filing.",
   keywords: [
     "tds software",
     "tds software price",
@@ -183,7 +183,7 @@ export default function TdsSoftwareVsManagedEtdsPage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl shadow-md"
               >
-                <span>Outsource e-TDS @ ₹999/Qtr (WhatsApp)</span>
+                <span>Outsource e-TDS @ ₹699/Qtr (WhatsApp)</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </a>
               <a
@@ -203,7 +203,7 @@ export default function TdsSoftwareVsManagedEtdsPage() {
               compact
               initialService="TDS Return Filing"
               sourceContext="blog_tds_software_vs_managed"
-              title="Skip ₹10,000/yr TDS Software — File 24Q & 26Q @ ₹999/Quarter"
+              title="Skip ₹10,000/yr TDS Software — File 24Q & 26Q @ ₹699/Quarter"
               subtitle="Share salary/vendor Excel + Challan 281. Our compliance desk validates CSI, generates FVU & readies Form 16/16A."
             />
           </div>
@@ -243,7 +243,7 @@ export default function TdsSoftwareVsManagedEtdsPage() {
                     <td className="p-3 sm:p-4 text-emerald-300">Cloud validation (Annual SaaS subscription)</td>
                   </tr>
                   <tr>
-                    <td className="p-3 sm:p-4 font-bold text-emerald-300">Taxoras Managed e-TDS (₹999/qtr)</td>
+                    <td className="p-3 sm:p-4 font-bold text-emerald-300">Taxoras Managed e-TDS (₹699/qtr)</td>
                     <td className="p-3 sm:p-4 text-[#FAF4EF]">100% Done-For-You Online</td>
                     <td className="p-3 sm:p-4 text-[#FAF4EF]">Startups, SMEs, IT agencies &amp; traders (1 TAN)</td>
                     <td className="p-3 sm:p-4 text-emerald-400 font-bold">Handled End-to-End (PAN + CSI + Form 16/16A)</td>

@@ -28,9 +28,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "GST Return Filing Charges Per Month: ₹499–₹2,499 (2026)",
+  title: "GST Return Filing Charges Per Month 2027: ₹299–₹1,999 Guide",
   description:
-    "2026 GST return filing fees in India: Nil return ₹499/mo, Small business ₹799/mo (GSTR-1 + 3B + 2B matching included). Compare market charges & avoid hidden add-ons.",
+    "2027 GST return filing fees in India: Nil return ₹299/mo, Small business ₹499/mo (GSTR-1 + 3B + 100% 2B matching included). ₹0 free first check on WhatsApp.",
   keywords: [
     "gst return filing charges per month",
     "cheap gst return filing service",
@@ -306,18 +306,18 @@ export default function GstReturnFilingChargesIndiaPage() {
             </div>
 
             <p className="text-xs sm:text-sm text-[#DDD0C5] leading-relaxed">
-              In India for 2026, <strong className="text-white font-semibold">GST return filing charges per month</strong> average between <strong className="text-white">₹500 to ₹3,000 per month</strong> for small businesses and traders, while nil filers pay around <strong className="text-white">₹200 to ₹500</strong>. At <strong className="text-amber-300">Taxoras Advisory &amp; Compliance</strong>, monthly retainers are transparently fixed at <strong className="text-emerald-400 font-bold">₹499/mo (Nil)</strong>, <strong className="text-emerald-400 font-bold">₹799/month</strong> for up to 50 invoices, and <strong className="text-white font-bold">₹1,499/month</strong> for up to 200 invoices, with <strong className="text-white">100% GSTR-2B Input Tax Credit (ITC) reconciliation and dedicated WhatsApp compliance support included</strong> at no extra cost.
+              In India for 2027, <strong className="text-white font-semibold">GST return filing charges per month</strong> average between <strong className="text-white">₹500 to ₹3,000 per month</strong> for small businesses and traders, while nil filers pay around <strong className="text-white">₹200 to ₹500</strong>. At <strong className="text-amber-300">Taxoras Advisory &amp; Compliance</strong>, 2027 monthly retainers are transparently fixed at <strong className="text-emerald-400 font-bold">₹299/mo (Nil)</strong>, <strong className="text-emerald-400 font-bold">₹499/month</strong> for up to 50 invoices, and <strong className="text-white font-bold">₹999/month</strong> for up to 200 invoices, with <strong className="text-white">100% GSTR-2B Input Tax Credit (ITC) reconciliation and dedicated WhatsApp compliance support included</strong> at no extra cost.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center gap-2.5">
               <a
-                href={siteConfig.links.whatsappUrl("Monthly GST Return Filing (₹499 Nil / ₹799 Active)")}
+                href={siteConfig.links.whatsappUrl("Monthly GST Return Filing (₹299 Nil / ₹499 Active)")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-md"
               >
                 <WhatsAppIcon className="w-4 h-4 shrink-0" />
-                <span>Start GST Filing @ ₹499–₹799/mo (WhatsApp)</span>
+                <span>Start GST Filing @ ₹299–₹499/mo (WhatsApp)</span>
               </a>
               <a
                 href="#blog-enquiry"
@@ -382,7 +382,7 @@ export default function GstReturnFilingChargesIndiaPage() {
                     <td className="py-3.5 px-4 font-bold text-white">Nil Return Business</td>
                     <td className="py-3.5 px-4 text-[#A6978A]">Zero Transactions</td>
                     <td className="py-3.5 px-4 text-[#BCAE9F]">₹200 – ₹500</td>
-                    <td className="py-3.5 px-4 font-bold text-emerald-400 text-sm">₹499 / mo</td>
+                    <td className="py-3.5 px-4 font-bold text-emerald-400 text-sm">₹299 / mo</td>
                     <td className="py-3.5 px-4 text-[#A6978A]">Verified Nil Activity</td>
                   </tr>
                   <tr className="bg-amber-950/30 hover:bg-amber-950/50 border-l-4 border-amber-500">
@@ -392,7 +392,7 @@ export default function GstReturnFilingChargesIndiaPage() {
                     </td>
                     <td className="py-3.5 px-4 font-semibold text-white">1 – 50 invoices</td>
                     <td className="py-3.5 px-4 text-[#BCAE9F]">₹500 – ₹1,500</td>
-                    <td className="py-3.5 px-4 font-extrabold text-amber-300 text-sm">₹799 / mo flat</td>
+                    <td className="py-3.5 px-4 font-extrabold text-amber-300 text-sm">₹499 / mo flat</td>
                     <td className="py-3.5 px-4 text-emerald-400 font-semibold flex items-center gap-1">
                       <Check className="w-3.5 h-3.5 text-emerald-400" /> 100% Included
                     </td>
@@ -401,7 +401,7 @@ export default function GstReturnFilingChargesIndiaPage() {
                     <td className="py-3.5 px-4 font-bold text-white">Growing Business</td>
                     <td className="py-3.5 px-4 font-semibold text-white">51 – 200 invoices</td>
                     <td className="py-3.5 px-4 text-[#BCAE9F]">₹2,000 – ₹4,000</td>
-                    <td className="py-3.5 px-4 font-bold text-white text-sm">₹1,499 / mo</td>
+                    <td className="py-3.5 px-4 font-bold text-white text-sm">₹999 / mo</td>
                     <td className="py-3.5 px-4 text-emerald-400 font-semibold flex items-center gap-1">
                       <Check className="w-3.5 h-3.5 text-emerald-400" /> Automated 2B Audit
                     </td>
@@ -410,7 +410,7 @@ export default function GstReturnFilingChargesIndiaPage() {
                     <td className="py-3.5 px-4 font-bold text-white">Medium-Sized Entity</td>
                     <td className="py-3.5 px-4 font-semibold text-white">201 – 500 invoices</td>
                     <td className="py-3.5 px-4 text-[#BCAE9F]">₹4,000 – ₹6,000</td>
-                    <td className="py-3.5 px-4 font-bold text-white text-sm">₹2,799 / mo</td>
+                    <td className="py-3.5 px-4 font-bold text-white text-sm">₹1,999 / mo</td>
                     <td className="py-3.5 px-4 text-emerald-400 font-semibold flex items-center gap-1">
                       <Check className="w-3.5 h-3.5 text-emerald-400" /> Advanced Vendor Reconciliation
                     </td>
@@ -434,7 +434,7 @@ export default function GstReturnFilingChargesIndiaPage() {
               compact
               initialService="GST Return Filing"
               sourceContext="blog_gst_charges_per_month"
-              title="Lock In Your Fixed Monthly GST Retainer (₹499 Nil | ₹799 Active)"
+              title="Lock In Your 2027 Monthly GST Retainer (₹299 Nil | ₹499 Active)"
               subtitle="Zero hidden GSTR-2B reconciliation add-ons. Get your exact monthly fee on WhatsApp or request a phone callback."
             />
           </div>

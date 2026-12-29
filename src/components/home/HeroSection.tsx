@@ -44,11 +44,11 @@ export const HeroSection: React.FC = () => {
             <div className="flex flex-wrap items-center justify-center lg:justify-start gap-2">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-950/60 border border-emerald-500/40 text-emerald-300 text-xs font-bold shadow-xs">
                 <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>Fast 24-48h Delivery | Starting ₹799/mo</span>
+                <span>2027 Easy-Start Fees | GST From ₹499/mo (Nil ₹299)</span>
               </div>
               <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-amber-950/40 border border-amber-600/30 text-amber-300 text-xs font-semibold">
                 <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
-                <span>100% GSTR-2B ITC Matching</span>
+                <span>₹0 Free First Check • Pay After Scope</span>
               </div>
             </div>
 
@@ -97,38 +97,38 @@ export const HeroSection: React.FC = () => {
                 href="/services/gst-return-filing"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-amber-300 border border-amber-600/30 font-semibold transition-colors"
               >
-                <span>GST Return Filing (₹799/mo)</span>
+                <span>GST Return Filing (₹499/mo)</span>
                 <ArrowRight className="w-3 h-3" />
+              </Link>
+              <Link
+                href="/services/gst-nil-return-filing"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-emerald-300 border border-emerald-600/30 font-semibold transition-colors"
+              >
+                <span>Nil GST (₹299/mo)</span>
               </Link>
               <Link
                 href="/services/gst-registration"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
               >
-                <span>GST Registration (₹999)</span>
+                <span>GST Registration (₹699)</span>
               </Link>
               <Link
                 href="/services/tds-return-filing"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
               >
-                <span>TDS 24Q/26Q (₹999/qtr)</span>
+                <span>TDS 24Q/26Q (₹699/qtr)</span>
               </Link>
               <Link
                 href="/services/daily-accounting"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
               >
-                <span>Accounting (₹1,499/mo)</span>
+                <span>Accounting (₹999/mo)</span>
               </Link>
               <Link
                 href="/services/income-tax-return"
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
               >
-                <span>ITR Filing (₹699+)</span>
-              </Link>
-              <Link
-                href="/services/balance-sheet"
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-[#1F1712] hover:bg-[#2A1F18] text-[#FAF4EF] border border-surface-border font-medium transition-colors"
-              >
-                <span>Balance Sheet &amp; P&amp;L</span>
+                <span>ITR Filing (₹499+)</span>
               </Link>
             </div>
 

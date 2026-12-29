@@ -7,6 +7,7 @@ import { siteConfig } from "@/config/siteConfig";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/common/FloatingWhatsApp";
+import { WhatsAppIcon } from "@/components/common/WhatsAppIcon";
 import { EnquiryForm } from "@/components/common/EnquiryForm";
 import {
   CheckCircle2,
@@ -36,21 +37,44 @@ export default function PricingPage() {
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <span className="text-xs font-bold text-teal bg-teal-light px-3 py-1 rounded-full uppercase tracking-wider inline-flex items-center gap-1.5">
               <Scale className="w-3.5 h-3.5" />
-              Transparent Fee Engine
+              2027 Easy-Start Transparent Fee Engine
             </span>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-navy tracking-tight mt-3 mb-3">
-              India&apos;s Most Affordable Accounting & Compliance Support
+              2027 Affordable GST, TDS, ITR &amp; Accounting Plans Across India
             </h1>
-            <div className="inline-flex items-center gap-2 bg-teal-light border border-teal/30 px-3 py-1 rounded-full text-xs font-bold text-teal mb-3">
-              <span className="w-1.5 h-1.5 rounded-full bg-teal shrink-0"></span><span>Transparent All-Inclusive Retainers • Zero Hidden Add-Ons</span>
+            <div className="inline-flex items-center gap-2 bg-emerald-950/70 border border-emerald-500/40 px-3.5 py-1.5 rounded-full text-xs font-bold text-emerald-300 mb-3">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0"></span>
+              <span>₹0 Free First GST/TDS Check • Pay Only After Written Scope Confirmation</span>
             </div>
             <p className="text-sm sm:text-base text-text-muted leading-relaxed max-w-2xl mx-auto">
-              We compete on genuine affordability and full-scope clarity. Compare what our monthly plans actually include — GSTR-1, GSTR-3B, GSTR-2B purchase matching, and direct WhatsApp coordination — with zero surprise reconciliation fees.
+              Updated 2027 MSME-friendly pricing: Nil GST ₹299/mo, Active GST ₹499/mo (with GSTR-2B matching), GST Registration ₹699, TDS 24Q/26Q ₹699/qtr, Salaried ITR ₹499, and Bookkeeping ₹999/mo — zero surprise add-ons.
             </p>
           </div>
         </section>
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 space-y-12">
+
+          {/* Quick 1-Glance 2027 Entry Pricing Strip */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2.5 text-center text-xs">
+            {[
+              { label: "Nil GST Filing", price: "₹299/mo", slug: "gst-nil-return-filing" },
+              { label: "Active GST + 2B", price: "₹499/mo", slug: "gst-return-filing" },
+              { label: "GST Registration", price: "₹699", slug: "gst-registration" },
+              { label: "TDS 24Q / 26Q", price: "₹699/qtr", slug: "tds-return-filing" },
+              { label: "ITR Filing (2027)", price: "₹499+", slug: "income-tax-return" },
+              { label: "Accounting", price: "₹999/mo", slug: "daily-accounting" },
+              { label: "MSME Udyam", price: "₹399", slug: "msme-udyam-registration" },
+            ].map((q) => (
+              <Link
+                key={q.slug}
+                href={`/services/${q.slug}`}
+                className="p-3 rounded-xl bg-white border border-surface-border hover:border-brand-blue transition-colors"
+              >
+                <span className="text-base font-extrabold text-amber-400 block">{q.price}</span>
+                <span className="text-[11px] font-semibold text-navy block mt-0.5">{q.label}</span>
+              </Link>
+            ))}
+          </div>
           
           {/* Service Selector Tabs */}
           <div className="bg-white rounded-2xl border border-surface-border p-4 shadow-xs">
@@ -176,13 +200,24 @@ export default function PricingPage() {
                       <strong>Best For:</strong> {pkg.bestFitCustomer}
                     </p>
 
-                    <a
-                      href="#enquire"
-                      className="w-full flex items-center justify-center gap-2 bg-brand-blue hover:bg-brand-blue-hover text-white text-xs font-bold py-2.5 rounded-xl transition-all shadow-md active:scale-95"
-                    >
-                      <span>Request {pkg.tier} Quote</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </a>
+                    <div className="space-y-2">
+                      <a
+                        href={siteConfig.links.whatsappUrl(`${currentConfig.serviceName} - ${pkg.name} (₹${pkg.basePrice})`)}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white text-xs font-bold py-2.5 rounded-xl transition-all shadow-md active:scale-95"
+                      >
+                        <WhatsAppIcon className="w-3.5 h-3.5 shrink-0" />
+                        <span>Start on WhatsApp (₹{pkg.basePrice.toLocaleString("en-IN")})</span>
+                      </a>
+                      <a
+                        href="#enquire"
+                        className="w-full flex items-center justify-center gap-2 bg-brand-blue hover:bg-brand-blue-hover text-white text-xs font-bold py-2.5 rounded-xl transition-all shadow-md active:scale-95"
+                      >
+                        <span>Request Phone Callback</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </a>
+                    </div>
                   </div>
                 </div>
               ))}

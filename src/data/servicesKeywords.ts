@@ -43,10 +43,10 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "Do I need a physical GST return filing office near me or can I file 100% online on WhatsApp?"
     ],
     commercialHighlights: [
-      "Retainers from ₹799/month (All-Inclusive)",
+      "2027 Retainers from ₹499/month (Nil ₹299/mo)",
       "100% GSTR-2B Purchase Invoice Matching",
       "Filing 3-5 Days Ahead of 11th & 20th Deadlines",
-      "Dedicated WhatsApp Compliance Desk"
+      "₹0 Free First Check on WhatsApp"
     ]
   },
   "gstr-1-filing": {
@@ -133,7 +133,7 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "Can an online GST consultant replace a local GST registration agent near me?"
     ],
     commercialHighlights: [
-      "Fixed ₹999 Assisted Registration Fee",
+      "Fixed ₹699 Assisted Registration Fee",
       "TRN Generated Within 24-48 Hours",
       "Aadhaar Biometric Verification Support",
       "Free Reply to REG-03 Clarification Notices"
@@ -166,7 +166,7 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "What is the difference between Form 24Q and Form 26Q in TDS filing?"
     ],
     commercialHighlights: [
-      "Quarterly Retainers Starting from ₹999",
+      "2027 Quarterly Retainers Starting from ₹699",
       "FVU File Generation & IT Portal Upload",
       "Challan 281 BSR Code Matching",
       "TRACES Form 16/16A Assistance Included"
@@ -267,7 +267,7 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "How does monthly bookkeeping keep my business ready for GST filing?"
     ],
     commercialHighlights: [
-      "Monthly Plans from ₹1,499/month",
+      "Monthly Plans from ₹999/month",
       "Tally Prime, Zoho Books & Busy Compatible",
       "Weekly Sales & Expense Categorization",
       "Monthly Trial Balance & P&L Statement"
@@ -399,10 +399,10 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "How to reconcile AIS, TIS and Form 26AS with bank interest and employer TDS SMS?"
     ],
     commercialHighlights: [
-      "Section 44AD / 44ADA Presumptive Filing from ₹999",
+      "Salaried ITR from ₹499 | Sec 44AD/44ADA from ₹999",
       "100% AIS, TIS & 26AS Cross-Verification",
       "Capital Gains & F&O Trading Losses Handled",
-      "Maximum Legal Deductions Claimed"
+      "AY 2027-28 Old vs New Regime Optimization"
     ]
   },
   "msme-udyam-registration": {
@@ -429,7 +429,7 @@ export const SERVICE_SEO_MAP: Record<string, ServiceSEOData> = {
       "Protection from Fake Government Scam Portals",
       "Accurate 5-Digit NIC Code Mapping",
       "Section 43B(h) 45-Day Payment Legal Armor",
-      "Assisted Processing from ₹499"
+      "Assisted Processing from ₹399"
     ]
   },
   "gst-annual-return-gstr-9": {

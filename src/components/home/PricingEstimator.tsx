@@ -29,27 +29,27 @@ export const PricingEstimator: React.FC = () => {
             
             <div className="inline-flex items-center gap-2 bg-amber-500/20 border border-amber-500/40 px-3.5 py-1.5 rounded-full text-xs font-bold text-amber-300 tracking-wide uppercase shadow-xs">
               <TrendingDown className="w-4 h-4 text-amber-400" />
-              <span>Transparent Value Assurance</span>
+              <span>2027 Easy-Start Fee Schedule • ₹0 Free First Check</span>
             </div>
 
             <h2 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight">
               Why Pay Inflated Compliance Retainers? <br />
-              <span className="text-amber-400">Clear All-Inclusive Pricing</span> From ₹799/mo
+              <span className="text-amber-400">Clear All-Inclusive Pricing</span> From ₹499/mo
             </h2>
 
             <p className="text-sm sm:text-base text-[#DDD0C5] leading-relaxed max-w-2xl mx-auto">
-              Big portals charge expensive subscriptions or upsell basic reconciliation separately, trapping you in automated ticket queues. At Taxoras, we keep overheads minimal and deliver genuine fixed-fee support.
+              Big portals charge expensive annual subscriptions or upsell basic reconciliation separately. For 2027, we made onboarding effortless: Nil GST ₹299/mo, Active GST ₹499/mo, GST Reg ₹699, TDS ₹699/qtr, ITR ₹499 &amp; Accounting ₹999/mo.
             </p>
 
             {/* 3 Pillar Highlights */}
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 text-left">
               <div className="bg-[#1C1510] border border-[#3E2C20] rounded-2xl p-5 shadow-lg backdrop-blur-sm">
-                <div className="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-sm mb-3">
-                  ₹799
+                <div className="w-10 h-8 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs mb-3 px-2">
+                  ₹499
                 </div>
                 <h3 className="text-sm font-bold text-[#FAF4EF] mb-1">All-Inclusive GST Bundles</h3>
                 <p className="text-xs text-[#BCAE9F] leading-relaxed">
-                  Our ₹799/mo starter retainer includes GSTR-1, GSTR-3B, and invoice-by-invoice GSTR-2B matching upfront — no surprise add-on invoices.
+                  Our ₹499/mo active starter plan (Nil ₹299/mo) includes GSTR-1, GSTR-3B, and invoice-by-invoice GSTR-2B matching upfront — zero surprise add-ons.
                 </p>
               </div>
 

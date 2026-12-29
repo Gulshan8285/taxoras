@@ -39,24 +39,24 @@ export async function generateStaticParams() {
 }
 
 const SERVICE_PRICE_MAP: Record<string, { label: string; numeric: string }> = {
-  "gst-registration": { label: "₹999 Fixed", numeric: "999" },
-  "gst-return-filing": { label: "From ₹799/mo", numeric: "799" },
-  "tds-return-filing": { label: "From ₹999/qtr", numeric: "999" },
-  "tds-payment": { label: "From ₹499", numeric: "499" },
-  "daily-accounting": { label: "From ₹1,499/mo", numeric: "1499" },
-  "msme-udyam-registration": { label: "₹499 Assisted", numeric: "499" },
-  "bank-reconciliation": { label: "From ₹999/mo", numeric: "999" },
-  "debtors-creditors-reconciliation": { label: "From ₹999/mo", numeric: "999" },
-  "balance-sheet": { label: "From ₹2,999", numeric: "2999" },
-  "income-tax-return": { label: "From ₹699", numeric: "699" },
-  "gstr-1-filing": { label: "From ₹499/mo", numeric: "499" },
-  "gstr-3b-filing": { label: "From ₹499/mo", numeric: "499" },
-  "form-24q-filing": { label: "From ₹999/qtr", numeric: "999" },
-  "form-26q-filing": { label: "From ₹999/qtr", numeric: "999" },
-  "bookkeeping-services": { label: "From ₹1,499/mo", numeric: "1499" },
-  "gst-annual-return-gstr-9": { label: "From ₹1,999", numeric: "1999" },
-  "gst-nil-return-filing": { label: "₹499/mo", numeric: "499" },
-  "tds-correction-filing": { label: "From ₹999", numeric: "999" },
+  "gst-registration": { label: "₹699 Fixed", numeric: "699" },
+  "gst-return-filing": { label: "From ₹499/mo", numeric: "499" },
+  "tds-return-filing": { label: "From ₹699/qtr", numeric: "699" },
+  "tds-payment": { label: "From ₹349", numeric: "349" },
+  "daily-accounting": { label: "From ₹999/mo", numeric: "999" },
+  "msme-udyam-registration": { label: "₹399 Assisted", numeric: "399" },
+  "bank-reconciliation": { label: "From ₹699/mo", numeric: "699" },
+  "debtors-creditors-reconciliation": { label: "From ₹699/mo", numeric: "699" },
+  "balance-sheet": { label: "From ₹1,999", numeric: "1999" },
+  "income-tax-return": { label: "From ₹499", numeric: "499" },
+  "gstr-1-filing": { label: "From ₹349/mo", numeric: "349" },
+  "gstr-3b-filing": { label: "From ₹349/mo", numeric: "349" },
+  "form-24q-filing": { label: "From ₹699/qtr", numeric: "699" },
+  "form-26q-filing": { label: "From ₹699/qtr", numeric: "699" },
+  "bookkeeping-services": { label: "From ₹999/mo", numeric: "999" },
+  "gst-annual-return-gstr-9": { label: "From ₹1,499", numeric: "1499" },
+  "gst-nil-return-filing": { label: "₹299/mo", numeric: "299" },
+  "tds-correction-filing": { label: "From ₹699", numeric: "699" },
 };
 
 export async function generateMetadata({ params }: ServicePageProps): Promise<Metadata> {
@@ -69,7 +69,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
     };
   }
 
-  const priceInfo = SERVICE_PRICE_MAP[slug] || { label: "From ₹799", numeric: "799" };
+  const priceInfo = SERVICE_PRICE_MAP[slug] || { label: "From ₹499", numeric: "499" };
   const seoData = SERVICE_SEO_MAP[slug];
   const combinedKeywords = Array.from(
     new Set([
@@ -86,8 +86,8 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   );
 
   return {
-    title: `${service.title} Online India (${priceInfo.label})`,
-    description: `${service.title} (${priceInfo.label}): ${service.shortDescription} Direct WhatsApp support across India.`,
+    title: `${service.title} Online India 2027 (${priceInfo.label})`,
+    description: `2027 ${service.title} (${priceInfo.label}): ${service.shortDescription} ₹0 free first check & direct WhatsApp support across India.`,
     keywords: combinedKeywords,
     alternates: {
       canonical: `${siteConfig.canonicalUrl}/services/${service.slug}`,
@@ -144,7 +144,7 @@ async function ServiceDetailContent({ params }: ServicePageProps) {
     tailoredWhatsAppCta = "Stop Paying High Accounting Fees – Talk to Taxoras";
   }
 
-  const priceInfo = SERVICE_PRICE_MAP[service.slug] || { label: "From ₹799", numeric: "799" };
+  const priceInfo = SERVICE_PRICE_MAP[service.slug] || { label: "From ₹499", numeric: "499" };
   const serviceUrl = `${siteConfig.canonicalUrl}/services/${service.slug}`;
   const schemaGraph: Record<string, unknown>[] = [
     {

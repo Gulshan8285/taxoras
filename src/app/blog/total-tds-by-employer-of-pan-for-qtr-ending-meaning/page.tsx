@@ -221,11 +221,11 @@ export default function TotalTdsEmployerPanGuidePage() {
             <div className="bg-[#140F0B] border border-amber-500/40 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
               <div className="text-xs space-y-0.5">
                 <strong className="text-amber-300 block text-sm">Want to Claim Your TDS Refund or Fix a 26AS Mismatch?</strong>
-                <span className="text-[#C5A880]">Get your Form 26AS / AIS verified &amp; Salaried ITR filed accurately (Starts at ₹699).</span>
+                <span className="text-[#C5A880]">Get your Form 26AS / AIS verified &amp; Salaried ITR filed accurately (2027 Fee: Starts at ₹499 • Free 26AS Check).</span>
               </div>
               <a
                 href={`https://wa.me/${siteConfig.contact.whatsappRaw}?text=${encodeURIComponent(
-                  "Hello Taxoras, I received the 'Total TDS by Employer of PAN' SMS and want help checking my Form 26AS / claiming my ITR TDS refund (₹699). Please assist."
+                  "Hello Taxoras, I received the 'Total TDS by Employer of PAN' SMS and want help checking my Form 26AS / claiming my ITR TDS refund (₹499). Please assist."
                 )}`}
                 target="_blank"
                 rel="noopener noreferrer"
