@@ -46,12 +46,12 @@ export const metadata: Metadata = {
     url: "https://www.taxoras.online/blog/gst-filing-services-in-noida",
     type: "article",
     publishedTime: "2026-11-04T09:00:00+05:30",
-    modifiedTime: "2026-11-04T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Noida Desk"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GST Filing Services in Noida (2026 Guide)",
+    title: "GST Filing Services in Noida (2027 Guide)",
     description: "Compare professional GST registration, return filing, and local compliance services in Noida & Greater Noida.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -75,7 +75,7 @@ export default function GstFilingServicesNoidaPage() {
           "Looking for GST filing services in Noida? Understand GST returns, registration, compliance, documentation and professional tax support for your business.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-11-04T09:00:00+05:30",
-        "dateModified": "2026-11-04T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -291,15 +291,15 @@ export default function GstFilingServicesNoidaPage() {
             </div>
 
             <p className="text-xs sm:text-sm text-[#DDD0C5] leading-relaxed">
-              Noida falls under the <strong className="text-white">Gautam Buddh Nagar jurisdiction</strong> of the Uttar Pradesh Commercial Tax Department. IT firms exporting software need annual LUT (RFD-11) filings, manufacturers require cross-border Delhi-UP E-way bill compliance, and leased co-working spaces require strict address vetting. <strong className="text-amber-300">Taxoras Advisory &amp; Compliance</strong> provides complete local support with flat retainers starting from <strong className="text-emerald-400 font-bold">₹799/month</strong>.
+              Noida falls under the <strong className="text-white">Gautam Buddh Nagar jurisdiction</strong> of the Uttar Pradesh Commercial Tax Department. IT firms exporting software need annual LUT (RFD-11) filings, manufacturers require cross-border Delhi-UP E-way bill compliance, and leased co-working spaces require strict address vetting. <strong className="text-amber-300">Taxoras Advisory &amp; Compliance</strong> provides complete local support with flat retainers starting from <strong className="text-emerald-400 font-bold">₹499/month</strong>.
             </p>
 
             <div className="pt-2 flex flex-wrap gap-2 text-[11px]">
               <span className="bg-[#2C1D14] text-amber-300 px-3 py-1 rounded-md border border-[#3E291C] font-semibold">
-                ✓ Noida Retainers: From ₹799/mo
+                ✓ Noida Retainers: From ₹499/mo
               </span>
               <span className="bg-[#2C1D14] text-emerald-400 px-3 py-1 rounded-md border border-[#3E291C] font-semibold">
-                ✓ GST Registration: ₹999 Flat
+                ✓ GST Registration: ₹699 Flat
               </span>
               <span className="bg-[#2C1D14] text-sky-400 px-3 py-1 rounded-md border border-[#3E291C] font-semibold">
                 ✓ Dedicated WhatsApp Desk: +91 88103 81949

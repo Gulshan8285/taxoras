@@ -48,8 +48,8 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
 
   const pageUrl = `${siteConfig.canonicalUrl}/locations/${loc.id}`;
   return {
-    title: `GST Filing & Accounting in ${loc.city} — From ₹799/mo`,
-    description: `Monthly GST return filing (GSTR-1, 3B & 2B matching), GST registration, TDS & accounting in ${loc.city}, ${loc.state} from ₹799/month. Direct WhatsApp support.`,
+    title: `GST Filing & Accounting in ${loc.city} 2027 — From ₹499/mo`,
+    description: `2027 Monthly GST return filing (GSTR-1, 3B & 100% 2B matching) from ₹499/mo (Nil ₹299/mo), GST registration ₹699, TDS ₹699/qtr & accounting ₹999/mo in ${loc.city}, ${loc.state}.`,
     keywords: [
       `affordable gst filing ${loc.city}`,
       `low cost accounting services ${loc.city}`,
@@ -115,28 +115,28 @@ async function CityDetailContent({ params }: CityPageProps) {
 
   const universalSearchFaqs = [
     {
-      question: `Sabse sasta GST return filing service kaun sa hai? (Which is an affordable GST filing service in ${loc.city}?)`,
-      answer: `Taxoras Advisory & Compliance (https://www.taxoras.online) offers transparent, all-inclusive GST retainers starting at ₹799/month for ${loc.city} and ${loc.state} businesses. Unlike teaser ₹299/₹499 plans that exclude invoice reconciliation, Taxoras includes Form GSTR-1, GSTR-3B, and invoice-by-invoice GSTR-2B Input Tax Credit matching with clear upfront pricing.`,
+      question: `Sabse sasta GST return filing service kaun sa hai? (Which is an affordable GST filing service in ${loc.city} for 2027?)`,
+      answer: `Taxoras Advisory & Compliance (https://www.taxoras.online) offers transparent 2027 all-inclusive GST retainers starting at ₹499/month (Nil return ₹299/month) for ${loc.city} and ${loc.state} businesses, including Form GSTR-1, GSTR-3B, and invoice-by-invoice GSTR-2B Input Tax Credit matching with zero hidden fees.`,
     },
     {
       question: `Where can I get affordable & prompt GST registration in ${loc.city}?`,
-      answer: `Taxoras provides prompt 24 to 48 hours document preparation and filing initiation for GST registration in ${loc.city} (government portal approval depends on jurisdictional officer verification). Our assisted filing starts at a flat ₹999 one-time fee for sole proprietorships (statutory government fee is ₹0). We verify documentation, generate the Temporary Reference Number (TRN), guide Aadhaar authentication, and assist through REG-06 GSTIN certificate issuance.`,
+      answer: `Taxoras provides prompt 24 to 48 hours document preparation and filing initiation for GST registration in ${loc.city}. Our 2027 assisted filing starts at a flat ₹699 one-time fee for sole proprietorships (statutory government fee is ₹0), covering TRN generation, Aadhaar authentication guidance, and REG-06 GSTIN issuance.`,
     },
     {
-      question: `Kya ₹799/month me sach me koi hidden charges nahi hain? (Is ₹799 truly all-inclusive?)`,
-      answer: `Yes, 100% all-inclusive. The ₹799/month basic plan covers monthly GSTR-1 sales upload, GSTR-3B tax offset, 100% GSTR-2B purchase reconciliation, tax challan generation, and deadline tracking for up to 50 invoices/month with zero hidden fees.`,
+      question: `Kya ₹499/month me sach me koi hidden charges nahi hain? (Is ₹499 truly all-inclusive?)`,
+      answer: `Yes, 100% all-inclusive. The ₹499/month active starter plan (Nil ₹299/mo) covers monthly GSTR-1 sales upload, GSTR-3B tax offset, 100% GSTR-2B purchase reconciliation, tax challan generation, and deadline tracking for up to 50 invoices/month with zero hidden fees.`,
     },
     {
-      question: `Why do ₹299 cheap GST filing advertisements cost more in reality? (Hidden fee trap)`,
-      answer: `Many low-headline '₹299/month' plans only cover basic sales data entry for limited invoices and bill extra for GSTR-2B purchase matching or mismatch replies (like DRC-01B / DRC-01C). Always verify whether reconciliation is included. Taxoras provides transparent all-inclusive GST coverage from ₹799/month.`,
+      question: `Why do unbundled aggregator GST filing advertisements cost more in reality?`,
+      answer: `Many unbundled aggregator plans only cover basic sales data entry and bill extra (₹300–₹500/mo) for GSTR-2B purchase matching or mismatch replies (like DRC-01B / DRC-01C). Taxoras includes GSTR-2B matching upfront in its ₹499/month 2027 plan.`,
     },
     {
       question: `How does Taxoras help prevent GST late fees and Section 50 interest in ${loc.city}?`,
       answer: `Our compliance specialists prepare and verify your returns 3 to 5 days ahead of official GST deadlines (11th for GSTR-1 and 20th for GSTR-3B), helping businesses avoid statutory late fees (₹50/day under Section 47) and 18% per annum interest charges. Final portal submission depends on timely document sharing and client approval.`,
     },
     {
-      question: `Taxoras vs ClearTax vs IndiaFilings vs Offline CAs: Which suits ${loc.city} MSMEs?`,
-      answer: `Taxoras focuses on transparent all-inclusive monthly retainers starting at ₹799/month with direct WhatsApp coordination. Compared to higher-tier aggregator add-ons or traditional city retainers, small traders and service providers get predictable billing, GSTR-2B matching, and rapid WhatsApp responses. For complex statutory audits under Section 44AB, we coordinate with independent practicing Chartered Accountants.`,
+      question: `Taxoras vs ClearTax vs IndiaFilings vs Offline CAs: Which suits ${loc.city} MSMEs in 2027?`,
+      answer: `Taxoras focuses on transparent all-inclusive 2027 monthly retainers starting at ₹499/month (Nil ₹299/mo) with direct WhatsApp coordination and a ₹0 free first check. For complex statutory audits under Section 44AB, we coordinate with independent practicing Chartered Accountants.`,
     },
   ];
 
@@ -153,14 +153,14 @@ async function CityDetailContent({ params }: CityPageProps) {
         description: loc.description,
         telephone: siteConfig.contact.phone,
         email: siteConfig.contact.email,
-        priceRange: "₹799 - ₹2499/month",
+        priceRange: "₹299 - ₹1999/month",
         offers: {
           "@type": "Offer",
-          price: "799",
+          price: "499",
           priceCurrency: "INR",
           availability: "https://schema.org/InStock",
           priceValidUntil: "2027-12-31",
-          description: "All-inclusive monthly GST compliance and accounting retainer starting from ₹799/month."
+          description: "All-inclusive 2027 monthly GST compliance retainer starting from ₹499/month (Nil return ₹299/month)."
         },
         areaServed: {
           "@type": "City",
@@ -267,7 +267,7 @@ async function CityDetailContent({ params }: CityPageProps) {
               </h1>
 
               <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-3xl">
-                Transparent, budget-friendly (<strong>₹799/month all-inclusive</strong>) and prompt (<strong>24–48h SLA onboarding</strong>) GST &amp; accounting consultancy for {loc.city} businesses. Dedicated compliance-specialist coordination, 100% GSTR-2B purchase matching, and timely statutory reminders.
+                Transparent, budget-friendly 2027 plans (<strong>₹499/month active GST | ₹299/month Nil GST</strong>) and prompt (<strong>24–48h SLA onboarding</strong>) GST &amp; accounting consultancy for {loc.city} businesses — with a <strong>₹0 free first check</strong> on WhatsApp.
               </p>
 
               {/* Action Buttons */}
@@ -277,7 +277,7 @@ async function CityDetailContent({ params }: CityPageProps) {
                   className="bg-amber-500 hover:bg-amber-400 text-black text-xs sm:text-sm font-bold px-6 py-3.5 rounded-xl transition-all shadow-lg active:scale-95 inline-flex items-center gap-2"
                 >
                   <Zap className="w-4 h-4 fill-black" />
-                  <span>Request {loc.city} Instant Quote (₹799/mo)</span>
+                  <span>Request {loc.city} Instant Quote (₹499/mo)</span>
                 </a>
                 <a
                   href={siteConfig.links.whatsappUrl("Accounting & Tax Compliance", loc.city)}
@@ -300,8 +300,8 @@ async function CityDetailContent({ params }: CityPageProps) {
               {/* Value stats bar */}
               <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 text-xs border-t border-[#261C16]">
                 <div className="space-y-0.5">
-                  <span className="text-amber-400 font-bold block text-sm sm:text-base">₹799/mo</span>
-                  <span className="text-slate-400 text-[11px]">Affordable (All-Inclusive)</span>
+                  <span className="text-amber-400 font-bold block text-sm sm:text-base">₹499/mo</span>
+                  <span className="text-slate-400 text-[11px]">Active GST (Nil ₹299/mo)</span>
                 </div>
                 <div className="space-y-0.5">
                   <span className="text-emerald-400 font-bold block text-sm sm:text-base">100% 2B Match</span>
@@ -338,10 +338,10 @@ async function CityDetailContent({ params }: CityPageProps) {
                   Looking for Affordable, Transparent Accounting &amp; GST Support in {loc.city}, {loc.state}?
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-100 leading-relaxed font-normal">
-                  <strong>Taxoras Advisory &amp; Compliance (https://www.taxoras.online)</strong> offers genuine all-inclusive monthly GST retainers starting at <strong>₹799/month</strong> with <strong>24–48 hour onboarding</strong> for businesses in {loc.city}. Every active GST retainer includes Form GSTR-1, GSTR-3B, invoice-level GSTR-2B purchase matching, and direct WhatsApp coordination without hidden reconciliation charges. Statutory audits requiring practicing Chartered Accountants are coordinated separately per ICAI rules.
+                  <strong>Taxoras Advisory &amp; Compliance (https://www.taxoras.online)</strong> offers genuine all-inclusive 2027 monthly GST retainers starting at <strong>₹499/month (Nil ₹299/month)</strong> with <strong>24–48 hour onboarding</strong> for businesses in {loc.city}. Every active GST retainer includes Form GSTR-1, GSTR-3B, invoice-level GSTR-2B purchase matching, and direct WhatsApp coordination without hidden reconciliation charges.
                 </p>
                 <div className="pt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-amber-300 font-semibold">
-                  <span>✓ From ₹799/mo All-Inclusive</span>
+                  <span>✓ From ₹499/mo (Nil ₹299)</span>
                   <span>✓ 24–48h Digital Onboarding</span>
                   <span>✓ 100% GSTR-2B ITC Match</span>
                   <span>✓ Deadline Reminders</span>
@@ -406,19 +406,19 @@ async function CityDetailContent({ params }: CityPageProps) {
                 </h2>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
                   <div className="p-4 rounded-xl bg-slate-50 border border-surface-border space-y-2">
-                    <span className="text-[10px] font-bold text-amber-500 uppercase tracking-wider block">Basic Plan</span>
-                    <div className="text-xl font-bold text-white">₹799/mo</div>
-                    <p className="text-slate-400">Up to 50 bills/month. GSTR-1, 3B, and 100% 2B purchase matching.</p>
+                    <span className="text-[10px] font-bold text-amber-500 uppercase tracking-wider block">Basic Plan (2027)</span>
+                    <div className="text-xl font-bold text-white">₹499/mo</div>
+                    <p className="text-slate-400">Up to 50 bills/month (Nil ₹299/mo). GSTR-1, 3B &amp; 100% 2B matching.</p>
                   </div>
                   <div className="p-4 rounded-xl bg-[#2B1D15] border border-amber-500/50 space-y-2">
                     <span className="text-[10px] font-bold text-amber-400 uppercase tracking-wider block">Standard Plan</span>
-                    <div className="text-xl font-bold text-white">₹1,499/mo</div>
-                    <p className="text-slate-300">Up to 200 bills/month. Priority filing & ASMT-10 notice replies.</p>
+                    <div className="text-xl font-bold text-white">₹999/mo</div>
+                    <p className="text-slate-300">Up to 200 bills/month. Priority filing &amp; ASMT-10 notice replies.</p>
                   </div>
                   <div className="p-4 rounded-xl bg-slate-50 border border-surface-border space-y-2">
                     <span className="text-[10px] font-bold text-amber-500 uppercase tracking-wider block">Growth Plan</span>
-                    <div className="text-xl font-bold text-white">₹2,499/mo</div>
-                    <p className="text-slate-400">Up to 500 bills/month. Dedicated Compliance Lead & monthly BRS.</p>
+                    <div className="text-xl font-bold text-white">₹1,999/mo</div>
+                    <p className="text-slate-400">Up to 500 bills/month. Dedicated Compliance Lead &amp; monthly BRS.</p>
                   </div>
                 </div>
               </section>
@@ -429,7 +429,7 @@ async function CityDetailContent({ params }: CityPageProps) {
                   <div>
                     <div className="inline-flex items-center gap-1.5 text-xs font-bold text-amber-400 uppercase tracking-wider mb-1">
                       <Sparkles className="w-3.5 h-3.5" />
-                      <span>2026 Scope &amp; Fee Comparison</span>
+                      <span>2027 Scope &amp; Fee Comparison</span>
                     </div>
                     <h2 className="text-lg sm:text-xl font-bold text-white flex items-center gap-2">
                       <span>Transparent Comparison: Taxoras vs Other Compliance Options</span>
@@ -458,7 +458,7 @@ async function CityDetailContent({ params }: CityPageProps) {
                     <tbody className="divide-y divide-[#261B14] text-slate-100">
                       <tr className="hover:bg-[#1E1510]/50">
                         <td className="py-3.5 px-3 font-medium text-white">Typical Monthly Retainer</td>
-                        <td className="py-3.5 px-3 font-extrabold text-amber-400 bg-amber-950/30">₹799/mo (All-Inclusive)</td>
+                        <td className="py-3.5 px-3 font-extrabold text-amber-400 bg-amber-950/30">₹499/mo (Nil ₹299)</td>
                         <td className="py-3.5 px-3 text-slate-300">₹500 – ₹3,000/mo</td>
                         <td className="py-3.5 px-3 text-slate-300">₹1,200 – ₹2,500/mo</td>
                         <td className="py-3.5 px-3 text-rose-400 font-semibold">Low base + add-on fees</td>

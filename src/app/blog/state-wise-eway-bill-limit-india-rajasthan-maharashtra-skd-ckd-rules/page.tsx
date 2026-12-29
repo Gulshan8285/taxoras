@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "State-Wise E-Way Bill Limit 2026: Maharashtra, Rajasthan & SKD/CKD",
+  title: "State-Wise E-Way Bill Limit 2027: Maharashtra, Rajasthan & SKD/CKD",
   description:
     "2026 State-wise E-Way Bill threshold limit table in India: Maharashtra ₹1 Lakh, Rajasthan ₹1L/₹2L, Delhi ₹1L, ₹50,000 interstate rule & SKD/CKD multi-vehicle rules.",
   keywords: [
@@ -30,19 +30,19 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/state-wise-eway-bill-limit-india-rajasthan-maharashtra-skd-ckd-rules",
   },
   openGraph: {
-    title: "State-Wise E-Way Bill Limit in India (2026): Maharashtra, Rajasthan & SKD/CKD Rules | Taxoras",
+    title: "State-Wise E-Way Bill Limit in India (2027): Maharashtra, Rajasthan & SKD/CKD Rules | Taxoras",
     description:
       "Check intrastate & interstate E-Way Bill threshold limits across Maharashtra (₹1L), Rajasthan (₹1L/₹2L), Delhi, Gujarat, Tamil Nadu, WB & SKD/CKD Rule 55(5) movement.",
     url: "https://www.taxoras.online/blog/state-wise-eway-bill-limit-india-rajasthan-maharashtra-skd-ckd-rules",
     type: "article",
     publishedTime: "2026-12-19T09:00:00+05:30",
-    modifiedTime: "2026-12-19T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
-    images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "State-Wise E-Way Bill Threshold Limits India 2026" }],
+    images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "State-Wise E-Way Bill Threshold Limits India 2027" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "State-Wise E-Way Bill Limits 2026 & SKD/CKD Rules",
+    title: "State-Wise E-Way Bill Limits 2027 & SKD/CKD Rules",
     description: "Maharashtra ₹1L, Rajasthan ₹1L/₹2L, interstate ₹50k & SKD/CKD delivery challan rules.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -90,7 +90,7 @@ export default function StateWiseEwayBillSkdCkdGuidePage() {
           "Complete state-wise intrastate and interstate E-Way Bill threshold table plus Rule 55(5) SKD/CKD multi-vehicle E-Way Bill procedure.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-12-19T09:00:00+05:30",
-        "dateModified": "2026-12-19T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": { "@type": "Organization", "name": "Taxoras Compliance Research Desk", "url": "https://www.taxoras.online" },
         "publisher": {
@@ -149,7 +149,7 @@ export default function StateWiseEwayBillSkdCkdGuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              State-Wise E-Way Bill Threshold Limits in India (2026): Maharashtra, Rajasthan &amp; SKD/CKD Rules
+              State-Wise E-Way Bill Threshold Limits in India (2027): Maharashtra, Rajasthan &amp; SKD/CKD Rules
             </h1>
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">
               Avoid 200% Section 129 transit penalties: check exact intra-state E-Way Bill limits across Maharashtra (₹1 Lakh), Rajasthan (₹1L / ₹2L), Delhi, Tamil Nadu, West Bengal, Gujarat, and how to ship SKD/CKD machinery in multiple trucks.
@@ -161,7 +161,7 @@ export default function StateWiseEwayBillSkdCkdGuidePage() {
           {/* State-Wise Table */}
           <section className="space-y-4">
             <h2 className="text-xl sm:text-2xl font-bold text-[#FAF4EF]">
-              1. State-Wise Intra-State vs Inter-State E-Way Bill Limit Table (2026)
+              1. State-Wise Intra-State vs Inter-State E-Way Bill Limit Table (2027)
             </h2>
             <div className="overflow-x-auto rounded-xl border border-[#3D2B1F]">
               <table className="w-full text-left text-xs sm:text-sm text-[#FAF4EF]">

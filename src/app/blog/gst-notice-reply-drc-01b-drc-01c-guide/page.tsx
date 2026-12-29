@@ -26,7 +26,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "GST Notice Reply for DRC-01B & DRC-01C: Reply Format & Process (2026 Guide)",
+  title: "GST Notice Reply for DRC-01B & DRC-01C: Reply Format & Process (2027 Guide)",
   description:
     "Complete statutory guide on how to reply to GST notices Form DRC-01B (GSTR-1 vs 3B) and Form DRC-01C (GSTR-3B vs 2B) online. Learn reason codes, 7-day deadlines, draft reply formats, and avoid GSTR-1 blocking with Taxoras.",
   keywords: [
@@ -44,19 +44,19 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/gst-notice-reply-drc-01b-drc-01c-guide",
   },
   openGraph: {
-    title: "GST Notice Reply for DRC-01B & DRC-01C: Tax Mismatch Reply Format & Process (2026)",
+    title: "GST Notice Reply for DRC-01B & DRC-01C: Tax Mismatch Reply Format & Process (2027)",
     description:
       "Step-by-step instructions on drafting and submitting online replies to GST mismatch notices DRC-01B and DRC-01C within the 7-day statutory window.",
     url: "https://www.taxoras.online/blog/gst-notice-reply-drc-01b-drc-01c-guide",
     type: "article",
     publishedTime: "2026-11-24T09:00:00+05:30",
-    modifiedTime: "2026-11-24T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "GST Notice Reply DRC-01B and DRC-01C Guide" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GST Notice Reply for DRC-01B & DRC-01C (2026 Guide)",
+    title: "GST Notice Reply for DRC-01B & DRC-01C (2027 Guide)",
     description: "Learn how to reply to automated GST liability and ITC mismatch notices within 7 days.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -118,12 +118,12 @@ export default function GstNoticeReplyGuidePage() {
           "@type": "WebPage",
           "@id": articleUrl
         },
-        "headline": "GST Notice Reply for DRC-01B & DRC-01C: Tax Mismatch Notice Reply Format & Process (2026 Guide)",
+        "headline": "GST Notice Reply for DRC-01B & DRC-01C: Tax Mismatch Notice Reply Format & Process (2027 Guide)",
         "description":
           "Complete statutory guide on replying to automated GST notices Form DRC-01B and Form DRC-01C online, reason codes breakdown, 7-day deadlines, draft reply formats, and penalty avoidance.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-11-24T09:00:00+05:30",
-        "dateModified": "2026-11-24T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -224,7 +224,7 @@ export default function GstNoticeReplyGuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              GST Notice Reply for DRC-01B & DRC-01C: Tax Mismatch Reply Format & Process (2026 Guide)
+              GST Notice Reply for DRC-01B & DRC-01C: Tax Mismatch Reply Format & Process (2027 Guide)
             </h1>
 
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">

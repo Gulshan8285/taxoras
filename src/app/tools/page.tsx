@@ -3,13 +3,14 @@ import Link from "next/link";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/common/FloatingWhatsApp";
+import { EnquiryForm } from "@/components/common/EnquiryForm";
 import { InteractiveTaxTools } from "@/components/tools/InteractiveTaxTools";
 import { Sparkles, HelpCircle, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Free GST, GSTR-9A & TDS Calculators India (2026 Tools)",
+  title: "Free GST, GSTR-9A & TDS Calculators India (2027 Tools)",
   description:
-    "Free online Indian tax tools (2026): Check GSTR-9 vs GSTR-9A vs GSTR-4 applicability, calculate GST late fee & 18% Section 50 interest, and check TDS Section 194C/194J/234E fees.",
+    "Free online Indian tax tools (2027): Check GSTR-9 vs GSTR-9A vs GSTR-4 applicability, calculate GST late fee & 18% Section 50 interest, and check TDS Section 194C/194J/234E fees.",
   keywords: [
     "gst late fee calculator",
     "gstr 9a eligibility checker",
@@ -17,13 +18,13 @@ export const metadata: Metadata = {
     "section 50 gst interest calculator",
     "tds rate calculator india",
     "section 234e late fee calculator",
-    "free gst tools india 2026"
+    "free gst tools india 2027"
   ],
   alternates: {
     canonical: "https://www.taxoras.online/tools",
   },
   openGraph: {
-    title: "Free GST Late Fee, GSTR-9/9A Eligibility & TDS Calculators (2026) | Taxoras",
+    title: "Free GST Late Fee, GSTR-9/9A Eligibility & TDS Calculators (2027) | Taxoras",
     description:
       "Instant interactive calculators for GST annual return applicability (GSTR-9/9A/9C/GSTR-4), Section 47/50 GST late fees, and TDS deduction rates.",
     url: "https://www.taxoras.online/tools",
@@ -34,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free GST, GSTR-9A & TDS Calculators (2026) | Taxoras",
+    title: "Free GST, GSTR-9A & TDS Calculators (2027) | Taxoras",
     description: "Check GSTR-9/9A/GSTR-4 status, GST late fee caps & TDS 234E fees instantly.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -76,7 +77,7 @@ export default function TaxToolsPage() {
       {
         "@type": "WebApplication",
         "@id": `${pageUrl}#webapp`,
-        "name": "Taxoras Free GST, GSTR-9A & TDS Compliance Calculators (2026)",
+        "name": "Taxoras Free GST, GSTR-9A & TDS Compliance Calculators (2027)",
         "url": pageUrl,
         "applicationCategory": "FinanceApplication",
         "operatingSystem": "All",
@@ -123,11 +124,11 @@ export default function TaxToolsPage() {
 
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-950/60 border border-amber-500/40 text-amber-300 text-xs font-bold mb-3">
               <Sparkles className="w-3.5 h-3.5" />
-              100% Free Interactive Compliance Tools • Updated for 2026
+              100% Free Interactive Compliance Tools • Updated for 2027
             </span>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-3">
-              Free GST Late Fee, GSTR-9 / 9A Eligibility &amp; TDS Calculators (2026)
+              Free GST Late Fee, GSTR-9 / 9A Eligibility &amp; TDS Calculators (2027)
             </h1>
             <p className="text-sm sm:text-base text-[#D4A373] max-w-3xl leading-relaxed">
               Check your exact statutory filing requirement, late fee caps under Section 47 &amp; 234E, and TDS deduction rates in seconds — then connect directly with our compliance specialists on WhatsApp if you want hassle-free assisted filing.
@@ -142,15 +143,25 @@ export default function TaxToolsPage() {
           <section className="bg-[#1C140E] border border-[#3D2B1F] rounded-2xl p-6 space-y-3">
             <div className="flex items-center gap-2 text-amber-300 font-bold text-sm">
               <ShieldCheck className="w-4 h-4 text-amber-400" />
-              <span>Need Assisted Filing Instead of Manual Calculations?</span>
+              <span>Need Assisted Filing Instead of Manual Calculations? (2027 Easy-Start Fees)</span>
             </div>
             <p className="text-xs sm:text-sm text-[#D4A373] leading-relaxed">
-              Taxoras Advisory &amp; Compliance provides all-inclusive monthly GST return filing (GSTR-1 + GSTR-3B + 100% GSTR-2B matching) starting at <strong>₹799/month</strong>, quarterly TDS filing (Form 24Q / 26Q) from <strong>₹999/quarter</strong>, and GST Registration at <strong>₹999 fixed</strong>. Explore{" "}
-              <Link href="/pricing" className="text-amber-300 underline">transparent pricing plans</Link>{" "}
+              Taxoras Advisory &amp; Compliance provides all-inclusive monthly GST return filing (GSTR-1 + GSTR-3B + 100% GSTR-2B matching) starting at <strong>₹499/month</strong> (Nil return <strong>₹299/month</strong>), quarterly TDS filing (Form 24Q / 26Q) from <strong>₹699/quarter</strong>, and GST Registration at <strong>₹699 fixed</strong>. Explore{" "}
+              <Link href="/pricing" className="text-amber-300 underline">2027 transparent pricing plans</Link>{" "}
               or{" "}
               <Link href="/services" className="text-amber-300 underline">all 18 compliance services</Link>.
             </p>
           </section>
+
+          <div id="tools-enquiry" className="scroll-mt-24">
+            <EnquiryForm
+              compact
+              initialService="GST Return Filing"
+              sourceContext="tax_tools_page"
+              title="Want Us to Clear Your Late Return or File GST / TDS Error-Free? (From ₹299–₹499)"
+              subtitle="₹0 free first check on WhatsApp or direct phone callback — pay only after written scope confirmation."
+            />
+          </div>
 
           {/* FAQs */}
           <section className="space-y-4 pt-4 border-t border-[#3D2B1F]">

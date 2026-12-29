@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "File GSTR-9A Online: Discontinued Status & GSTR-4 Rule (2026)",
+  title: "File GSTR-9A Online: Discontinued Status & GSTR-4 Rule (2027)",
   description:
     "Trying to file GSTR-9A on gst.gov.in? GSTR-9A was discontinued from FY 2019-20 & replaced by Annual GSTR-4. Check your exact form in 10 seconds + legacy FY 17-19 steps.",
   keywords: [
@@ -34,19 +34,19 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/gstr-9a-filing-meaning-applicability-status",
   },
   openGraph: {
-    title: "GSTR-9A Meaning, Applicability & How to File (2026 Status Update) | Taxoras",
+    title: "GSTR-9A Meaning, Applicability & How to File (2027 Status Update) | Taxoras",
     description:
       "Complete guide on Form GSTR-9A for Composition Scheme taxpayers: current applicability, GSTR-4 replacement, and step-by-step filing on gst.gov.in.",
     url: "https://www.taxoras.online/blog/gstr-9a-filing-meaning-applicability-status",
     type: "article",
     publishedTime: "2026-12-05T09:00:00+05:30",
-    modifiedTime: "2026-12-05T09:30:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "GSTR-9A Meaning Applicability and Filing Guide" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GSTR-9A Meaning, Applicability & Filing Status (2026)",
+    title: "GSTR-9A Meaning, Applicability & Filing Status (2027)",
     description: "Check whether you need to file GSTR-9A or annual GSTR-4 under the GST Composition Scheme.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -66,7 +66,7 @@ export default function Gstr9aGuidePage() {
     },
     {
       "@type": "Question",
-      "name": "Is GSTR-9A still applicable in 2026?",
+      "name": "Is GSTR-9A still applicable in 2027?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "No. Form GSTR-9A has been discontinued from FY 2019-20 onwards. Composition taxpayers now file an annual Form GSTR-4 (along with quarterly tax payment via Form CMP-08) instead of GSTR-9A. GSTR-9A is only relevant for legacy periods FY 2017-18 and FY 2018-19."
@@ -93,7 +93,7 @@ export default function Gstr9aGuidePage() {
       "name": "Can Taxoras help with Composition Scheme (CMP-08, GSTR-4) and GSTR-9 filings?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Taxoras Advisory & Compliance assists both Composition Scheme dealers (quarterly CMP-08 & annual GSTR-4) and regular taxpayers (GSTR-1, GSTR-3B, and GSTR-9 annual returns) starting from ₹799/month with direct WhatsApp support at +91 88103 81949."
+        "text": "Yes. Taxoras Advisory & Compliance assists both Composition Scheme dealers (quarterly CMP-08 & annual GSTR-4) and regular taxpayers (GSTR-1, GSTR-3B, and GSTR-9 annual returns) starting from ₹499/month with direct WhatsApp support at +91 88103 81949."
       }
     }
   ];
@@ -105,12 +105,12 @@ export default function Gstr9aGuidePage() {
         "@type": "Article",
         "@id": `${articleUrl}#article`,
         "isPartOf": { "@type": "WebPage", "@id": articleUrl },
-        "headline": "GSTR-9A Meaning, Applicability & How to File (2026 Status Update)",
+        "headline": "GSTR-9A Meaning, Applicability & How to File (2027 Status Update)",
         "description":
           "Complete guide to Form GSTR-9A for Composition Scheme taxpayers: discontinuation status from FY 2019-20, annual GSTR-4 replacement, and step-by-step portal filing for FY 2017-18 and FY 2018-19.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-12-05T09:00:00+05:30",
-        "dateModified": "2026-12-05T09:30:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -192,7 +192,7 @@ export default function Gstr9aGuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              What is GSTR-9A? Applicability, Status Update & How to File Online (2026 Guide)
+              What is GSTR-9A? Applicability, Status Update & How to File Online (2027 Guide)
             </h1>
 
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">
@@ -209,7 +209,7 @@ export default function Gstr9aGuidePage() {
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <h2 className="text-base sm:text-lg font-bold text-amber-300">
-                Quick Answer: Do You Need to File GSTR-9A? (2026 Status)
+                Quick Answer: Do You Need to File GSTR-9A? (2027 Status)
               </h2>
             </div>
             <div className="text-xs sm:text-sm text-[#FAF4EF]/90 space-y-3 leading-relaxed">
@@ -350,7 +350,7 @@ export default function Gstr9aGuidePage() {
               Need Help with GSTR-9, GSTR-4, or Monthly GST Filing?
             </h2>
             <p className="text-xs sm:text-sm text-[#D4A373] leading-relaxed">
-              Taxoras Advisory &amp; Compliance handles monthly GSTR-1/3B, GSTR-2B reconciliation, CMP-08, annual GSTR-4, and GSTR-9 filings across India with transparent retainers starting at ₹799/month.
+              Taxoras Advisory &amp; Compliance handles monthly GSTR-1/3B, GSTR-2B reconciliation, CMP-08, annual GSTR-4, and GSTR-9 filings across India with transparent retainers starting at ₹499/month.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-[#FAF4EF]">
               <div className="flex items-center gap-2 bg-[#160F0A] p-3 rounded-xl border border-[#3D2B1F]">

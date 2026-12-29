@@ -41,13 +41,13 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/presumptive-taxation-section-44ad-44ada-guide",
   },
   openGraph: {
-    title: "Section 44AD & 44ADA Presumptive Taxation Scheme Guide (2026)",
+    title: "Section 44AD & 44ADA Presumptive Taxation Scheme Guide (2027)",
     description:
       "Statutory breakdown of presumptive tax schemes for small businesses, freelancers, and professionals under the Indian Income Tax Act.",
     url: "https://www.taxoras.online/blog/presumptive-taxation-section-44ad-44ada-guide",
     type: "article",
     publishedTime: "2026-10-17T11:00:00+05:30",
-    modifiedTime: "2026-10-17T12:45:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Direct Tax Advisory"],
   },
 };
@@ -197,7 +197,7 @@ export default function PresumptiveTaxationGuidePage() {
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              Section 44AD &amp; 44ADA Presumptive Taxation Scheme: Limits, Eligibility &amp; Tax Savings Guide (2026)
+              Section 44AD &amp; 44ADA Presumptive Taxation Scheme: Limits, Eligibility &amp; Tax Savings Guide (2027)
             </h1>
 
             <p className="text-base sm:text-lg text-[#DDD0C5] leading-relaxed">

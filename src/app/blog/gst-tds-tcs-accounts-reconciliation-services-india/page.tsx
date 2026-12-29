@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Online GST, TCS & Accounts Reconciliation Services (₹799+)",
+  title: "Online GST, TCS & Accounts Reconciliation Services (₹499+)",
   description:
     "Managed accounts reconciliation services in India: GSTR-2B purchase matching, e-commerce TCS reconciliation (GSTR-8), Bank BRS, 26AS/AIS & state E-Way Bill limits (Rajasthan ₹1L/₹2L).",
   keywords: [
@@ -32,19 +32,19 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/gst-tds-tcs-accounts-reconciliation-services-india",
   },
   openGraph: {
-    title: "Online Accounts, GSTR-2B, E-Commerce TCS & Bank Reconciliation Services India (2026) | Taxoras",
+    title: "Online Accounts, GSTR-2B, E-Commerce TCS & Bank Reconciliation Services India (2027) | Taxoras",
     description:
       "End-to-end reconciliation services for Indian MSMEs & e-commerce sellers: GSTR-2B ITC, Amazon/Flipkart Section 52 TCS, 26AS vs Books, Bank BRS & state E-Way Bill limits.",
     url: "https://www.taxoras.online/blog/gst-tds-tcs-accounts-reconciliation-services-india",
     type: "article",
     publishedTime: "2026-12-10T09:00:00+05:30",
-    modifiedTime: "2026-12-10T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "Accounts GST TCS and Bank Reconciliation Services India" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Online GST, TCS & Accounts Reconciliation India (2026)",
+    title: "Online GST, TCS & Accounts Reconciliation India (2027)",
     description: "GSTR-2B, Amazon/Flipkart TCS, Bank BRS & 26AS reconciliation from ₹799–₹999/mo.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -87,12 +87,12 @@ export default function AccountsTcsReconciliationGuidePage() {
         "@type": "Article",
         "@id": `${articleUrl}#article`,
         "isPartOf": { "@type": "WebPage", "@id": articleUrl },
-        "headline": "Online Accounts, GSTR-2B, E-Commerce TCS & Bank Reconciliation Services in India (2026)",
+        "headline": "Online Accounts, GSTR-2B, E-Commerce TCS & Bank Reconciliation Services in India (2027)",
         "description":
           "Comprehensive guide to online accounts reconciliation, Amazon/Flipkart Section 52 TCS credit claiming, Bank BRS, Form 26AS matching, and state E-Way Bill limits.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-12-10T09:00:00+05:30",
-        "dateModified": "2026-12-10T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": { "@type": "Organization", "name": "Taxoras Compliance Research Desk", "url": "https://www.taxoras.online" },
         "publisher": {
@@ -151,7 +151,7 @@ export default function AccountsTcsReconciliationGuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              Online Accounts, GSTR-2B, E-Commerce TCS &amp; Bank Reconciliation Services in India (2026)
+              Online Accounts, GSTR-2B, E-Commerce TCS &amp; Bank Reconciliation Services in India (2027)
             </h1>
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">
               Eliminate unclaimed GST cash ledger TCS, lost GSTR-2B credits, bank book variances, and E-Way Bill dispatch mismatches with structured monthly reconciliation starting at ₹799–₹999/month.
@@ -180,7 +180,7 @@ export default function AccountsTcsReconciliationGuidePage() {
                   <tr>
                     <td className="p-3 font-bold text-amber-200">1. GSTR-2B vs Purchase Books</td>
                     <td className="p-3 text-[#C5A880]">Supplier GSTIN, invoice value &amp; Section 16(2)(aa) ITC</td>
-                    <td className="p-3 text-emerald-400 font-bold">Included in ₹799/mo GST Plan</td>
+                    <td className="p-3 text-emerald-400 font-bold">Included in ₹499/mo GST Plan</td>
                   </tr>
                   <tr>
                     <td className="p-3 font-bold text-amber-200">2. E-Commerce TCS &amp; 194-O</td>

@@ -15,9 +15,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Affordable Tax Return & 24–48h Online Accountant India (₹699+)",
+  title: "Affordable Tax Return & 24–48h Online Accountant India (₹499+)",
   description:
-    "Affordable tax return preparation & 24–48h online accountant services in India (Bengaluru, Delhi, Mumbai & remote): ITR from ₹699, GST ₹799/mo & bookkeeping ₹1,499/mo.",
+    "Affordable tax return preparation & 24–48h online accountant services in India (Bengaluru, Delhi, Mumbai & remote): ITR from ₹499, GST ₹499/mo & bookkeeping ₹999/mo.",
   keywords: [
     "cheap tax return",
     "tax return preparation and filing",
@@ -31,20 +31,20 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/affordable-tax-return-preparation-24-hour-online-accountant-india",
   },
   openGraph: {
-    title: "Affordable Tax Return Preparation & 24–48h Online Accountant in India (2026) | Taxoras",
+    title: "Affordable Tax Return Preparation & 24–48h Online Accountant in India (2027) | Taxoras",
     description:
-      "Get fast 24–48h online accountant support for ITR filing (₹699+), monthly GST (₹799/mo), and Tally/Zoho day-to-day bookkeeping (₹1,499/mo) across Bengaluru & India.",
+      "Get fast 24–48h online accountant support for ITR filing (₹499+), monthly GST (₹499/mo), and Tally/Zoho day-to-day bookkeeping (₹999/mo) across Bengaluru & India.",
     url: "https://www.taxoras.online/blog/affordable-tax-return-preparation-24-hour-online-accountant-india",
     type: "article",
     publishedTime: "2026-12-19T09:00:00+05:30",
-    modifiedTime: "2026-12-19T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "Affordable Tax Return and Online Accountant India" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Affordable Tax Return & Online Accountant India (₹699+)",
-    description: "ITR from ₹699, GST ₹799/mo & Zoho/Tally bookkeeping ₹1,499/mo with 24–48h SLA.",
+    title: "Affordable Tax Return & Online Accountant India (₹499+)",
+    description: "ITR from ₹499, GST ₹499/mo & Zoho/Tally bookkeeping ₹999/mo with 24–48h SLA.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
 };
@@ -58,7 +58,7 @@ export default function AffordableTaxReturnOnlineAccountantPage() {
       "name": "How much does affordable tax return preparation and filing cost in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "At Taxoras Advisory & Compliance, assisted Income Tax Return (ITR-1 salaried & ITR-4 Section 44AD/44ADA presumptive business/freelancer) filing starts at ₹699–₹999, including complete AIS, TIS, and Form 26AS verification so you don't receive defective return (139(9)) or mismatch notices."
+        "text": "At Taxoras Advisory & Compliance, assisted Income Tax Return (ITR-1 salaried & ITR-4 Section 44AD/44ADA presumptive business/freelancer) filing starts at ₹499–₹999, including complete AIS, TIS, and Form 26AS verification so you don't receive defective return (139(9)) or mismatch notices."
       }
     },
     {
@@ -86,12 +86,12 @@ export default function AffordableTaxReturnOnlineAccountantPage() {
         "@type": "Article",
         "@id": `${articleUrl}#article`,
         "isPartOf": { "@type": "WebPage", "@id": articleUrl },
-        "headline": "Affordable Tax Return Preparation & 24–48h Online Accountant Services in India (2026 Guide)",
+        "headline": "Affordable Tax Return Preparation & 24–48h Online Accountant Services in India (2027 Guide)",
         "description":
-          "Compare full-time accountant costs vs 24–48h SLA online bookkeeping (₹1,499/mo), GST filing (₹799/mo), and ITR preparation (₹699+) for Indian startups, freelancers, and MSMEs.",
+          "Compare full-time accountant costs vs 24–48h SLA online bookkeeping (₹999/mo), GST filing (₹499/mo), and ITR preparation (₹499+) for Indian startups, freelancers, and MSMEs.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-12-19T09:00:00+05:30",
-        "dateModified": "2026-12-19T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": { "@type": "Organization", "name": "Taxoras Compliance Research Desk", "url": "https://www.taxoras.online" },
         "publisher": {
@@ -119,7 +119,7 @@ export default function AffordableTaxReturnOnlineAccountantPage() {
   };
 
   const whatsappUrl = `https://wa.me/${siteConfig.contact.whatsappRaw}?text=${encodeURIComponent(
-    "Hello Taxoras, I need affordable tax return preparation (₹699+) / day-to-day online accountant support (₹1,499/mo). Please share details."
+    "Hello Taxoras, I need affordable tax return preparation (₹499+) / day-to-day online accountant support (₹1,499/mo). Please share details."
   )}`;
 
   return (
@@ -141,7 +141,7 @@ export default function AffordableTaxReturnOnlineAccountantPage() {
             <div className="flex flex-wrap items-center gap-2 mb-3">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-950/60 border border-emerald-500/40 text-emerald-300 text-xs font-bold">
                 <Sparkles className="w-3.5 h-3.5" />
-                24–48h SLA Turnaround • ITR ₹699+ • Accounting ₹1,499/mo
+                24–48h SLA Turnaround • ITR ₹499+ • Accounting ₹1,499/mo
               </span>
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#2A1E15] border border-[#3D2B1F] text-xs text-[#C5A880]">
                 <Clock className="w-3 h-3" />
@@ -150,7 +150,7 @@ export default function AffordableTaxReturnOnlineAccountantPage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              Affordable Tax Return Preparation &amp; 24–48h Online Accountant Services in India (2026)
+              Affordable Tax Return Preparation &amp; 24–48h Online Accountant Services in India (2027)
             </h1>
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">
               How freelancers, salaried employees, Bengaluru startups, and MSMEs across India get accurate tax return filing and day-to-day Zoho/Tally bookkeeping without paying ₹30,000/month in-house salaries.
@@ -184,7 +184,7 @@ export default function AffordableTaxReturnOnlineAccountantPage() {
                   <tr>
                     <td className="p-3 font-bold text-amber-200">Monthly GST Return + 2B Match</td>
                     <td className="p-3 text-[#C5A880]">GSTR-1 + GSTR-3B + 100% GSTR-2B purchase reconciliation</td>
-                    <td className="p-3 text-emerald-400 font-bold">From ₹799 / month</td>
+                    <td className="p-3 text-emerald-400 font-bold">From ₹499 / month</td>
                   </tr>
                   <tr>
                     <td className="p-3 font-bold text-amber-200">Day-to-Day Cloud Accounting</td>
@@ -211,7 +211,7 @@ export default function AffordableTaxReturnOnlineAccountantPage() {
                 { label: "Bengaluru 24–48h Accounting", href: "/locations/bengaluru/daily-accounting" },
                 { label: "Gurugram Accounting Desk", href: "/locations/gurugram/daily-accounting" },
                 { label: "Day-to-Day Accounting India", href: "/services/daily-accounting" },
-                { label: "Income Tax Return (₹699+)", href: "/services/income-tax-return" },
+                { label: "Income Tax Return (₹499+)", href: "/services/income-tax-return" },
                 { label: "Balance Sheet & P&L", href: "/services/balance-sheet" },
                 { label: "Debtors/Creditors Reconcile", href: "/services/debtors-creditors-reconciliation" },
               ].map((l) => (

@@ -39,18 +39,18 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/tds-return-filing-24q-26q-online",
   },
   openGraph: {
-    title: "How to File TDS Returns Online for 24Q and 26Q: Step-by-Step Guide (2026)",
+    title: "How to File TDS Returns Online for 24Q and 26Q: Step-by-Step Guide (2027)",
     description:
       "A complete guide to filing Form 24Q (salaries) and Form 26Q (vendor payments) online, Challan 281 validation, quarterly due dates, and 2026 new form updates.",
     url: "https://www.taxoras.online/blog/tds-return-filing-24q-26q-online",
     type: "article",
     publishedTime: "2026-11-04T09:00:00+05:30",
-    modifiedTime: "2026-11-04T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Direct Tax Desk"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TDS Return Filing 24Q & 26Q Online (2026 Guide)",
+    title: "TDS Return Filing 24Q & 26Q Online (2027 Guide)",
     description: "Learn how to prepare, validate, and file Form 24Q and 26Q online with step-by-step instructions.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -74,7 +74,7 @@ export default function TdsReturnFilingGuidePage() {
           "Learn how to complete TDS return filing 24Q 26Q online, understand filing steps, deadlines, challan payments and get expert TDS assistance.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-11-04T09:00:00+05:30",
-        "dateModified": "2026-11-04T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -121,7 +121,7 @@ export default function TdsReturnFilingGuidePage() {
         "name": "Taxoras Advisory & Compliance - TDS & Direct Tax Desk",
         "url": articleUrl,
         "telephone": siteConfig.contact.phone,
-        "priceRange": "From ₹999/quarter",
+        "priceRange": "From ₹699/quarter",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Suite 402, Barakhamba Road, Connaught Place",
@@ -193,7 +193,7 @@ export default function TdsReturnFilingGuidePage() {
           },
           {
             "@type": "Question",
-            "name": "Are Form 24Q and Form 26Q still applicable in 2026?",
+            "name": "Are Form 24Q and Form 26Q still applicable in 2027?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Forms 24Q and 26Q apply for quarters up to FY 2025-26. Under the new Income-tax Act, 2025 framework starting TY 2026-27, they correspond to Form 138 (Salary) and Form 140 (Non-Salary)."
@@ -290,7 +290,7 @@ export default function TdsReturnFilingGuidePage() {
 
             <div className="pt-2 flex flex-wrap items-center gap-2.5">
               <a
-                href={siteConfig.links.whatsappUrl("Quarterly TDS Return 24Q / 26Q (₹999/qtr)")}
+                href={siteConfig.links.whatsappUrl("Quarterly TDS Return 24Q / 26Q (₹699/qtr)")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs px-4 py-2.5 rounded-xl transition-all shadow-md"
@@ -615,7 +615,7 @@ export default function TdsReturnFilingGuidePage() {
             </h2>
 
             <p className="text-xs sm:text-sm text-[#DDD0C5] max-w-2xl mx-auto leading-relaxed">
-              Taxoras handles end-to-end deduction reconciliation, challan matching, FVU file validation, and Form 16/16A certificate generation starting at just ₹999/quarter.
+              Taxoras handles end-to-end deduction reconciliation, challan matching, FVU file validation, and Form 16/16A certificate generation starting at just ₹699/quarter.
             </p>
 
             <div className="pt-2 flex flex-wrap justify-center items-center gap-3">

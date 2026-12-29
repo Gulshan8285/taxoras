@@ -46,12 +46,12 @@ export const metadata: Metadata = {
     url: "https://www.taxoras.online/blog/bank-reconciliation-service-for-small-business",
     type: "article",
     publishedTime: "2026-11-04T09:00:00+05:30",
-    modifiedTime: "2026-11-04T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Accounting Advisory Desk"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Bank Reconciliation Service for Small Business (2026 Guide)",
+    title: "Bank Reconciliation Service for Small Business (2027 Guide)",
     description: "Understand costs, business benefits, and step-by-step procedure of outsourcing bank reconciliation.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -75,7 +75,7 @@ export default function BankReconciliationServicePage() {
           "Explore bank reconciliation service for small business, costs, benefits and expert accounting support. Get accurate financial records with Taxoras.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-11-04T09:00:00+05:30",
-        "dateModified": "2026-11-04T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -157,7 +157,7 @@ export default function BankReconciliationServicePage() {
             "name": "How much does professional bank reconciliation cost in India?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "At Taxoras, bank reconciliation is bundled into monthly accounting packages starting from ₹1,499/month for up to 100 transactions and 1 bank account, and ₹2,999/month for up to 300 transactions across multiple bank accounts."
+              "text": "At Taxoras, bank reconciliation is bundled into monthly accounting packages starting from ₹999/month for up to 100 transactions and 1 bank account, and ₹2,999/month for up to 300 transactions across multiple bank accounts."
             }
           },
           {
@@ -424,7 +424,7 @@ export default function BankReconciliationServicePage() {
               <div className="p-5 rounded-xl bg-[#241A14] border border-[#38291F] space-y-2">
                 <h3 className="font-bold text-white text-sm">How much does professional bank reconciliation cost in India?</h3>
                 <p className="text-[#DDD0C5] leading-relaxed">
-                  At Taxoras, bank reconciliation is bundled into monthly accounting packages starting from ₹1,499/month for up to 100 transactions and 1 bank account, and ₹2,999/month for up to 300 transactions across multiple bank accounts.
+                  At Taxoras, bank reconciliation is bundled into monthly accounting packages starting from ₹999/month for up to 100 transactions and 1 bank account, and ₹2,999/month for up to 300 transactions across multiple bank accounts.
                 </p>
               </div>
 
@@ -449,7 +449,7 @@ export default function BankReconciliationServicePage() {
             </h2>
 
             <p className="text-xs sm:text-sm text-[#DDD0C5] max-w-2xl mx-auto leading-relaxed">
-              Stop wasting hours trying to find ₹500 differences. Let Taxoras handle your monthly bank reconciliation, general ledgers, and trial balance reports from ₹1,499/month.
+              Stop wasting hours trying to find ₹500 differences. Let Taxoras handle your monthly bank reconciliation, general ledgers, and trial balance reports from ₹999/month.
             </p>
 
             <div className="pt-2 flex flex-wrap justify-center items-center gap-3">

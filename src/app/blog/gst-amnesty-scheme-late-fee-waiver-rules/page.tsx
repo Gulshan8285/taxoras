@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     url: "https://www.taxoras.online/blog/gst-amnesty-scheme-late-fee-waiver-rules",
     type: "article",
     publishedTime: "2026-10-17T09:00:00+05:30",
-    modifiedTime: "2026-10-17T12:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Desk"],
   },
 };
@@ -61,12 +61,12 @@ export default function GstAmnestySchemePage() {
           "@type": "WebPage",
           "@id": articleUrl
         },
-        "headline": "GST Amnesty Scheme & Late Fee Waiver Rules: Complete Eligibility & Relief Guide (2026)",
+        "headline": "GST Amnesty Scheme & Late Fee Waiver Rules: Complete Eligibility & Relief Guide (2027)",
         "description":
           "Complete breakdown of the GST Amnesty Scheme and late fee waiver rules in India. Learn maximum capped late fees for GSTR-3B, GSTR-4, GSTR-9, revocation of cancelled GSTINs, and how to file pending back-returns.",
         "image": "https://www.taxoras.online/icon.svg",
         "datePublished": "2026-10-17T09:00:00+05:30",
-        "dateModified": "2026-10-17T12:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -174,7 +174,7 @@ export default function GstAmnestySchemePage() {
             </span>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight mb-4">
-              GST Amnesty Scheme & Late Fee Waiver Rules: Complete Eligibility, Timelines & Relief Guide (2026)
+              GST Amnesty Scheme & Late Fee Waiver Rules: Complete Eligibility, Timelines & Relief Guide (2027)
             </h1>
 
             <p className="text-base sm:text-lg text-[#D8CCC0] leading-relaxed mb-6">

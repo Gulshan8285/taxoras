@@ -16,7 +16,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "GSTR-9 & 9C Turnover Limit, Format & RET00009 Fix (2026)",
+  title: "GSTR-9 & 9C Turnover Limit, Format & RET00009 Fix (2027)",
   description:
     "2026 GSTR-9 & GSTR-9C applicability: ₹2 Cr & ₹5 Cr turnover limits, GSTR-9 table format, how to file GSTR-9C online, due date (31 Dec), and how to fix RET00009 error.",
   keywords: [
@@ -35,19 +35,19 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/gstr-9c-applicability-turnover-limit-ret00009-error-fix",
   },
   openGraph: {
-    title: "GSTR-9 & GSTR-9C Turnover Limit, Format & RET00009 Error Fix (2026) | Taxoras",
+    title: "GSTR-9 & GSTR-9C Turnover Limit, Format & RET00009 Error Fix (2027) | Taxoras",
     description:
       "Check GSTR-9 (₹2 Cr) and GSTR-9C (₹5 Cr) turnover limits, Part-wise GSTR-9 format, self-certified GSTR-9C steps, and instant fix for GST portal error RET00009.",
     url: "https://www.taxoras.online/blog/gstr-9c-applicability-turnover-limit-ret00009-error-fix",
     type: "article",
     publishedTime: "2026-12-10T09:00:00+05:30",
-    modifiedTime: "2026-12-10T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "GSTR-9 and GSTR-9C Turnover Limits and RET00009 Fix" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GSTR-9 & 9C Turnover Limit & RET00009 Fix (2026)",
+    title: "GSTR-9 & 9C Turnover Limit & RET00009 Fix (2027)",
     description: "₹2 Cr & ₹5 Cr turnover limits, GSTR-9C filing steps, and RET00009 portal error fix.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -59,7 +59,7 @@ export default function Gstr9cTurnoverRet00009GuidePage() {
   const FAQS = [
     {
       "@type": "Question",
-      "name": "What is the turnover limit for GSTR-9 and GSTR-9C in 2026?",
+      "name": "What is the turnover limit for GSTR-9 and GSTR-9C in 2027?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Aggregate PAN-India turnover up to ₹2 Crore is exempt from mandatory Form GSTR-9. Turnover above ₹2 Crore up to ₹5 Crore requires mandatory Form GSTR-9 (GSTR-9C is exempt). Turnover exceeding ₹5 Crore requires both Form GSTR-9 and self-certified reconciliation statement Form GSTR-9C by 31st December."
@@ -98,12 +98,12 @@ export default function Gstr9cTurnoverRet00009GuidePage() {
         "@type": "Article",
         "@id": `${articleUrl}#article`,
         "isPartOf": { "@type": "WebPage", "@id": articleUrl },
-        "headline": "GSTR-9 & GSTR-9C Turnover Limit, Applicability, Format & How to Fix RET00009 Error (2026)",
+        "headline": "GSTR-9 & GSTR-9C Turnover Limit, Applicability, Format & How to Fix RET00009 Error (2027)",
         "description":
           "Complete statutory guide to GSTR-9 (₹2 Cr limit) and GSTR-9C (₹5 Cr limit), 6-part GSTR-9 table format, step-by-step GSTR-9C online filing, and fixing RET00009 error.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-12-10T09:00:00+05:30",
-        "dateModified": "2026-12-10T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": { "@type": "Organization", "name": "Taxoras Compliance Research Desk", "url": "https://www.taxoras.online" },
         "publisher": {
@@ -162,7 +162,7 @@ export default function Gstr9cTurnoverRet00009GuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              GSTR-9 &amp; GSTR-9C Turnover Limit, Applicability, Format &amp; RET00009 Error Fix (2026)
+              GSTR-9 &amp; GSTR-9C Turnover Limit, Applicability, Format &amp; RET00009 Error Fix (2027)
             </h1>
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">
               Exact ₹2 Crore and ₹5 Crore turnover thresholds under Section 44, complete 6-part GSTR-9 table structure, how to file self-certified GSTR-9C online, and resolving stuck GST portal error <code className="text-amber-300">RET00009</code>.
@@ -176,7 +176,7 @@ export default function Gstr9cTurnoverRet00009GuidePage() {
             <div className="flex items-center gap-2.5">
               <ShieldCheck className="w-5 h-5 text-amber-400" />
               <h2 className="text-base sm:text-lg font-bold text-amber-300">
-                Quick Answer: GSTR-9 &amp; GSTR-9C Turnover Slabs (2026)
+                Quick Answer: GSTR-9 &amp; GSTR-9C Turnover Slabs (2027)
               </h2>
             </div>
             <ul className="text-xs sm:text-sm text-[#FAF4EF]/90 space-y-1.5 leading-relaxed">

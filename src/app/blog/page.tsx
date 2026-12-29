@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog",
   },
   openGraph: {
-    title: "Taxoras Blog — GST, ITC & Presumptive Tax Guides (2026)",
+    title: "Taxoras Blog — GST, ITC & Presumptive Tax Guides (2027)",
     description: "Statutory guides on GST amnesty, ITC deadlines and 44AD/44ADA for Indian businesses.",
     url: "https://www.taxoras.online/blog",
     type: "website",
@@ -43,40 +43,40 @@ interface ArticleItem {
 
 const BLOG_ARTICLES: ArticleItem[] = [
   {
-    title: "Searching for a 'GST Registration or Filing Consultant Near Me'? Why Online Filing Saves 50%+ Fees (2026)",
+    title: "Searching for a 'GST Registration or Filing Consultant Near Me'? Why Online Filing Saves 50%+ Fees (2027)",
     slug: "/blog/online-gst-registration-return-filing-consultant-near-me-india",
     category: "Pan-India Online GST Desk",
     date: "December 2026",
     readTime: "7 min read",
     summary:
-      "Compare local offline GST offices vs 100% online GSTIN registration (₹999 fixed, govt fee ₹0) and monthly GSTR-1 + GSTR-3B + 100% GSTR-2B matching from ₹799/mo across every PIN code in India.",
+      "Compare local offline GST offices vs 100% online GSTIN registration (₹999 fixed, govt fee ₹0) and monthly GSTR-1 + GSTR-3B + 100% GSTR-2B matching from ₹499/mo across every PIN code in India.",
     badge: "Pan-India Near-Me Guide",
     featured: true,
   },
   {
-    title: "Form 24Q vs Form 26Q Difference: Meaning, Sections, Due Dates & Online Filing (2026)",
+    title: "Form 24Q vs Form 26Q Difference: Meaning, Sections, Due Dates & Online Filing (2027)",
     slug: "/blog/form-24q-vs-26q-difference-due-dates-tds-filing-guide",
     category: "Direct Tax & Employer TDS",
     date: "December 2026",
     readTime: "6 min read",
     summary:
-      "Clear side-by-side breakdown of Form 24Q (Employee Salary TDS) vs Form 26Q (Contractor, Professional & Rent TDS), Form 16 vs 16A certificates, and ₹999/quarter online filing.",
+      "Clear side-by-side breakdown of Form 24Q (Employee Salary TDS) vs Form 26Q (Contractor, Professional & Rent TDS), Form 16 vs 16A certificates, and ₹699/quarter online filing.",
     badge: "24Q vs 26Q Comparison",
     featured: false,
   },
   {
-    title: "Affordable Tax Return Preparation & 24–48h Online Accountant Services in India (2026)",
+    title: "Affordable Tax Return Preparation & 24–48h Online Accountant Services in India (2027)",
     slug: "/blog/affordable-tax-return-preparation-24-hour-online-accountant-india",
     category: "ITR & Cloud Accounting",
     date: "December 2026",
     readTime: "6 min read",
     summary:
-      "How startups, freelancers, and MSMEs across Bengaluru, Delhi NCR, Mumbai & India get ITR filing from ₹699, GST from ₹799/mo, and day-to-day Zoho/Tally bookkeeping from ₹1,499/mo.",
+      "How startups, freelancers, and MSMEs across Bengaluru, Delhi NCR, Mumbai & India get ITR filing from ₹699, GST from ₹499/mo, and day-to-day Zoho/Tally bookkeeping from ₹999/mo.",
     badge: "24–48h SLA Accounting",
     featured: false,
   },
   {
-    title: "State-Wise E-Way Bill Threshold Limits in India (2026): Maharashtra, Rajasthan & SKD/CKD Rules",
+    title: "State-Wise E-Way Bill Threshold Limits in India (2027): Maharashtra, Rajasthan & SKD/CKD Rules",
     slug: "/blog/state-wise-eway-bill-limit-india-rajasthan-maharashtra-skd-ckd-rules",
     category: "GST Logistics & E-Way Bill",
     date: "December 2026",
@@ -87,7 +87,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "GSTR-9 & GSTR-9C Turnover Limit, Applicability, Format & RET00009 Error Fix (2026)",
+    title: "GSTR-9 & GSTR-9C Turnover Limit, Applicability, Format & RET00009 Error Fix (2027)",
     slug: "/blog/gstr-9c-applicability-turnover-limit-ret00009-error-fix",
     category: "GST Annual Audit & Limits",
     date: "December 2026",
@@ -98,18 +98,18 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: true,
   },
   {
-    title: "Best TDS Filing Software in India vs ₹999/Quarter Managed e-TDS Service (2026)",
+    title: "Best TDS Filing Software in India vs ₹999/Quarter Managed e-TDS Service (2027)",
     slug: "/blog/best-tds-filing-software-vs-online-etds-service-india",
     category: "Direct Tax & TDS Tools",
     date: "December 2026",
     readTime: "7 min read",
     summary:
-      "Compare NSDL RPU, Winman, Saral TDS, CompuTax, and ClearTDS across Bengaluru, Chennai & Kolkata against Taxoras ₹999/quarter done-for-you Form 24Q/26Q e-TDS service.",
+      "Compare NSDL RPU, Winman, Saral TDS, CompuTax, and ClearTDS across Bengaluru, Chennai & Kolkata against Taxoras ₹699/quarter done-for-you Form 24Q/26Q e-TDS service.",
     badge: "Software vs Managed",
     featured: false,
   },
   {
-    title: "Online Accounts, GSTR-2B, E-Commerce TCS & Bank Reconciliation Services in India (2026)",
+    title: "Online Accounts, GSTR-2B, E-Commerce TCS & Bank Reconciliation Services in India (2027)",
     slug: "/blog/gst-tds-tcs-accounts-reconciliation-services-india",
     category: "Reconciliation & E-Way Bills",
     date: "December 2026",
@@ -120,7 +120,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "NRI & Overseas Founders Guide: Affordable India ITR, GST Export LUT & Cloud Bookkeeping (2026)",
+    title: "NRI & Overseas Founders Guide: Affordable India ITR, GST Export LUT & Cloud Bookkeeping (2027)",
     slug: "/blog/nri-foreign-business-india-tax-itr-gst-bookkeeping-services",
     category: "NRI & Cross-Border Desk",
     date: "December 2026",
@@ -131,7 +131,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "What is GSTR-9A? Applicability, Status Update & How to File Online (2026 Guide)",
+    title: "What is GSTR-9A? Applicability, Status Update & How to File Online (2027 Guide)",
     slug: "/blog/gstr-9a-filing-meaning-applicability-status",
     category: "GST Annual & Composition",
     date: "December 2026",
@@ -142,7 +142,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: true,
   },
   {
-    title: "Total TDS by Employer of PAN for Qtr Ending: Exact Meaning & What to Do (2026)",
+    title: "Total TDS by Employer of PAN for Qtr Ending: Exact Meaning & What to Do (2027)",
     slug: "/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning",
     category: "TDS & Income Tax",
     date: "December 2026",
@@ -153,29 +153,29 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "Best gst.gov.in Alternatives in India: DIY Software vs Assisted GST Filing (2026)",
+    title: "Best gst.gov.in Alternatives in India: DIY Software vs Assisted GST Filing (2027)",
     slug: "/blog/gst-portal-alternatives-india-diy-vs-assisted-filing",
     category: "GST Tools & Platforms",
     date: "December 2026",
     readTime: "7 min read",
     summary:
-      "Compare the official GST Offline Tool, TallyPrime, Zoho Books, ClearTax, and Taxoras managed GST compliance starting at ₹799/month.",
+      "Compare the official GST Offline Tool, TallyPrime, Zoho Books, ClearTax, and Taxoras managed GST compliance starting at ₹499/month.",
     badge: "Platform Comparison",
     featured: false,
   },
   {
-    title: "GSTR-2A vs GSTR-2B Difference: How to Reconcile ITC in GSTR-3B & Avoid DRC-01C Notices (2026 Guide)",
+    title: "GSTR-2A vs GSTR-2B Difference: How to Reconcile ITC in GSTR-3B & Avoid DRC-01C Notices (2027 Guide)",
     slug: "/blog/gstr-2a-vs-2b-itc-reconciliation-guide",
     category: "GST & ITC Reconciliation",
     date: "November 2026",
     readTime: "9 min read",
     summary:
-      "Statutory comparison of GSTR-2A vs static GSTR-2B under Section 16(2)(aa), step-by-step monthly purchase matching workflow, and how Taxoras prevents automated DRC-01C notices from ₹799/mo.",
+      "Statutory comparison of GSTR-2A vs static GSTR-2B under Section 16(2)(aa), step-by-step monthly purchase matching workflow, and how Taxoras prevents automated DRC-01C notices from ₹499/mo.",
     badge: "High-Impact Reconciliation",
     featured: true,
   },
   {
-    title: "GST Notice Reply for DRC-01B & DRC-01C: Tax Mismatch Notice Reply Format & Process (2026 Guide)",
+    title: "GST Notice Reply for DRC-01B & DRC-01C: Tax Mismatch Notice Reply Format & Process (2027 Guide)",
     slug: "/blog/gst-notice-reply-drc-01b-drc-01c-guide",
     category: "GST Notice & Audit Support",
     date: "November 2026",
@@ -186,13 +186,13 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "GST Return Filing Charges Per Month in India: Complete Cost Guide 2026",
+    title: "GST Return Filing Charges Per Month in India: Complete Cost Guide 2027",
     slug: "/blog/gst-return-filing-charges-per-month-india",
     category: "GST Pricing & National Guide",
     date: "November 2026",
     readTime: "10 min read",
     summary:
-      "Understand monthly GST return filing charges in India for 2026, comparing nil returns, micro retailers, growing businesses, and how Taxoras delivers guaranteed affordable retainers from ₹799/month.",
+      "Understand monthly GST return filing charges in India for 2027, comparing nil returns, micro retailers, growing businesses, and how Taxoras delivers guaranteed affordable retainers from ₹499/month.",
     badge: "Main Featured Pillar",
     featured: true,
   },
@@ -214,12 +214,12 @@ const BLOG_ARTICLES: ArticleItem[] = [
     date: "November 2026",
     readTime: "9 min read",
     summary:
-      "A complete guide to professional GST filing and registration services in Noida. Sector 62 & 63 IT exports, UP Commercial Tax rules, and retainers from ₹799/mo.",
+      "A complete guide to professional GST filing and registration services in Noida. Sector 62 & 63 IT exports, UP Commercial Tax rules, and retainers from ₹499/mo.",
     badge: "Noida Spotlight",
     featured: false,
   },
   {
-    title: "How to File TDS Returns Online for 24Q and 26Q: Step-by-Step Guide (2026)",
+    title: "How to File TDS Returns Online for 24Q and 26Q: Step-by-Step Guide (2027)",
     slug: "/blog/tds-return-filing-24q-26q-online",
     category: "Direct Tax & TDS",
     date: "November 2026",
@@ -230,7 +230,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "Udyam Registration Online Charges in India: What Does It Really Cost? (2026)",
+    title: "Udyam Registration Online Charges in India: What Does It Really Cost? (2027)",
     slug: "/blog/udyam-registration-online-charges-india",
     category: "MSME Compliance",
     date: "November 2026",
@@ -263,7 +263,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "GST Return Filing Charges Per Month in Noida (2026): Cheap GST Filing, Registration & TDS Return Filing 24Q 26Q Online",
+    title: "GST Return Filing Charges Per Month in Noida (2027): Cheap GST Filing, Registration & TDS Return Filing 24Q 26Q Online",
     slug: "/blog/gst-return-filing-charges-per-month-noida",
     category: "GST Pricing & Noida Compliance",
     date: "October 2026",
@@ -274,7 +274,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "Top 10 Best GST Services in India: Complete Review, Pricing & Comparison (2026)",
+    title: "Top 10 Best GST Services in India: Complete Review, Pricing & Comparison (2027)",
     slug: "/blog/top-gst-service-providers-in-india",
     category: "Market Comparison",
     date: "October 2026",
@@ -291,7 +291,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     date: "October 2026",
     readTime: "11 min read",
     summary:
-      "Complete ranking of Bangalore's leading GST consultants for startups, SaaS exporters, and MSMEs. Compare export LUT filings (RFD-11), co-working space registrations, and retainers from ₹799/mo.",
+      "Complete ranking of Bangalore's leading GST consultants for startups, SaaS exporters, and MSMEs. Compare export LUT filings (RFD-11), co-working space registrations, and retainers from ₹499/mo.",
     badge: "Bangalore Spotlight",
     featured: false,
   },
@@ -302,7 +302,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     date: "October 2026",
     readTime: "12 min read",
     summary:
-      "Authoritative 2026 evaluation comparing Mumbai's top 10 GST consultants, CA practices, and platforms for traders, media agencies, and MSMEs. Maharashtra PT coordination, 2B matching, and retainers from ₹799/mo.",
+      "Authoritative 2026 evaluation comparing Mumbai's top 10 GST consultants, CA practices, and platforms for traders, media agencies, and MSMEs. Maharashtra PT coordination, 2B matching, and retainers from ₹499/mo.",
     badge: "Mumbai Commercial Hub",
     featured: false,
   },
@@ -313,23 +313,23 @@ const BLOG_ARTICLES: ArticleItem[] = [
     date: "October 2026",
     readTime: "11 min read",
     summary:
-      "Complete ranking of Delhi NCR's top GST consultants across Delhi, Noida, and Gurgaon. Navigating tri-state compliance, cross-border E-way bills, Okhla manufacturers, and retainers from ₹799/mo.",
+      "Complete ranking of Delhi NCR's top GST consultants across Delhi, Noida, and Gurgaon. Navigating tri-state compliance, cross-border E-way bills, Okhla manufacturers, and retainers from ₹499/mo.",
     badge: "Delhi NCR Spotlight",
     featured: false,
   },
   {
-    title: "Cheapest GST Services in India: Low-Cost GST Registration & Filing Price Comparison (2026)",
+    title: "Cheapest GST Services in India: Low-Cost GST Registration & Filing Price Comparison (2027)",
     slug: "/blog/cheap-gst-services-india-affordable-filing-comparison",
     category: "Pricing & Value",
     date: "October 2026",
     readTime: "10 min read",
     summary:
-      "Unmasking the ₹299/mo trap: Compare real costs across 8 provider models, hidden surcharges for GSTR-2B purchase matching, and how Taxoras delivers genuine all-inclusive compliance at ₹799/mo.",
+      "Unmasking the ₹299/mo trap: Compare real costs across 8 provider models, hidden surcharges for GSTR-2B purchase matching, and how Taxoras delivers genuine all-inclusive compliance at ₹499/mo.",
     badge: "Cost Transparency",
     featured: false,
   },
   {
-    title: "Best MSME Udyam Registration Service in India: Online Application & Free Guide (2026)",
+    title: "Best MSME Udyam Registration Service in India: Online Application & Free Guide (2027)",
     slug: "/blog/best-msme-udyam-registration-service-online-guide",
     category: "MSME Compliance",
     date: "October 2026",
@@ -340,7 +340,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "GST Amnesty Scheme & Late Fee Waiver Rules: Complete Eligibility & Relief Guide (2026)",
+    title: "GST Amnesty Scheme & Late Fee Waiver Rules: Complete Eligibility & Relief Guide (2027)",
     slug: "/blog/gst-amnesty-scheme-late-fee-waiver-rules",
     category: "GST Amnesty",
     date: "October 2026",
@@ -351,7 +351,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "Section 16(4) ITC Deadline Updates & Retrospective Relief: Law & Reconciliation Guide (2026)",
+    title: "Section 16(4) ITC Deadline Updates & Retrospective Relief: Law & Reconciliation Guide (2027)",
     slug: "/blog/section-16-4-itc-deadline-updates",
     category: "ITC & Audit",
     date: "October 2026",
@@ -362,7 +362,7 @@ const BLOG_ARTICLES: ArticleItem[] = [
     featured: false,
   },
   {
-    title: "Section 44AD & 44ADA Presumptive Taxation Scheme: Limits, Rates & Savings Guide (2026)",
+    title: "Section 44AD & 44ADA Presumptive Taxation Scheme: Limits, Rates & Savings Guide (2027)",
     slug: "/blog/presumptive-taxation-section-44ad-44ada-guide",
     category: "Direct Tax & Freelancers",
     date: "October 2026",

@@ -18,7 +18,7 @@ import {
 export const metadata: Metadata = {
   title: "Total TDS by Employer of PAN Meaning (₹0, 26AS Check & हिंदी)",
   description:
-    "Got 'Total TDS by Employer of PAN... view Form 26AS/AIS for details. ITD Team' SMS? Check exact meaning in English & हिंदी, fix ₹0/mismatch & claim ₹699 ITR refund.",
+    "Got 'Total TDS by Employer of PAN... view Form 26AS/AIS for details. ITD Team' SMS? Check exact meaning in English & हिंदी, fix ₹0/mismatch & claim ₹499 ITR refund.",
   keywords: [
     "total tds by employer of pan for qtr ending meaning",
     "total tds by employer of pan for qtr ending meaning in hindi",
@@ -37,19 +37,19 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning",
   },
   openGraph: {
-    title: "Total TDS by Employer of PAN for Qtr Ending: Exact Meaning & Steps (2026) | Taxoras",
+    title: "Total TDS by Employer of PAN for Qtr Ending: Exact Meaning & Steps (2027) | Taxoras",
     description:
       "Simple guide explaining the Income Tax CPC quarterly TDS SMS alert, what 'Employer of PAN' and 'Cumulative TDS' mean, and how to check Form 26AS & AIS.",
     url: "https://www.taxoras.online/blog/total-tds-by-employer-of-pan-for-qtr-ending-meaning",
     type: "article",
     publishedTime: "2026-12-05T09:00:00+05:30",
-    modifiedTime: "2026-12-05T09:30:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "Total TDS by Employer of PAN for Qtr Ending Meaning" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Total TDS by Employer of PAN for Qtr Ending Meaning (2026)",
+    title: "Total TDS by Employer of PAN for Qtr Ending Meaning (2027)",
     description: "Understand the Income Tax CPC TDS SMS alert and how to verify Form 26AS / Form 16.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -108,12 +108,12 @@ export default function TotalTdsEmployerPanGuidePage() {
         "@type": "Article",
         "@id": `${articleUrl}#article`,
         "isPartOf": { "@type": "WebPage", "@id": articleUrl },
-        "headline": "Total TDS by Employer of PAN for Qtr Ending Meaning: CPC SMS Alert & Form 26AS Guide (2026)",
+        "headline": "Total TDS by Employer of PAN for Qtr Ending Meaning: CPC SMS Alert & Form 26AS Guide (2027)",
         "description":
           "Understand the exact meaning of the Income Tax SMS 'Total TDS by Employer of PAN for Qtr ending', why it is sent, how to verify cumulative TDS in Form 26AS/AIS, and when TDS applies.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-12-05T09:00:00+05:30",
-        "dateModified": "2026-12-05T09:30:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -142,7 +142,7 @@ export default function TotalTdsEmployerPanGuidePage() {
         "name": "Taxoras Advisory & Compliance - TDS & ITR Desk",
         "url": articleUrl,
         "telephone": siteConfig.contact.phone,
-        "priceRange": "₹999/quarter",
+        "priceRange": "₹699/quarter",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "Suite 402, Barakhamba Road, Connaught Place",
@@ -195,7 +195,7 @@ export default function TotalTdsEmployerPanGuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              Total TDS by Employer of PAN for Qtr Ending: Exact Meaning &amp; What to Do (2026)
+              Total TDS by Employer of PAN for Qtr Ending: Exact Meaning &amp; What to Do (2027)
             </h1>
 
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">
@@ -373,12 +373,12 @@ export default function TotalTdsEmployerPanGuidePage() {
               Business Employer or Individual? Get Hassle-Free TDS &amp; ITR Filing
             </h2>
             <p className="text-xs sm:text-sm text-[#D4A373] leading-relaxed">
-              Taxoras assists employers with quarterly <strong>Form 24Q &amp; 26Q TDS filing from ₹999/quarter</strong> (including Challan 281 &amp; TRACES Form 16 generation) and individuals/freelancers with ITR filing.
+              Taxoras assists employers with quarterly <strong>Form 24Q &amp; 26Q TDS filing from ₹699/quarter</strong> (including Challan 281 &amp; TRACES Form 16 generation) and individuals/freelancers with ITR filing.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-[#FAF4EF]">
               <div className="flex items-center gap-2 bg-[#160F0A] p-3 rounded-xl border border-[#3D2B1F]">
                 <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Quarterly Form 24Q / 26Q from ₹999/qtr</span>
+                <span>Quarterly Form 24Q / 26Q from ₹699/qtr</span>
               </div>
               <div className="flex items-center gap-2 bg-[#160F0A] p-3 rounded-xl border border-[#3D2B1F]">
                 <Check className="w-4 h-4 text-emerald-400 shrink-0" />

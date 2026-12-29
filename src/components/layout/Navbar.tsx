@@ -91,27 +91,24 @@ export const Navbar: React.FC = () => {
     }
   ];
 
-  const blogsWithInlineForm = [
-    "/blog/top-gst-service-providers-in-india",
-    "/blog/top-gst-service-providers-in-bangalore",
-    "/blog/top-gst-service-providers-in-mumbai",
-    "/blog/top-gst-service-providers-in-delhi-ncr",
-    "/blog/gst-return-filing-charges-per-month-india",
-    "/blog/cheap-gst-services-india-affordable-filing-comparison",
-    "/blog/best-tds-filing-software-vs-online-etds-service-india",
-    "/blog/gstr-9a-filing-meaning-applicability-status",
-  ];
-
   const quoteHref =
     pathname === "/"
       ? "#enquire"
+      : pathname === "/pricing"
+      ? "#enquire"
+      : pathname === "/tools"
+      ? "#tools-enquiry"
       : pathname.startsWith("/services/")
       ? "#service-enquiry"
       : pathname === "/contact"
       ? "#enquiry-form"
       : pathname.startsWith("/locations/") && pathname.split("/").filter(Boolean).length === 3
       ? "#enquiry-form"
-      : blogsWithInlineForm.includes(pathname)
+      : pathname.startsWith("/locations/") && pathname.split("/").filter(Boolean).length === 2
+      ? "#city-enquiry"
+      : pathname.startsWith("/resources/")
+      ? "#resource-enquiry"
+      : pathname.startsWith("/blog/")
       ? "#blog-enquiry"
       : "/contact#enquiry-form";
 

@@ -46,12 +46,12 @@ export const metadata: Metadata = {
     url: "https://www.taxoras.online/blog/gst-registration-services-in-delhi",
     type: "article",
     publishedTime: "2026-11-04T09:00:00+05:30",
-    modifiedTime: "2026-11-04T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Delhi Desk"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GST Registration Services in Delhi (2026 Guide)",
+    title: "GST Registration Services in Delhi (2027 Guide)",
     description: "Compare online GST registration, documentation rules, and filing support in Delhi NCR.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -75,7 +75,7 @@ export default function GstRegistrationDelhiPage() {
           "Looking for GST registration services in Delhi? Get help with GST registration, documentation, application filing and ongoing GST compliance.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-11-04T09:00:00+05:30",
-        "dateModified": "2026-11-04T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -193,7 +193,7 @@ export default function GstRegistrationDelhiPage() {
             "name": "Where can I find GST filing services near me in Delhi?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Taxoras Advisory & Compliance provides direct remote and in-person assistance for Delhi businesses from Connaught Place to Okhla, Nehru Place, and Pitampura with fixed retainers from ₹799/month."
+              "text": "Taxoras Advisory & Compliance provides direct remote and in-person assistance for Delhi businesses from Connaught Place to Okhla, Nehru Place, and Pitampura with fixed retainers from ₹499/month."
             }
           },
           {

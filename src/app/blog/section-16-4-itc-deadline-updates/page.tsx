@@ -24,7 +24,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Section 16(4) ITC Deadline Updates & Retrospective Relief: Law & Reconciliation Guide (2026)",
+  title: "Section 16(4) ITC Deadline Updates & Retrospective Relief: Law & Reconciliation Guide (2027)",
   description:
     "Complete legal guide to Section 16(4) Input Tax Credit (ITC) deadlines in India. Understand 30th November statutory cutoffs, retrospective relief under Section 16(5) & 16(6), GSTR-2B matching, and Rule 37A reversal procedures.",
   keywords: [
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     url: "https://www.taxoras.online/blog/section-16-4-itc-deadline-updates",
     type: "article",
     publishedTime: "2026-10-17T10:00:00+05:30",
-    modifiedTime: "2026-10-17T12:30:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Desk"],
   },
 };
@@ -196,7 +196,7 @@ export default function Section164ITCGuidePage() {
             </div>
 
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              Section 16(4) Input Tax Credit (ITC) Deadline: Law, Retrospective Relief &amp; Reconciliation Protocol (2026)
+              Section 16(4) Input Tax Credit (ITC) Deadline: Law, Retrospective Relief &amp; Reconciliation Protocol (2027)
             </h1>
 
             <p className="text-base sm:text-lg text-[#DDD0C5] leading-relaxed">

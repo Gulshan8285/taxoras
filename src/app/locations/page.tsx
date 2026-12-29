@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${siteConfig.canonicalUrl}/locations`,
   },
-  title: "Pan-India GST, TDS & Accounting (From ₹799/mo)",
-  description: "Explore Taxoras GST return filing (from ₹799/mo), TDS Form 24Q/26Q (₹999/qtr), ITR, and bookkeeping across all 28 Indian States & 8 UTs with direct WhatsApp support.",
+  title: "Pan-India GST, TDS & Accounting 2027 (From ₹499/mo)",
+  description: "Explore Taxoras 2027 GST return filing (from ₹499/mo, Nil ₹299/mo), TDS Form 24Q/26Q (₹699/qtr), ITR (₹499) & bookkeeping (₹999/mo) across all 28 Indian States & 8 UTs.",
   keywords: [
     "GST filing Delhi",
     "GST services Mumbai",
@@ -109,7 +109,7 @@ export default function LocationsIndexPage() {
               Accounting & GST Compliance Across India
             </h1>
             <p className="text-sm sm:text-base text-text-muted leading-relaxed max-w-2xl mx-auto">
-              We serve registered businesses, manufacturers, e-commerce sellers, and startups across all Indian states and Union Territories through an organized online delivery model with transparent pricing starting at ₹799/month.
+              We serve registered businesses, manufacturers, e-commerce sellers, and startups across all Indian states and Union Territories through an organized online delivery model with transparent 2027 pricing starting at ₹499/month (Nil ₹299/month).
             </p>
           </div>
         </section>

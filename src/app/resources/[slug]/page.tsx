@@ -8,6 +8,7 @@ import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingWhatsApp } from "@/components/common/FloatingWhatsApp";
 import { WhatsAppIcon } from "@/components/common/WhatsAppIcon";
+import { EnquiryForm } from "@/components/common/EnquiryForm";
 import {
   ChevronRight,
   Clock,
@@ -44,8 +45,8 @@ export async function generateMetadata({ params }: ResourcePageProps): Promise<M
   }
 
   return {
-    title: article.title,
-    description: article.summary,
+    title: `${article.title} (2027 Guide — From ₹299/₹499)`,
+    description: `${article.summary} 2027 Assisted filing: Nil GST ₹299/mo, Active GST ₹499/mo, TDS ₹699/qtr & ITR ₹499.`,
     keywords: [article.category, article.title, "GST guide India", "Taxoras compliance"],
     alternates: {
       canonical: `${siteConfig.canonicalUrl}/resources/${article.slug}`,
@@ -361,14 +362,14 @@ async function ResourceDetailContent({ params }: ResourcePageProps) {
               </div>
             </section>
 
-            {/* Quick Contextual Consultation Callout */}
+            {/* Quick Contextual Consultation Callout + Embedded 10-Second Form */}
             <div className="bg-[#1C1510] border border-[#3E2C20] text-[#FAF4EF] rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xl">
               <div className="space-y-1 text-center sm:text-left">
                 <h3 className="text-base sm:text-lg font-bold">
-                  Need Help Implementing This in Your Business?
+                  Need Help Filing This? (2027 Plans: Nil GST ₹299 | Active GST ₹499/mo | TDS ₹699)
                 </h3>
                 <p className="text-xs text-[#BCAE9F]">
-                  Our compliance team assists with documentation, reconciliation, and portal filings.
+                  ₹0 free first check on WhatsApp (+91 88103 81949) — pay only after written scope confirmation.
                 </p>
               </div>
 
@@ -377,18 +378,28 @@ async function ResourceDetailContent({ params }: ResourcePageProps) {
                   href={siteConfig.links.whatsappUrl(article.title)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors inline-flex items-center gap-1.5"
+                  className="bg-[#25D366] hover:bg-[#20BD5A] text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors inline-flex items-center gap-1.5"
                 >
                   <WhatsAppIcon className="w-4 h-4 shrink-0" />
-                  <span>Ask on WhatsApp</span>
+                  <span>Chat on WhatsApp</span>
                 </a>
-                <Link
-                  href="/#enquire"
-                  className="bg-brand-blue hover:bg-brand-blue-hover text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors"
+                <a
+                  href="#resource-enquiry"
+                  className="bg-brand-blue hover:bg-brand-blue-hover text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-colors"
                 >
-                  <span>Enquire</span>
-                </Link>
+                  <span>Get Callback</span>
+                </a>
               </div>
+            </div>
+
+            <div id="resource-enquiry" className="scroll-mt-24">
+              <EnquiryForm
+                compact
+                initialService="GST Return Filing"
+                sourceContext={`resource_${article.slug}`}
+                title="Get Instant Assisted Filing (2027 Easy-Start Fees From ₹299–₹499)"
+                subtitle="Enter your Name & Mobile for an instant WhatsApp quote or direct phone callback (no WhatsApp login needed on Desktop)."
+              />
             </div>
 
             {/* Related Articles */}

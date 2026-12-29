@@ -2,8 +2,10 @@
 
 import React, { useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { siteConfig } from "@/config/siteConfig";
 import { BrandLogo } from "@/components/common/BrandLogo";
+import { EnquiryForm } from "@/components/common/EnquiryForm";
 import { regionalDirectories } from "@/data/locationsData";
 import {
   MapPin,
@@ -21,11 +23,49 @@ import {
   Building,
 } from "lucide-react";
 
+const BLOGS_WITH_OWN_FORM = new Set([
+  "/blog/top-gst-service-providers-in-india",
+  "/blog/top-gst-service-providers-in-bangalore",
+  "/blog/top-gst-service-providers-in-mumbai",
+  "/blog/top-gst-service-providers-in-delhi-ncr",
+  "/blog/gst-return-filing-charges-per-month-india",
+  "/blog/cheap-gst-services-india-affordable-filing-comparison",
+  "/blog/best-tds-filing-software-vs-online-etds-service-india",
+  "/blog/gstr-9a-filing-meaning-applicability-status",
+]);
+
 export const Footer: React.FC = () => {
   const [activeRegionTab, setActiveRegionTab] = useState<string>("North");
+  const pathname = usePathname();
+  const showBlogLeadForm =
+    pathname.startsWith("/blog/") && !BLOGS_WITH_OWN_FORM.has(pathname);
 
   return (
-    <footer className="bg-[#0C0806] text-slate-300 pt-16 pb-12 border-t border-[#261C16]">
+    <>
+      {showBlogLeadForm && (
+        <section className="bg-[#120D0A] border-t border-[#261C16] py-10">
+          <div id="blog-enquiry" className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
+            <EnquiryForm
+              compact
+              initialService={
+                pathname.includes("tds") || pathname.includes("24q")
+                  ? "TDS Return Filing"
+                  : pathname.includes("udyam")
+                  ? "MSME / Udyam Registration"
+                  : pathname.includes("44ad") || pathname.includes("tax-return") || pathname.includes("nri")
+                  ? "Income Tax Return"
+                  : pathname.includes("reconciliation")
+                  ? "Bank Reconciliation"
+                  : "GST Return Filing"
+              }
+              sourceContext={`blog_footer_${pathname.replace("/blog/", "")}`}
+              title="Need Assisted Filing? (2027 Easy-Start Fees: Nil GST ₹299 | Active GST ₹499 | TDS ₹699 | ITR ₹499)"
+              subtitle="₹0 free first check — start immediately on WhatsApp or request a direct phone callback (no WhatsApp login required on Desktop)."
+            />
+          </div>
+        </section>
+      )}
+      <footer className="bg-[#0C0806] text-slate-300 pt-16 pb-12 border-t border-[#261C16]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
         
         {/* Main 4-Column Grid */}
@@ -444,7 +484,7 @@ export const Footer: React.FC = () => {
         {/* Bottom Bar with Codeorbit.cloud Credit */}
         <div className="pt-4 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4 border-t border-[#261C16]">
           <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-center sm:text-left">
-            <p>© 2026 {siteConfig.businessName}. All rights reserved.</p>
+            <p>© 2026–2027 {siteConfig.businessName}. All rights reserved.</p>
             <span className="hidden sm:inline text-slate-600">|</span>
             <p className="text-slate-400">
               Created by{" "}
@@ -489,5 +529,6 @@ export const Footer: React.FC = () => {
 
       </div>
     </footer>
+    </>
   );
 };

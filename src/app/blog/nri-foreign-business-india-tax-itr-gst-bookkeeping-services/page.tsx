@@ -32,19 +32,19 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/nri-foreign-business-india-tax-itr-gst-bookkeeping-services",
   },
   openGraph: {
-    title: "NRI & Global Founders: Affordable India ITR, GST, TDS 27Q & Bookkeeping (2026) | Taxoras",
+    title: "NRI & Global Founders: Affordable India ITR, GST, TDS 27Q & Bookkeeping (2027) | Taxoras",
     description:
       "100% digital Indian tax & bookkeeping desk for NRIs (US, UAE, Canada, UK, Singapore, Australia) and Indian SaaS/service exporters. Transparent pricing & WhatsApp coordination.",
     url: "https://www.taxoras.online/blog/nri-foreign-business-india-tax-itr-gst-bookkeeping-services",
     type: "article",
     publishedTime: "2026-12-10T09:00:00+05:30",
-    modifiedTime: "2026-12-10T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "NRI and Global Business India Tax and Bookkeeping" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "NRI & Global Business India Tax, GST & Bookkeeping (2026)",
+    title: "NRI & Global Business India Tax, GST & Bookkeeping (2027)",
     description: "Remote Indian ITR-2, TDS, GST LUT & cloud bookkeeping for NRIs and overseas founders.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -75,7 +75,7 @@ export default function NriGlobalBookkeepingTaxGuidePage() {
       "name": "Can overseas founders manage an Indian entity's GST, TDS, and bookkeeping 100% remotely?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Taxoras manages monthly cloud bookkeeping (Zoho Books / Tally), GSTR-1/3B/2B filings (from ₹799/mo), quarterly TDS Form 24Q/26Q/27Q (from ₹999/qtr), and bank reconciliation completely online with async WhatsApp and email updates across US, UK, UAE, Singapore, and Australian time zones."
+        "text": "Yes. Taxoras manages monthly cloud bookkeeping (Zoho Books / Tally), GSTR-1/3B/2B filings (from ₹499/mo), quarterly TDS Form 24Q/26Q/27Q (from ₹699/qtr), and bank reconciliation completely online with async WhatsApp and email updates across US, UK, UAE, Singapore, and Australian time zones."
       }
     }
   ];
@@ -87,12 +87,12 @@ export default function NriGlobalBookkeepingTaxGuidePage() {
         "@type": "Article",
         "@id": `${articleUrl}#article`,
         "isPartOf": { "@type": "WebPage", "@id": articleUrl },
-        "headline": "NRI & Global Founders Guide: Affordable India ITR-2, GST Export LUT, TDS & Cloud Bookkeeping (2026)",
+        "headline": "NRI & Global Founders Guide: Affordable India ITR-2, GST Export LUT, TDS & Cloud Bookkeeping (2027)",
         "description":
           "Remote Indian tax compliance and cloud bookkeeping for NRIs in the USA, UAE, Canada, UK, Singapore, and Australia, plus Indian SaaS/service exporters.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-12-10T09:00:00+05:30",
-        "dateModified": "2026-12-10T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": { "@type": "Organization", "name": "Taxoras Compliance Research Desk", "url": "https://www.taxoras.online" },
         "publisher": {
@@ -151,7 +151,7 @@ export default function NriGlobalBookkeepingTaxGuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              NRI &amp; Overseas Founders Guide: Affordable India ITR, GST Export LUT &amp; Cloud Bookkeeping (2026)
+              NRI &amp; Overseas Founders Guide: Affordable India ITR, GST Export LUT &amp; Cloud Bookkeeping (2027)
             </h1>
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">
               Manage your Indian income tax returns (ITR-2/3), Indian company bookkeeping, GST export compliance (RFD-11 LUT), and quarterly TDS filings 100% remotely via WhatsApp &amp; encrypted cloud folders.
@@ -174,7 +174,7 @@ export default function NriGlobalBookkeepingTaxGuidePage() {
               </div>
               <div className="p-4 rounded-xl bg-[#140F0B] border border-[#3D2B1F] space-y-1">
                 <strong className="text-emerald-300 block">2. Overseas Founders with India Ops</strong>
-                <p className="text-[#C5A880]">Monthly Zoho Books / Tally bookkeeping (from ₹1,499/mo), GST GSTR-1/3B/2B (from ₹799/mo) &amp; payroll/vendor TDS (₹999/qtr).</p>
+                <p className="text-[#C5A880]">Monthly Zoho Books / Tally bookkeeping (from ₹999/mo), GST GSTR-1/3B/2B (from ₹499/mo) &amp; payroll/vendor TDS (₹699/qtr).</p>
               </div>
               <div className="p-4 rounded-xl bg-[#140F0B] border border-[#3D2B1F] space-y-1">
                 <strong className="text-amber-300 block">3. Indian SaaS &amp; IT Exporters</strong>
@@ -206,7 +206,7 @@ export default function NriGlobalBookkeepingTaxGuidePage() {
                   <tr>
                     <td className="p-3 font-bold text-amber-200">India Entity GST Return + 2B Match</td>
                     <td className="p-3 text-[#C5A880]">GSTR-1 + GSTR-3B + Export Table 6A</td>
-                    <td className="p-3 text-emerald-400 font-bold">From ₹799 / month</td>
+                    <td className="p-3 text-emerald-400 font-bold">From ₹499 / month</td>
                   </tr>
                   <tr>
                     <td className="p-3 font-bold text-amber-200">Quarterly India Payroll &amp; Vendor TDS</td>

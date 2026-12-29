@@ -22,8 +22,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: `${siteConfig.canonicalUrl}/about`,
   },
-  title: "About Taxoras Advisory New Delhi — GST, TDS & ITR (From ₹699)",
-  description: "Taxoras Advisory & Compliance (Connaught Place, New Delhi): independent online GST (₹799/mo), TDS (₹999/qtr), ITR (₹699) & bookkeeping desk serving businesses across India.",
+  title: "About Taxoras Advisory New Delhi 2027 — GST ₹499, TDS ₹699, ITR ₹499",
+  description: "Taxoras Advisory & Compliance (Connaught Place, New Delhi): independent online 2027 GST (₹499/mo, Nil ₹299), TDS (₹699/qtr), ITR (₹499) & bookkeeping (₹999/mo) desk across India.",
   openGraph: {
     title: "About Taxoras Advisory & Compliance",
     description: "Our mission, service philosophy, document security standards, and honest approach to business accounting and tax compliance.",

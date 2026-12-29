@@ -16,9 +16,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Online GST Registration & Filing Consultant Near You (₹799+)",
+  title: "Online GST Registration & Filing Consultant Near You (₹499+)",
   description:
-    "Searching for a GST registration office, GST maker, or GST return filing consultant near me? Get 100% online GSTIN registration (₹999) & monthly GSTR-1/3B/2B filing (₹799/mo) across India.",
+    "Searching for a GST registration office, GST maker, or GST return filing consultant near me? Get 100% online GSTIN registration (₹999) & monthly GSTR-1/3B/2B filing (₹499/mo) across India.",
   keywords: [
     "gst return filing services near me",
     "gst filing near me",
@@ -35,20 +35,20 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/online-gst-registration-return-filing-consultant-near-me-india",
   },
   openGraph: {
-    title: "Online GST Registration & Return Filing Consultant Near You in India (₹799/mo) | Taxoras",
+    title: "Online GST Registration & Return Filing Consultant Near You in India (₹499/mo) | Taxoras",
     description:
-      "Skip physical office visits: get new GST registration at ₹999 (govt fee ₹0) and monthly GSTR-1, GSTR-3B & 100% 2B matching from ₹799/mo on WhatsApp anywhere in India.",
+      "Skip physical office visits: get new GST registration at ₹999 (govt fee ₹0) and monthly GSTR-1, GSTR-3B & 100% 2B matching from ₹499/mo on WhatsApp anywhere in India.",
     url: "https://www.taxoras.online/blog/online-gst-registration-return-filing-consultant-near-me-india",
     type: "article",
     publishedTime: "2026-12-19T09:00:00+05:30",
-    modifiedTime: "2026-12-19T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "Online GST Registration and Filing Consultant India" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Online GST Registration & Filing Consultant India (₹799/mo)",
-    description: "New GSTIN ₹999 & monthly GST filing ₹799/mo — 100% digital across every PIN code in India.",
+    title: "Online GST Registration & Filing Consultant India (₹499/mo)",
+    description: "New GSTIN ₹999 & monthly GST filing ₹499/mo — 100% digital across every PIN code in India.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
 };
@@ -70,7 +70,7 @@ export default function OnlineGstConsultantNearMeGuidePage() {
       "name": "What are the charges of a GST registration and return filing consultant in India?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "While statutory government portal fees on gst.gov.in are ₹0, local offline offices typically charge ₹2,000–₹5,000 for registration and ₹1,500–₹3,500/month for filing. Taxoras offers fixed assisted GST Registration at ₹999 (Sole Proprietorship) and monthly GSTR-1 + GSTR-3B + 100% GSTR-2B matching from ₹799/month."
+        "text": "While statutory government portal fees on gst.gov.in are ₹0, local offline offices typically charge ₹2,000–₹5,000 for registration and ₹1,500–₹3,500/month for filing. Taxoras offers fixed assisted GST Registration at ₹999 (Sole Proprietorship) and monthly GSTR-1 + GSTR-3B + 100% GSTR-2B matching from ₹499/month."
       }
     },
     {
@@ -98,12 +98,12 @@ export default function OnlineGstConsultantNearMeGuidePage() {
         "@type": "Article",
         "@id": `${articleUrl}#article`,
         "isPartOf": { "@type": "WebPage", "@id": articleUrl },
-        "headline": "Looking for a GST Registration or Return Filing Consultant Near You? Online Process & Fees (2026)",
+        "headline": "Looking for a GST Registration or Return Filing Consultant Near You? Online Process & Fees (2027)",
         "description":
-          "Compare local offline GST offices vs 100% online GST registration (₹999) and monthly GSTR-1, GSTR-3B & GSTR-2B filing (₹799/mo) across all Indian cities.",
+          "Compare local offline GST offices vs 100% online GST registration (₹999) and monthly GSTR-1, GSTR-3B & GSTR-2B filing (₹499/mo) across all Indian cities.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-12-19T09:00:00+05:30",
-        "dateModified": "2026-12-19T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": { "@type": "Organization", "name": "Taxoras Compliance Research Desk", "url": "https://www.taxoras.online" },
         "publisher": {
@@ -131,7 +131,7 @@ export default function OnlineGstConsultantNearMeGuidePage() {
   };
 
   const whatsappRegUrl = `https://wa.me/${siteConfig.contact.whatsappRaw}?text=${encodeURIComponent(
-    "Hello Taxoras, I want to apply for GST Registration (₹999) / Monthly GST Return Filing (₹799/mo). Please share the document checklist."
+    "Hello Taxoras, I want to apply for GST Registration (₹999) / Monthly GST Return Filing (₹499/mo). Please share the document checklist."
   )}`;
 
   return (
@@ -162,7 +162,7 @@ export default function OnlineGstConsultantNearMeGuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              Searching for a &quot;GST Registration or Filing Consultant Near Me&quot;? Why 100% Online Filing Saves 50%+ Fees (2026)
+              Searching for a &quot;GST Registration or Filing Consultant Near Me&quot;? Why 100% Online Filing Saves 50%+ Fees (2027)
             </h1>
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">
               Whether you operate a shop, startup, agency, or Amazon/Flipkart store in any Indian city, you no longer need to carry paper files to a local GST office. Compare exact fees, documents, and 24–48h online WhatsApp onboarding.
@@ -180,14 +180,14 @@ export default function OnlineGstConsultantNearMeGuidePage() {
               </h2>
             </div>
             <p className="text-xs sm:text-sm text-[#FAF4EF]/90 leading-relaxed">
-              Every GSTIN application (<strong>REG-01</strong>) and monthly return (<strong>GSTR-1 &amp; GSTR-3B</strong>) in India is processed digitally on <code className="text-amber-300">gst.gov.in</code> via Aadhaar/mobile OTP. Hiring an online compliance desk like <strong>Taxoras Advisory &amp; Compliance</strong> gives you a dedicated specialist on WhatsApp (+91 88103 81949) at <strong>₹999 fixed for new GST Registration</strong> (govt fee ₹0) and <strong>₹799/month for GSTR-1 + GSTR-3B + 100% GSTR-2B matching</strong> — without commuting or hidden add-ons.
+              Every GSTIN application (<strong>REG-01</strong>) and monthly return (<strong>GSTR-1 &amp; GSTR-3B</strong>) in India is processed digitally on <code className="text-amber-300">gst.gov.in</code> via Aadhaar/mobile OTP. Hiring an online compliance desk like <strong>Taxoras Advisory &amp; Compliance</strong> gives you a dedicated specialist on WhatsApp (+91 88103 81949) at <strong>₹999 fixed for new GST Registration</strong> (govt fee ₹0) and <strong>₹499/month for GSTR-1 + GSTR-3B + 100% GSTR-2B matching</strong> — without commuting or hidden add-ons.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <a href={whatsappRegUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-xs sm:text-sm px-6 py-3 rounded-xl shadow-lg">
                 <span>Start on WhatsApp (+91 88103 81949)</span>
               </a>
               <Link href="/services/gst-return-filing" className="inline-flex items-center justify-center gap-2 bg-[#140F0B] hover:bg-[#241912] text-amber-300 font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl border border-amber-500/40">
-                <span>GST Return Filing (₹799/mo)</span>
+                <span>GST Return Filing (₹499/mo)</span>
                 <ArrowRight className="w-4 h-4" />
               </Link>
               <Link href="/services/gst-registration" className="inline-flex items-center justify-center gap-2 bg-[#140F0B] hover:bg-[#241912] text-[#FAF4EF] font-semibold text-xs sm:text-sm px-5 py-3 rounded-xl border border-[#3D2B1F]">
@@ -219,7 +219,7 @@ export default function OnlineGstConsultantNearMeGuidePage() {
                   <tr>
                     <td className="p-3 sm:p-4 font-bold text-amber-200">Monthly GSTR-1 + 3B + 2B Matching</td>
                     <td className="p-3 sm:p-4 text-[#C5A880]">₹1,500 – ₹3,500 / month</td>
-                    <td className="p-3 sm:p-4 text-emerald-400 font-bold">From ₹799 / month (All-Inclusive)</td>
+                    <td className="p-3 sm:p-4 text-emerald-400 font-bold">From ₹499 / month (All-Inclusive)</td>
                   </tr>
                   <tr>
                     <td className="p-3 sm:p-4 font-bold text-amber-200">Nil GST Return Filing</td>

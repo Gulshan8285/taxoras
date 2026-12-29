@@ -25,7 +25,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "GSTR-2A vs GSTR-2B Difference: ITC Reconciliation & DRC-01C Guide (2026)",
+  title: "GSTR-2A vs GSTR-2B Difference: ITC Reconciliation & DRC-01C Guide (2027)",
   description:
     "Understand the statutory difference between GSTR-2A and GSTR-2B in 2026. Learn how to reconcile Input Tax Credit in GSTR-3B under Section 16(2)(aa), handle supplier mismatches, and avoid DRC-01C notices with Taxoras.",
   keywords: [
@@ -43,19 +43,19 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/gstr-2a-vs-2b-itc-reconciliation-guide",
   },
   openGraph: {
-    title: "GSTR-2A vs GSTR-2B Difference: How to Reconcile ITC in GSTR-3B & Avoid DRC-01C Notices (2026)",
+    title: "GSTR-2A vs GSTR-2B Difference: How to Reconcile ITC in GSTR-3B & Avoid DRC-01C Notices (2027)",
     description:
       "Statutory comparison of GSTR-2A vs GSTR-2B, step-by-step invoice matching workflow, Section 16(2)(aa) compliance rules, and automated DRC-01C notice solutions.",
     url: "https://www.taxoras.online/blog/gstr-2a-vs-2b-itc-reconciliation-guide",
     type: "article",
     publishedTime: "2026-11-24T09:00:00+05:30",
-    modifiedTime: "2026-11-24T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "GSTR-2A vs GSTR-2B ITC Reconciliation Guide" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "GSTR-2A vs GSTR-2B Difference & ITC Reconciliation (2026)",
+    title: "GSTR-2A vs GSTR-2B Difference & ITC Reconciliation (2027)",
     description: "Learn how to reconcile GSTR-2B with purchase books and prevent DRC-01C demand notices.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -102,7 +102,7 @@ export default function Gstr2aVs2bGuidePage() {
       "name": "Does Taxoras provide monthly invoice-level GSTR-2B matching?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Taxoras Advisory & Compliance includes 100% invoice-by-invoice GSTR-2B purchase matching in all monthly GST retainers starting at ₹799/month. Our specialists identify missing supplier invoices, mismatched tax amounts, and invalid GSTINs before GSTR-3B is filed, eliminating DRC-01C notice risks."
+        "text": "Yes. Taxoras Advisory & Compliance includes 100% invoice-by-invoice GSTR-2B purchase matching in all monthly GST retainers starting at ₹499/month. Our specialists identify missing supplier invoices, mismatched tax amounts, and invalid GSTINs before GSTR-3B is filed, eliminating DRC-01C notice risks."
       }
     }
   ];
@@ -117,12 +117,12 @@ export default function Gstr2aVs2bGuidePage() {
           "@type": "WebPage",
           "@id": articleUrl
         },
-        "headline": "GSTR-2A vs GSTR-2B Difference: How to Reconcile ITC in GSTR-3B & Avoid DRC-01C Notices (2026)",
+        "headline": "GSTR-2A vs GSTR-2B Difference: How to Reconcile ITC in GSTR-3B & Avoid DRC-01C Notices (2027)",
         "description":
           "Detailed statutory comparison between GSTR-2A and GSTR-2B, step-by-step invoice reconciliation workflow, Section 16(2)(aa) compliance rules, and automated DRC-01C notice solutions.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-11-24T09:00:00+05:30",
-        "dateModified": "2026-11-24T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -214,7 +214,7 @@ export default function Gstr2aVs2bGuidePage() {
             <div className="flex flex-wrap items-center gap-2 mb-3">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-950/60 border border-amber-600/40 text-amber-300 text-xs font-bold">
                 <Sparkles className="w-3.5 h-3.5" />
-                Updated for 2026 Compliance
+                Updated for 2027 Compliance
               </span>
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#2A1E15] border border-[#3D2B1F] text-xs text-[#C5A880]">
                 <Clock className="w-3 h-3" />
@@ -223,7 +223,7 @@ export default function Gstr2aVs2bGuidePage() {
             </div>
 
             <h1 className="text-2xl sm:text-4xl font-extrabold text-[#FAF4EF] tracking-tight leading-tight mb-4">
-              GSTR-2A vs GSTR-2B Difference: How to Reconcile ITC in GSTR-3B & Avoid DRC-01C Notices (2026 Guide)
+              GSTR-2A vs GSTR-2B Difference: How to Reconcile ITC in GSTR-3B & Avoid DRC-01C Notices (2027 Guide)
             </h1>
 
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">

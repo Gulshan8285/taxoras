@@ -39,18 +39,18 @@ export const metadata: Metadata = {
     canonical: "https://www.taxoras.online/blog/udyam-registration-online-charges-india",
   },
   openGraph: {
-    title: "Udyam Registration Online Charges in India: What Does It Really Cost? (2026)",
+    title: "Udyam Registration Online Charges in India: What Does It Really Cost? (2027)",
     description:
       "Statutory breakdown of Udyam MSME registration charges in India. Official portal fee is ₹0. Learn revised classification limits, documents, and application steps.",
     url: "https://www.taxoras.online/blog/udyam-registration-online-charges-india",
     type: "article",
     publishedTime: "2026-11-04T09:00:00+05:30",
-    modifiedTime: "2026-11-04T10:00:00+05:30",
+    modifiedTime: "2026-12-29T11:30:00+05:30",
     authors: ["Taxoras MSME Advisory Desk"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Udyam Registration Online Charges in India (2026 Guide)",
+    title: "Udyam Registration Online Charges in India (2027 Guide)",
     description: "Understand government fees, revised MSME limits, documents, and assisted Udyam registration.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
@@ -74,7 +74,7 @@ export default function UdyamRegistrationChargesPage() {
           "Know the Udyam registration online charges in India, government fees, documentation, eligibility and application process. Get expert registration assistance with Taxoras.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-11-04T09:00:00+05:30",
-        "dateModified": "2026-11-04T10:00:00+05:30",
+        "dateModified": "2026-12-29T11:30:00+05:30",
         "mainEntityOfPage": articleUrl,
         "author": {
           "@type": "Organization",
@@ -232,7 +232,7 @@ export default function UdyamRegistrationChargesPage() {
             <div className="flex flex-wrap items-center gap-2.5">
               <span className="text-xs font-bold text-amber-300 bg-amber-950/60 border border-amber-600/30 px-3.5 py-1 rounded-full uppercase tracking-wider inline-flex items-center gap-1.5">
                 <Award className="w-3.5 h-3.5 text-amber-400" />
-                MSME Statutory Cost Guide (2026)
+                MSME Statutory Cost Guide (2027)
               </span>
               <span className="text-xs font-semibold text-[#BCAE9F] flex items-center gap-1">
                 <Calendar className="w-3.5 h-3.5 text-amber-400" /> Updated November 2026
