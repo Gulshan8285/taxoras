@@ -439,45 +439,56 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
         "id": "what-is-brs",
         "title": "1. What is a Bank Reconciliation Statement?",
         "paragraphs": [
-          "A Bank Reconciliation Statement (BRS) is a schedule that compares the bank balance shown in a company's ledger (cash book) with the balance reported on the official bank statement on a specific date, explaining every rupee of variance."
+          "A Bank Reconciliation Statement (BRS) compares the closing bank balance recorded in your accounting software (Tally Prime or Zoho Books) against the official statement issued by your bank on the same date, accounting for every single rupee of timing difference or unposted entry.",
+          "Worked Example: Suppose your Tally bank ledger shows ₹4,85,000 on 31 March, while your HDFC Current Account statement shows ₹5,12,400. A proper BRS reveals that a vendor cheque of ₹38,000 issued on 29 March hasn't cleared yet (+₹38,000), Razorpay settled ₹9,800 net after deducting ₹200 MDR fee + ₹36 GST (-₹236 unrecorded), and the bank auto-debited ₹10,364 for an equipment EMI not yet posted in books. Once adjusted, both balances match to the exact paise."
         ]
       },
       {
         "id": "common-causes",
         "title": "2. Common Causes of Discrepancies",
         "paragraphs": [
-          "Variances usually stem from two sources: Timing differences and Unrecorded items:",
-          "- Timing differences: Cheques issued to suppliers that have not yet been presented for clearing at the bank.",
-          "- Unrecorded bank items: Automated ECS debit payments, loan EMIs, bank service charges, merchant gateway discount fees (MDR), and direct NEFT/RTGS customer receipts."
+          "Variances almost always come from three practical buckets in Indian businesses:",
+          "- Timing differences: Cheques issued to suppliers that haven't cleared yet, or customer cheques deposited on the 30th that credit on the 2nd of next month.",
+          "- Unrecorded bank & gateway debits: Automated ECS/NACH loan EMIs, SMS/cheque-book charges, IMPS/NEFT fees, foreign currency conversion markups, and payment gateway deductions (Razorpay, Cashfree, Paytm, Stripe).",
+          "- Direct customer transfers without narration: UPI or NEFT inflows showing only a random UTR number, which pile up inside 'Suspense Account' unless matched with sales invoices every week."
         ]
       },
       {
         "id": "risks-neglect",
-        "title": "3. The Hidden Dangers of Skipping Reconciliation",
+        "title": "3. The Hidden Dangers of Skipping Monthly Reconciliation",
         "paragraphs": [
-          "Failing to reconcile monthly often leads to bounced cheques due to false assumptions about available funds, undetected fraudulent bank charges, distorted profit figures on the balance sheet, and severe audit delays during tax finalization."
+          "Leaving bank reconciliation until year-end creates expensive operational and tax problems: bounced cheques due to overstated book balances, unclaimed 18% GST input credit on bank and payment-gateway fee invoices, and unexplained credit entries that an Income Tax Assessing Officer can treat as unexplained cash credits under Section 68.",
+          "It also delays bank CC/OD loan renewals because credit managers immediately flag books with large unadjusted suspense balances."
         ]
       },
       {
         "id": "best-practices",
-        "title": "4. Recommended Monthly Routine",
+        "title": "4. Recommended Monthly Routine (First 5 Working Days)",
         "paragraphs": [
-          "Always perform BRS within the first 5 working days following the end of each month. Post adjusting journal entries for bank charges and interest before locking monthly financials."
+          "Download both PDF and Excel/CSV statements for every business current account, OD account, and corporate credit card on the 1st of each month. Reconcile by the 5th working day, pass adjustment vouchers for interest/bank charges/MDR fees, download the bank's GST tax invoice to claim eligible ITC in GSTR-2B, and lock the month before preparing GSTR-1."
         ]
       }
     ],
     "faqs": [
       {
         "question": "Why is monthly Bank Reconciliation (BRS) essential for small businesses?",
-        "answer": "Monthly BRS detects bank charges, uncredited client cheques, unauthorized deductions, and duplicate payments. It ensures your accounting ledgers reflect true cash balances and prevents surprises during audit season."
+        "answer": "Monthly BRS catches bank charges, uncredited customer payments, payment gateway MDR deductions, and duplicate vendor payouts early. It keeps your ledgers audit-ready and prevents cash-flow shocks."
       },
       {
-        "question": "How does skipping bank reconciliation create tax compliance issues?",
-        "answer": "Unreconciled bank lines cause discrepancies between sales recorded in books and revenue reported in GSTR-1, as well as unexplained deposits that tax authorities can tax as unexplained cash credits under Section 68."
+        "question": "How does skipping bank reconciliation create GST and Income Tax issues?",
+        "answer": "Unreconciled bank lines cause mismatches between sales recorded in books vs GSTR-1, leave payment gateway GST invoices unclaimed, and create unexplained bank credits that can attract scrutiny under Section 68 of the Income Tax Act."
       },
       {
-        "question": "How can I reach out to Taxoras to reconcile my company's bank statements?",
-        "answer": "Reach out via WhatsApp at +91 88103 81949. Share your bank statement PDFs or Excel exports; our team reconciles hundreds of transactions with automated ledger matching in 24 to 48 hours."
+        "question": "How should payment gateway payouts (Razorpay, Cashfree, Stripe) be reconciled in BRS?",
+        "answer": "Never book only the net bank settlement as sales. Record the full gross invoice value against the customer, book the gateway MDR + 18% GST fee separately from the monthly settlement report, and clear the net amount against the bank credit."
+      },
+      {
+        "question": "What should I do with unidentified UPI or NEFT deposits in my bank statement?",
+        "answer": "Park them temporarily in a clearing ledger and match them against customer order IDs or bank UTR references within 7 days—never leave unidentified receipts sitting in a Suspense Account at 31 March."
+      },
+      {
+        "question": "How much does Taxoras charge for monthly Bank Reconciliation (BRS)?",
+        "answer": "Taxoras offers monthly Bank Reconciliation and cloud bookkeeping starting at ₹999/month. Share your bank statement PDF/Excel via WhatsApp (+91 88103 81949) or your encrypted folder for 24–48 hour turnaround."
       }
     ]
   },
@@ -517,47 +528,57 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
         "id": "importance",
         "title": "1. Why Party Ledger Reconciliations Matter",
         "paragraphs": [
-          "For any trading or B2B enterprise, cash is locked in trade receivables (debtors) and owed to trade payables (creditors). If your books show customer 'A' owes ₹5,00,000, but customer 'A' believes they only owe ₹3,50,000, your working capital is in jeopardy."
+          "For any trading, manufacturing, or B2B agency business, working capital lives inside trade receivables (debtors) and trade payables (creditors). If your books show Customer A owes ₹5,00,000, while Customer A's ledger shows ₹3,50,000, chasing payment six months later almost always ends in written-off bad debts or damaged relationships.",
+          "Worked Example: A wholesale distributor billed ₹10,00,000 + 18% GST (₹11,80,000) to a corporate buyer. The buyer deducted 2% TDS under Section 194C (₹20,000) and raised a ₹15,000 debit note for transit-damaged cartons, paying ₹11,45,000 net. Without quarterly ledger matching, the seller's books falsely show ₹35,000 overdue for months—and the seller misses claiming the ₹20,000 TDS credit in Form 26AS."
         ]
       },
       {
         "id": "anatomy-dispute",
         "title": "2. Anatomy of a Vendor/Customer Variance",
         "paragraphs": [
-          "Differences arise from unrecorded debit notes for damaged goods, uncommunicated cash discounts, TDS deducted by customers but not credited in books, or invoices lost in transit."
+          "Most party ledger mismatches stem from five recurring triggers: (1) unrecorded debit/credit notes for short supplies or rate differences, (2) customer TDS deductions (Sections 194C/194J/194Q) not booked against the invoice, (3) cash discounts settled informally on phone calls, (4) GST credit notes not matched with GSTR-2B, and (5) invoices entered under the wrong branch GSTIN."
         ]
       },
       {
         "id": "msme-rule",
         "title": "3. The Section 43B(h) MSME 45-Day Payment Mandate",
         "paragraphs": [
-          "Under Indian tax law, any payment due to a registered Micro or Small Enterprise must be settled within the agreed timeline (up to 45 days). If unpaid by March 31st, the entire deduction is disallowed in the buyer's tax calculation until actual payment is made."
+          "Under Section 43B(h) of the Income Tax Act, any sum payable to a registered Micro or Small Enterprise (holding a valid Udyam registration certificate in manufacturing or services—note that purely wholesale/retail traders are excluded for this specific tax disallowance) must be paid within the written credit period (capped at 45 days), or within 15 days where no written agreement exists.",
+          "If an overdue ₹6,00,000 Micro supplier bill sits unpaid on 31 March, that entire ₹6,00,000 expense is disallowed in that financial year—adding ₹1,80,000+ in extra income tax at the 30% slab until paid in the following year."
         ],
         "callout": {
           "type": "important",
-          "text": "Regular creditor reconciliation ensures no registered MSME invoice is accidentally delayed past 45 days, preventing severe income tax disallowances."
+          "text": "Collect every supplier's Udyam certificate during vendor onboarding and run an MSME aging report in February so zero Micro/Small invoices cross 45 days on 31 March."
         }
       },
       {
         "id": "action-steps",
         "title": "4. Implementing a Quarterly Confirmation Process",
         "paragraphs": [
-          "Send formal balance confirmation emails to your top 20 vendors and customers at least twice a year. Resolve variances immediately rather than waiting for year-end audit."
+          "Export party-wise aging buckets (0–30, 31–45, 46–90, and 90+ days) at the end of every quarter. Email signed ledger confirmation PDFs to your top 20 debtors and creditors, verify GST Rule 37 (180-day vendor payment rule for ITC reversal), and pass credit/debit note adjustments before the 30 November statutory GST amendment cutoff."
         ]
       }
     ],
     "faqs": [
       {
         "question": "What is Section 43B(h) and what is the strict 45-day payment rule?",
-        "answer": "Section 43B(h) mandates that payments to registered Micro and Small enterprises must be settled within the time agreed in writing (maximum 45 days) or within 15 days if no agreement exists. Unpaid dues are disallowed as business expenses in that financial year and added back to taxable income."
+        "answer": "Section 43B(h) mandates that payments to registered Micro and Small enterprises must be settled within the agreed written credit period (maximum 45 days) or within 15 days without a written agreement. Overdue amounts unpaid on 31 March are disallowed as expenses in that year and allowed only in the year of actual payment."
+      },
+      {
+        "question": "What is the GST 180-day vendor payment rule under Section 16(2) and Rule 37?",
+        "answer": "If you claim Input Tax Credit on a supplier invoice but fail to pay the supplier's invoice value plus GST within 180 days from the invoice date, you must reverse the proportionate ITC along with interest in GSTR-3B (re-claimable once paid)."
+      },
+      {
+        "question": "Does Section 43B(h) apply to Medium enterprises or purely trading vendors?",
+        "answer": "No. Section 43B(h) applies specifically to registered Micro and Small manufacturing and service enterprises under the MSMED Act—it does not apply to Medium enterprises or unregistered vendors."
       },
       {
         "question": "How often should Indian businesses send balance confirmation letters to parties?",
-        "answer": "High-volume trading businesses should reconcile top debtor/creditor balances monthly, and dispatch formal quarterly balance confirmation letters at the end of June, September, December, and March."
+        "answer": "High-volume trading businesses should review top debtor/creditor aging monthly and send formal balance confirmation statements at the end of September and March so disputes never pile up at audit time."
       },
       {
         "question": "How does Taxoras help businesses manage debtors, creditors, and MSME 43B(h) compliance?",
-        "answer": "Connect with Taxoras on WhatsApp at +91 88103 81949. We establish automated aging reports, vendor ledger reconciliations, and MSME payment tracking to protect your expense deductions."
+        "answer": "Connect with Taxoras on WhatsApp at +91 88103 81949 (plans from ₹999/month). We build monthly aging dashboards, reconcile customer TDS against Form 26AS, and flag overdue Micro/Small supplier bills before year-end."
       }
     ]
   },
@@ -597,46 +618,55 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
         "id": "definition",
         "title": "1. The Anatomy of a Balance Sheet",
         "paragraphs": [
-          "A Balance Sheet provides a financial snapshot of what a business owns (Assets) and what it owes (Liabilities) at a specific point in time (traditionally March 31st in India).",
-          "The fundamental equation is: Assets = Liabilities + Owner's Capital (Equity)."
+          "A Balance Sheet is a dated financial photograph (in India, normally drawn on 31 March) showing everything your business owns (Assets), everything it owes to outsiders (Liabilities), and the residual net worth belonging to the owners (Capital / Equity).",
+          "Every properly prepared Balance Sheet obeys one unbreakable rule: Total Assets = Total Liabilities + Owner's Equity. If even ₹1 is out of balance, there is a posting or opening-balance error in the Trial Balance."
         ]
       },
       {
         "id": "pnl-vs-bs",
-        "title": "2. Profit & Loss vs Balance Sheet",
+        "title": "2. Profit & Loss vs Balance Sheet (With Worked MSME Example)",
         "paragraphs": [
-          "The Profit & Loss account shows business performance over a period of time (sales minus expenses = net profit). The Balance Sheet accumulates historical results, showing the net wealth and financial health built over years."
+          "Think of the Profit & Loss (P&L) statement as a 12-month movie (1 April to 31 March) measuring revenue minus expenses, while the Balance Sheet is the cumulative scorecard built over every year since launch.",
+          "Worked Example: Suppose an Indian trading proprietorship holds ₹6,00,000 in closing stock, ₹4,00,000 in customer receivables, ₹2,00,000 in current account cash (Total Current Assets = ₹12,00,000), and ₹5,00,000 in laptops/machinery (Fixed Assets) — Total Assets = ₹17,00,000. Against this, it owes ₹7,50,000 to suppliers and GST payable (Current Liabilities) plus ₹2,50,000 business term loan. Its Owner's Net Worth (Equity) = ₹7,00,000, and its Current Ratio = ₹12,00,000 ÷ ₹7,50,000 = 1.60 (well above bank lending benchmarks)."
         ]
       },
       {
         "id": "key-ratios",
         "title": "3. Three Ratios Every Business Owner Must Track",
         "paragraphs": [
-          "- Current Ratio: Current Assets divided by Current Liabilities. A ratio above 1.33 is considered healthy by banks for working capital.",
-          "- Debt-Equity Ratio: Total borrowed funds divided by net worth. Lower ratios indicate greater financial stability.",
-          "- Net Profit Margin: Net profit divided by turnover, showing real bottom-line yield."
+          "- Current Ratio (Current Assets ÷ Current Liabilities): Indian banks typically look for 1.33 or higher before sanctioning Cash Credit (CC) or Overdraft (OD) working capital limits.",
+          "- Debt-Equity Ratio (Total Borrowings ÷ Tangible Net Worth): Keeping this under 2:1 signals healthy solvency and lower default risk.",
+          "- Debtor Days (Receivables ÷ Annual Credit Sales × 365): Shows how fast customers actually pay; rising debtor days alongside healthy P&L profit warns of an upcoming cash crunch."
         ]
       },
       {
         "id": "bank-lending",
-        "title": "4. What Bankers Look For",
+        "title": "4. What Bankers & NBFC Credit Managers Check First",
         "paragraphs": [
-          "When evaluating loan or CC/OD limit requests, lenders examine debt service coverage ratios (DSCR), inventory turnover cycles, and consistent net worth growth. Transparent, well-maintained books are the first prerequisite for approval."
+          "Before approving MSME Mudra loans, machinery loans, or CC/OD limits, credit underwriters cross-verify three documents side by side: (1) turnover in your Balance Sheet/P&L vs 12 months of filed GSTR-3B returns, (2) bank statement credit summations vs declared sales, and (3) Debt Service Coverage Ratio (DSCR >= 1.50). Clean depreciation schedules under Section 32 and reconciled GST/TDS ledgers accelerate loan approvals significantly."
         ]
       }
     ],
     "faqs": [
       {
         "question": "What is the basic equation behind every Balance Sheet?",
-        "answer": "Assets = Liabilities + Owner's Equity. It shows the cumulative financial position of a business at a specific point in time, detailing what the business owns versus what it owes to lenders and owners."
+        "answer": "Assets = Liabilities + Owner's Equity. It presents the cumulative financial position of a business on a specific date (typically 31 March in India), balancing owned resources against external borrowings and owner capital."
       },
       {
         "question": "What Current Ratio do Indian banks look for when sanctioning OD/CC limits?",
-        "answer": "Most commercial banks and NBFCs require a minimum Current Ratio of 1.33:1, showing that current assets exceed short-term obligations by at least 33%."
+        "answer": "Most commercial banks and NBFCs prefer a minimum Current Ratio of 1.33:1, confirming that short-term current assets comfortably cover short-term liabilities."
       },
       {
-        "question": "How can I get Taxoras to prepare my Balance Sheet and P&L for bank financing or audits?",
-        "answer": "Contact Taxoras on WhatsApp at +91 88103 81949. Our accounting desk compiles schedule-compliant Balance Sheets, Profit & Loss accounts, and CMA data for bank loan approvals, credit lines, and investor presentations."
+        "question": "Do small proprietors filing under Section 44AD still need a Balance Sheet for bank loans?",
+        "answer": "While Section 44AD reduces statutory bookkeeping requirements for income tax filing, almost all Indian banks require a properly compiled Balance Sheet, P&L statement, and projected CMA data before sanctioning business loans above ₹5–₹10 lakh."
+      },
+      {
+        "question": "Why do banks reject Balance Sheets that don't match GSTR-3B turnover?",
+        "answer": "Lenders cross-check declared sales in your financial statements directly against your GST portal summary. Unexplained differences between P&L turnover and GSTR-1/3B turnover raise red flags regarding unreported sales or accounting errors."
+      },
+      {
+        "question": "How can I get Taxoras to compile my Balance Sheet and P&L for bank financing?",
+        "answer": "Contact Taxoras on WhatsApp at +91 88103 81949 (starting at ₹2,499). We compile reconciled Balance Sheets, P&L accounts, fixed-asset depreciation schedules, and CMA loan packs (statutory CA certification coordinated via independent practicing CAs where mandated)."
       }
     ]
   },
@@ -680,52 +710,63 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
         "id": "udyam-intro",
         "title": "1. What is Udyam Registration?",
         "paragraphs": [
-          "Udyam Registration is the official digital identity issued by the Ministry of Micro, Small and Medium Enterprises (MSME), Government of India. It replaces the erstwhile Udyog Aadhaar and EM-II schemes."
+          "Udyam Registration is the official permanent digital MSME identity issued by the Ministry of Micro, Small and Medium Enterprises (MSME), Government of India via udyamregistration.gov.in. It completely replaced the older Udyog Aadhaar Memorandum (UAM) and EM-II registrations and is directly linked with your PAN, GSTIN, and Income Tax data.",
+          "Worked Example: A software freelance agency with ₹4 lakh in laptops (plant & machinery) and ₹65 lakh annual turnover registers under Udyam using 5-digit NIC code 62011 (Writing, modifying, testing of computer programs). It automatically qualifies as a Micro Enterprise—unlocking 50% trademark fee rebates (₹4,500 instead of ₹9,000) and Section 43B(h) 45-day payment protection from corporate clients."
         ]
       },
       {
         "id": "brackets",
-        "title": "2. Micro, Small & Medium Classifications",
+        "title": "2. Composite Micro, Small & Medium Classification Limits",
         "paragraphs": [
-          "- Micro Enterprise: Investment in plant & machinery <= ₹1 Crore AND turnover <= ₹5 Crores.",
-          "- Small Enterprise: Investment <= ₹10 Crores AND turnover <= ₹50 Crores.",
-          "- Medium Enterprise: Investment <= ₹50 Crores AND turnover <= ₹250 Crores."
+          "Classification uses composite criteria of Investment in Plant & Machinery/Equipment (WDV as per ITR) AND Annual Net Turnover (excluding exports):",
+          "- Micro Enterprise: Investment up to ₹2.5 Crore AND Turnover up to ₹10 Crore (upgraded under Union Budget 2025 MSME revisions effective April 2025; verify live portal brackets on udyamregistration.gov.in).",
+          "- Small Enterprise: Investment up to ₹25 Crore AND Turnover up to ₹100 Crore.",
+          "- Medium Enterprise: Investment up to ₹125 Crore AND Turnover up to ₹500 Crore."
         ]
       },
       {
         "id": "key-benefits",
         "title": "3. Prime Benefits of Udyam Certification",
         "paragraphs": [
-          "- Priority Sector Lending: Concessional interest rates on business loans and overdraft limits.",
-          "- Delayed Payment Protection: Statutory recourse through MSME Samadhaan for payments overdue past 45 days.",
-          "- Government Tender Privileges: Exemption from Earnest Money Deposit (EMD) and purchase preferences in public procurement.",
-          "- Subsidy Schemes: Concessions on patent and trademark registration fees."
+          "- Priority Sector Lending & CGTMSE: Collateral-free credit guarantees and 1%–1.5% lower interest rates on business loans.",
+          "- 45-Day Delayed Payment Shield: Statutory legal recourse via MSME Samadhaan plus buyer income-tax disallowance pressure under Section 43B(h).",
+          "- Government Tender Privileges (GeM & PSU Tenders): Exemption from Earnest Money Deposit (EMD) and purchase preferences.",
+          "- Intellectual Property & ISO Subsidies: 50% discount on official Indian Trademark and Patent filing fees."
         ]
       },
       {
         "id": "free-gov-fee",
-        "title": "4. Beware of Fake Government Fees",
+        "title": "4. Beware of Fake Government Fees & Wrong NIC Codes",
         "paragraphs": [
-          "The official portal udyamregistration.gov.in does NOT charge any government registration fee. Beware of deceptive private websites masquerading as government portals demanding thousands of rupees as official fees."
+          "The official Government of India portal udyamregistration.gov.in charges ₹0 government registration fee. Never pay ₹2,500–₹4,999 to look-alike private websites pretending to be official government portals.",
+          "Also pay close attention to your 5-digit NIC (National Industrial Classification) codes—selecting 'Retail Trading' instead of 'Manufacturing' or 'Services' accidentally disqualifies your unit from Section 43B(h) 45-day payment protection and several state subsidies."
         ],
         "callout": {
           "type": "tip",
-          "text": "Professional firms like Taxoras charge a modest consultancy fee for data verification, NIC classification, and filing assistance, but never charge a fake government fee."
+          "text": "Taxoras charges a transparent ₹399 consultancy fee for Aadhaar/PAN verification, accurate 5-digit NIC activity mapping, and portal submission—with ₹0 government portal fee clearly disclosed upfront."
         }
       }
     ],
     "faqs": [
       {
         "question": "Does the government charge any fee for Udyam registration?",
-        "answer": "No. Udyam registration on the official government portal (udyamregistration.gov.in) is completely free (₹0). Any advisory fee charged by Taxoras covers verification of NIC codes, Aadhaar-PAN linking, and application filing assistance."
+        "answer": "No. Registration on the official portal udyamregistration.gov.in is 100% free (₹0 government fee). Optional professional assistance from Taxoras (₹399) covers accurate 5-digit NIC code selection, PAN/GST verification, and certificate download."
       },
       {
-        "question": "What are the key benefits of getting an Udyam certificate?",
-        "answer": "Key benefits include lower interest rates on bank loans, collateral-free credit under CGTMSE, protection against delayed buyer payments under the MSMED Act, 50% subsidy on trademark and patent filings, and exemption from earnest money deposits (EMD) on government tenders."
+        "question": "What documents are required to apply for an Udyam Certificate?",
+        "answer": "Only the Aadhaar number of the proprietor/managing partner/authorized director (linked to an active mobile for OTP), PAN of the entity, business bank account IFSC/number, and exact primary business activity details. No paper uploads are required."
       },
       {
-        "question": "How can I reach out to Taxoras to get my Udyam MSME certificate issued?",
-        "answer": "Message Taxoras on WhatsApp at +91 88103 81949 with your Aadhaar and business PAN. Our specialists verify your industry activity and issue your official Udyam Certificate within 24 hours."
+        "question": "Can wholesale or retail traders apply for Udyam Registration?",
+        "answer": "Yes. Wholesale and retail traders are permitted to register on Udyam specifically for Priority Sector Lending (bank loan) benefits, though their eligibility for certain manufacturing/service-only schemes differs."
+      },
+      {
+        "question": "Does an Udyam Registration Certificate ever expire or need renewal?",
+        "answer": "No. Your 19-character Udyam Registration Number (URN) is permanent for life. Investment and turnover figures auto-update annually via CBDT/GSTN integration, though you should manually update bank account, address, or new NIC activities if your business expands."
+      },
+      {
+        "question": "How quickly can Taxoras help issue my official Udyam MSME certificate?",
+        "answer": "Message Taxoras on WhatsApp at +91 88103 81949 (₹399 assisted fee, ₹0 govt fee). Once Aadhaar OTP is confirmed, most Udyam certificates are verified and delivered within 24 hours."
       }
     ]
   },
@@ -759,41 +800,51 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
     "sections": [
       {
         "id": "the-march-panic",
-        "title": "1. The March Panic Phenomenon",
+        "title": "1. The March Panic Phenomenon (And What It Actually Costs You)",
         "paragraphs": [
-          "Every year in March, thousands of business owners spend sleepless nights searching through WhatsApp chats, glove compartments, and cluttered desk drawers to locate lost vendor receipts. By then, valuable expense deductions are permanently lost."
+          "Every February and March, thousands of Indian founders scramble through WhatsApp chats, email folders, and glove compartments hunting for missing supplier tax invoices and bank receipts. By then, legitimate expense proofs are lost forever—meaning you pay 30% income tax on inflated paper profits.",
+          "Worked Example: If a small digital agency misplaces just ₹18,000/month in legitimate cloud hosting, travel, and subcontractor bills across the year (₹2,16,000 total), that oversight directly increases taxable income by ₹2,16,000—costing ₹64,800+ in avoidable income tax plus up to ₹38,880 in lost 18% GST Input Tax Credit."
         ]
       },
       {
         "id": "benefits-regularity",
-        "title": "2. Five Advantages of Ongoing Accounting",
+        "title": "2. Five Concrete Advantages of Weekly/Monthly Bookkeeping",
         "paragraphs": [
-          "1. 100% Tax Deductions: Every legitimate business expense is recorded with supporting proof.",
-          "2. Faster Receivables: Clear customer ledgers prevent payment disputes and aged bad debts.",
-          "3. Stress-Free Return Filing: Monthly GST and quarterly TDS become routine 15-minute approvals rather than high-stress fire drills.",
-          "4. Real Profit Visibility: You know your exact monthly profit and gross margins, enabling smart hiring and inventory decisions."
+          "1. 100% Claimed Expenses & ITC: Every eligible vendor bill is posted and cross-checked against GSTR-2B before the 18th of every month.",
+          "2. Faster Customer Collections: Weekly receivable tracking highlights slow-paying clients at Day 35 instead of Day 120.",
+          "3. Zero Advance Tax Surprises: Quarterly P&L visibility lets you pay accurate Advance Tax on 15 June, 15 Sept, 15 Dec, and 15 March—avoiding 1%/month interest under Sections 234B and 234C.",
+          "4. Stress-Free Statutory Filings: Monthly GSTR-1/3B and quarterly TDS 24Q/26Q turn into routine 10-minute approvals.",
+          "5. Instant Loan & Investor Readiness: Clean monthly Balance Sheets and Trial Balances let you apply for bank CC/OD limits anytime without waiting 4 weeks for year-end cleanups."
         ]
       },
       {
         "id": "digital-flow",
-        "title": "3. Creating a Simple Digital Invoice Protocol",
+        "title": "3. Building a 10-Minute Weekly Digital Invoice Routine",
         "paragraphs": [
-          "Modern cloud accounting makes physical paper filing obsolete. Establishing a single shared email or mobile folder where bills are snapped and uploaded immediately ensures your accounts stay updated effortlessly."
+          "You don't need bulky paper box-files. Create one dedicated business email (e.g., bills@yourcompany.in) and one shared encrypted cloud folder split into four sub-folders: Sales, Purchases, Bank Statements, and Challans. Drop every PDF bill there every Friday—your online accountant posts vouchers into Tally Prime or Zoho Books every week and delivers a clean monthly P&L by the 7th."
         ]
       }
     ],
     "faqs": [
       {
-        "question": "Why should a business maintain day-to-day bookkeeping instead of doing it yearly?",
-        "answer": "Daily bookkeeping provides real-time cash flow visibility, avoids missing input tax credit on vendor purchases, ensures accurate advance tax payments, and eliminates March filing panic and late fees."
+        "question": "Why should a business maintain ongoing bookkeeping instead of doing it once a year?",
+        "answer": "Ongoing weekly or monthly bookkeeping captures every deductible expense, matches GSTR-2B credits in real time, prevents Section 234B/234C advance-tax interest, and eliminates March filing panic."
+      },
+      {
+        "question": "Is daily bookkeeping mandatory under Indian Income Tax law (Section 44AA)?",
+        "answer": "Yes—under Section 44AA, specified professionals (legal, medical, engineering, IT/technical consultancy) and businesses exceeding statutory income/turnover limits (₹2.5 lakh profit or ₹25 lakh turnover for individuals/HUFs in regular books) are legally required to maintain proper books of account."
       },
       {
         "question": "Can I manage bookkeeping with Taxoras if I don't have an in-house accountant?",
-        "answer": "Yes. Taxoras acts as your dedicated virtual accounting department. Simply send your sales bills, purchase invoices, and bank statements digitally via WhatsApp or cloud folders, and we keep your Tally or Zoho Books updated weekly."
+        "answer": "Yes. Taxoras functions as your remote accounting desk. Share your sales bills, purchase invoices, and bank statements into your isolated encrypted folder, and we maintain Tally Prime or Zoho Books cleanly every month."
       },
       {
-        "question": "How can I quickly onboard my business for monthly accounting with Taxoras?",
-        "answer": "Connect with our onboarding team on WhatsApp at +91 88103 81949. Monthly retainers start at ₹1,499/month, including complete ledger posting, GST reconciliation, and monthly profit summaries."
+        "question": "Should I pick Tally Prime or Zoho Books for my small business?",
+        "answer": "Choose Tally Prime if you manage complex multi-godown physical inventory or traditional wholesale billing; choose Zoho Books if you run a service agency, SaaS startup, or remote team needing live cloud dashboards and automated bank feeds."
+      },
+      {
+        "question": "How much does monthly cloud bookkeeping cost at Taxoras?",
+        "answer": "Taxoras 2027 monthly bookkeeping retainers start at ₹999/month (including ledger posting, bank reconciliation, and monthly P&L summaries). Reach us on WhatsApp at +91 88103 81949 to get started."
       }
     ]
   },
@@ -805,7 +856,7 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
     "summary": "A practical audit checklist highlighting the top 10 recording errors—from mixing personal expenses with business accounts to missing TDS cutoffs.",
     "readTime": "6 min read",
     "lastReviewed": "October 2026",
-    "author": "Senior Tax Auditor",
+    "author": "Taxoras Compliance Research Desk",
     "tableOfContents": [
       {
         "id": "top-mistakes",
@@ -813,7 +864,7 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
       },
       {
         "id": "corrective-actions",
-        "title": "2. Action Steps to Safeguard Your Entity"
+        "title": "2. Quarterly Diagnostic Checklist to Safeguard Your Business"
       },
       {
         "id": "faqs",
@@ -823,40 +874,48 @@ export const allResources: ResourceArticle[] = [mujheGstHero,
     "sections": [
       {
         "id": "top-mistakes",
-        "title": "1. The Top 10 Compliance Blunders",
+        "title": "1. The Top 10 Compliance Blunders (And Exact Statutory Consequences)",
         "paragraphs": [
-          "1. Mingling Personal and Business Funds: Paying personal grocery or vacation bills from the business current account.",
-          "2. Claiming ITC without GSTR-2B Verification: Guessing input tax credits rather than verifying supplier filing.",
-          "3. Missing the 7th of the Month TDS Cutoff: Incurring 1.5% monthly interest and risking 30% expense disallowance.",
-          "4. Misclassifying Capital Assets as Expenses: Booking laptops or machinery as office stationery.",
-          "5. Ignoring Negative Cash Balances: Indicating unrecorded cash receipts and drawing immediate audit scrutiny.",
-          "6. Unreconciled Bank Balances: Letting mysterious gateway deductions accumulate unchecked.",
-          "7. Overlooking the 45-Day MSME Payment Rule: Triggering tax disallowance under Section 43B(h).",
-          "8. Late Filing of NIL Returns: Letting daily late fees accumulate on dormant GST registrations.",
-          "9. Neglecting Annual Information Statement (AIS) Disclosures: Leading to automated Section 139(9) defective return notices.",
-          "10. Disregarding Formal Invoicing Standards: Missing mandatory HSN codes or supplier GST numbers on bills."
+          "1. Mingling Personal and Business Funds: Paying family groceries, school fees, or vacations out of your business current account distorts true profit and triggers Section 37(1) disallowances during scrutiny.",
+          "2. Claiming ITC Without GSTR-2B Verification: Claiming credits from paper bills that aren't reflected in GSTR-2B violates Section 16(2)(aa) and triggers automated Form DRC-01C mismatch notices.",
+          "3. Missing the 7th-of-Month TDS Deposit Cutoff: Late TDS deposit attracts 1.5% interest per month (or part of a month) under Section 201(1A), and failure to deduct/deposit before ITR due date causes a 30% expense disallowance under Section 40(a)(ia).",
+          "4. Booking Capital Assets as Routine Expenses: Recording laptops, AC units, or factory machinery as 'Office Repairs' instead of capitalizing them and claiming Section 32 depreciation invites tax additions.",
+          "5. Ignoring Negative Cash-in-Hand Balances: A negative cash book on any single date proves cash receipts were omitted—an instant red flag in any tax audit.",
+          "6. Leaving Bank & Payment Gateway Accounts Unreconciled: Lets MDR deductions, duplicate charges, and unidentified UPI credits pile up in Suspense Accounts.",
+          "7. Missing the 45-Day MSME Payment Rule (Section 43B(h)): Leaves Micro/Small supplier bills unpaid past 31 March, adding the full unpaid amount straight back to taxable income.",
+          "8. Skipping Nil GST Returns on Dormant GSTINs: Even with ₹0 sales, skipping monthly returns racks up ₹20/day late fees (plus eventual suo-motu GSTIN cancellation).",
+          "9. Ignoring AIS & TIS Before Filing ITR: Missing FD interest, dividends, or mutual fund redemptions visible in AIS triggers automated Section 143(1) demand intimations.",
+          "10. Non-Compliant Tax Invoices: Issuing invoices without mandatory 4-digit/6-digit HSN codes, sequential numbering, or buyer GSTIN blocks your B2B customer's Input Tax Credit."
         ]
       },
       {
         "id": "corrective-actions",
-        "title": "2. Action Steps to Safeguard Your Entity",
+        "title": "2. Quarterly Diagnostic Checklist to Safeguard Your Business",
         "paragraphs": [
-          "Schedule a quarterly health check with your accounting consultant. Address discrepancies as they happen rather than waiting for tax authorities to issue audit notices."
+          "Run a 15-minute review at the end of every quarter (June, September, December, March): confirm zero negative cash/bank balances, verify GSTR-1 vs GSTR-3B vs books turnover matches to the rupee, check Form 26AS & AIS for incoming customer TDS, verify all Challan 281 deposits were filed on time in Form 24Q/26Q, and clear any Micro/Small vendor invoice nearing 40 days."
         ]
       }
     ],
     "faqs": [
       {
-        "question": "Can a proprietor claim GST input tax credit on personal car maintenance or groceries?",
-        "answer": "No. Section 17(5) of the CGST Act explicitly prohibits claiming ITC on personal consumption, motor vehicles (with specific commercial exceptions), and food or catering. Claiming blocked credit results in recovery notices, 18% interest, and 100% penalty."
+        "question": "Can a proprietor claim GST Input Tax Credit on personal car maintenance or staff food?",
+        "answer": "No. Section 17(5) of the CGST Act explicitly blocks ITC on personal consumption, passenger motor vehicles (with specific transport/training exceptions), and food, beverages, or club memberships. Claiming blocked credit attracts recovery with 18% p.a. interest and penalties."
       },
       {
-        "question": "For how many years must Indian businesses retain accounting records and bills?",
-        "answer": "Under Section 36 of the CGST Act and Section 44AA of the Income Tax Act, all books of account, ledgers, and original tax invoices must be retained for at least 72 months (6 years) from the due date of the relevant annual return."
+        "question": "For how many years must Indian businesses preserve accounting books and tax invoices?",
+        "answer": "Under Section 36 of the CGST Act, registered taxpayers must retain books and invoices for 72 months (6 years) from the due date of the Annual Return for that year—and under Income Tax rules, keeping digital archives for at least 8 assessment years is best practice."
       },
       {
-        "question": "How can I reach out to Taxoras for a quick compliance and book audit?",
-        "answer": "Message Taxoras on WhatsApp at +91 88103 81949 or email contact@taxoras.online. We conduct a rapid 20-point diagnostic check of your GST filings, TDS deductions, and bank reconciliations to fix discrepancies before tax authorities take notice."
+        "question": "What is the penalty for paying a single business expense above ₹10,000 in cash?",
+        "answer": "Under Section 40A(3) of the Income Tax Act, any single-day cash payment exceeding ₹10,000 (₹35,000 for goods-carriage transporters) to one person is 100% disallowed as a business deduction. Always pay vendors via NEFT, RTGS, IMPS, UPI, or account-payee cheque."
+      },
+      {
+        "question": "What happens if my books turnover doesn't match my GSTR-1 and GSTR-3B totals?",
+        "answer": "GSTN and CBDT share data directly. Unexplained revenue gaps between ITR, Form 26AS/AIS, and GSTR-3B routinely trigger ASMT-10 GST scrutiny notices and Income Tax insight-portal queries."
+      },
+      {
+        "question": "How can I get a quick compliance health check for my business from Taxoras?",
+        "answer": "Message Taxoras on WhatsApp at +91 88103 81949 or email contact@taxoras.online. We run a structured diagnostic check across your GST, TDS, bank BRS, and books before statutory deadlines."
       }
     ]
   },

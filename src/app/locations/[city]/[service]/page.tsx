@@ -132,6 +132,14 @@ export async function generateMetadata({ params }: ServiceCityProps): Promise<Me
     alternates: {
       canonical: pageUrl,
     },
+    robots: {
+      index: false,
+      follow: true,
+      googleBot: {
+        index: false,
+        follow: true,
+      },
+    },
     openGraph: {
       title: `Affordable ${item.title} in ${loc.city} | Taxoras`,
       description: item.description,

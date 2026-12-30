@@ -1,7 +1,6 @@
 import { MetadataRoute } from "next";
 import { allServices } from "@/data/servicesData";
 import { allResources } from "@/data/resourcesData";
-import { allLocations, allServiceLocations } from "@/data/locationsData";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.taxoras.online";
@@ -14,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/tools`, lastModified: now, changeFrequency: "weekly", priority: 0.95 },
     { url: `${baseUrl}/industries`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/locations`, lastModified: now, changeFrequency: "weekly", priority: 0.85 },
+    { url: `${baseUrl}/locations/delhi`, lastModified: now, changeFrequency: "weekly", priority: 0.85 },
     { url: `${baseUrl}/who-we-help`, lastModified: now, changeFrequency: "weekly", priority: 0.8 },
     { url: `${baseUrl}/about`, lastModified: now, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/contact`, lastModified: now, changeFrequency: "weekly", priority: 0.85 },
@@ -72,25 +72,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.85,
   }));
 
-  const cityRoutes: MetadataRoute.Sitemap = allLocations.map((loc) => ({
-    url: `${baseUrl}/locations/${loc.id}`,
-    lastModified: now,
-    changeFrequency: "weekly",
-    priority: 0.8,
-  }));
-
-  const serviceCityRoutes: MetadataRoute.Sitemap = allServiceLocations.map((sl) => ({
-    url: `${baseUrl}/locations/${sl.citySlug}/${sl.serviceSlug}`,
-    lastModified: now,
-    changeFrequency: "weekly",
-    priority: 0.85,
-  }));
-
   return [
     ...coreRoutes,
     ...serviceRoutes,
     ...resourceRoutes,
-    ...cityRoutes,
-    ...serviceCityRoutes,
   ];
 }

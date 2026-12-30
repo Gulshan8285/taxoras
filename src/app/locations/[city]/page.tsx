@@ -47,9 +47,21 @@ export async function generateMetadata({ params }: CityPageProps): Promise<Metad
   }
 
   const pageUrl = `${siteConfig.canonicalUrl}/locations/${loc.id}`;
+  const isHqCity = loc.id === "delhi";
   return {
     title: `GST Filing & Accounting in ${loc.city} 2027 — From ₹499/mo`,
     description: `2027 Monthly GST return filing (GSTR-1, 3B & 100% 2B matching) from ₹499/mo (Nil ₹299/mo), GST registration ₹699, TDS ₹699/qtr & accounting ₹999/mo in ${loc.city}, ${loc.state}.`,
+    robots: isHqCity
+      ? {
+          index: true,
+          follow: true,
+          googleBot: { index: true, follow: true },
+        }
+      : {
+          index: false,
+          follow: true,
+          googleBot: { index: false, follow: true },
+        },
     keywords: [
       `affordable gst filing ${loc.city}`,
       `low cost accounting services ${loc.city}`,
