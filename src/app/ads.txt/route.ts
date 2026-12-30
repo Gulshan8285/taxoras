@@ -1,7 +1,14 @@
 import { NextResponse } from "next/server";
+import { siteConfig } from "@/config/siteConfig";
+
+export const dynamic = "force-static";
 
 export async function GET() {
-  const rawId = (process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID || "").trim();
+  const rawId = (
+    process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID ||
+    siteConfig.adsensePublisherId ||
+    ""
+  ).trim();
   const normalizedPubId = rawId.replace(/^ca-/, "");
 
   if (normalizedPubId && /^pub-\d{16}$/.test(normalizedPubId)) {
@@ -15,11 +22,7 @@ export async function GET() {
     });
   }
 
-  const placeholder =
-    "# Taxoras Advisory & Compliance (www.taxoras.online) — Authorized Digital Sellers\n" +
-    "# Configure NEXT_PUBLIC_ADSENSE_PUBLISHER_ID (ca-pub-XXXXXXXXXXXXXXXX) to publish your Google AdSense seller line automatically.\n";
-
-  return new NextResponse(placeholder, {
+  return new NextResponse("# Authorized Digital Sellers not configured\n", {
     status: 200,
     headers: {
       "Content-Type": "text/plain; charset=utf-8",

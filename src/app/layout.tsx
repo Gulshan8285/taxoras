@@ -4,7 +4,11 @@ import { siteConfig } from "@/config/siteConfig";
 import { CookieConsent } from "@/components/common/CookieConsent";
 import "./globals.css";
 
-const adsensePublisherId = process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID?.trim() || "";
+const adsensePublisherId = (
+  process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID ||
+  siteConfig.adsensePublisherId ||
+  ""
+).trim();
 const hasValidAdsenseId = /^ca-pub-\d{10,20}$/.test(adsensePublisherId);
 
 export const viewport: Viewport = {
@@ -283,19 +287,15 @@ export default function RootLayout({
           <>
             <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
             <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
+            <script
+              async
+              src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsensePublisherId}`}
+              crossOrigin="anonymous"
+            />
           </>
         )}
       </head>
       <body className="min-h-full flex flex-col bg-surface-bg text-text-main antialiased font-sans">
-        {hasValidAdsenseId && (
-          <Script
-            id="google-adsense-script"
-            async
-            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsensePublisherId}`}
-            crossOrigin="anonymous"
-            strategy="afterInteractive"
-          />
-        )}
         {gaMeasurementId && (
           <>
             <Script

@@ -40,6 +40,7 @@ export interface SiteConfig {
     url: string;
   };
   canonicalUrl: string;
+  adsensePublisherId: string;
   links: {
     whatsappUrl: (serviceName?: string, location?: string) => string;
     formatEnquiryWhatsAppUrl: (data: CustomerEnquiryPayload) => string;
@@ -62,6 +63,7 @@ export const siteConfig: SiteConfig = {
   announcement: "Affordable Accounting & Tax Compliance Services Across India.",
   description: "Affordable, professional accounting, GST registration, return filing, TDS compliance, and financial reporting support for Indian businesses, startups, and traders across Tier 1, Tier 2, and Tier 3 cities.",
   canonicalUrl: "https://www.taxoras.online",
+  adsensePublisherId: "ca-pub-3199277482182252",
   location: {
     city: "New Delhi",
     state: "Delhi",
