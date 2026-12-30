@@ -25,7 +25,7 @@ export default function TermsPage() {
               Terms of Service
             </h1>
             <p className="text-xs sm:text-sm text-text-muted mt-2">
-              Last updated: October 2026 • Governing Business Engagements
+              Last updated: December 30, 2026 (2027 Edition) • Governing Website Usage &amp; Business Engagements
             </p>
           </div>
         </section>
@@ -66,9 +66,9 @@ export default function TermsPage() {
             </div>
 
             <div>
-              <h2 className="text-base font-bold text-navy mb-2">5. Governing Law & Jurisdiction</h2>
+              <h2 className="text-base font-bold text-navy mb-2">5. Third-Party Links, Advertisements &amp; Governing Law</h2>
               <p>
-                These terms are governed by the laws of India, and any disputes shall be subject to the exclusive jurisdiction of the competent courts in {siteConfig.location.city}, India.
+                Our website contains reference links to official Government of India portals and may display third-party advertisements (including Google AdSense). We are not responsible for the content or practices of external third-party websites. These terms are governed by the laws of India, and any disputes shall be subject to the exclusive jurisdiction of the competent courts in {siteConfig.location.city}, India.
               </p>
             </div>
           </div>

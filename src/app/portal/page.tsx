@@ -10,381 +10,241 @@ import { WhatsAppIcon } from "@/components/common/WhatsAppIcon";
 import {
   ShieldCheck,
   FileCheck2,
-  UploadCloud,
   CheckCircle2,
-  Clock,
-  Download,
-  FileText,
-  AlertCircle,
   Lock,
-  HelpCircle,
-  User,
-  ArrowRight
+  ArrowRight,
+  Mail,
+  Phone,
+  FolderLock,
+  ClipboardList,
 } from "lucide-react";
 
+type ChecklistKey = "gst" | "tds" | "itr" | "accounting";
+
+const CHECKLISTS: Record<
+  ChecklistKey,
+  { title: string; subtitle: string; items: { label: string; detail: string }[] }
+> = {
+  gst: {
+    title: "Monthly / Quarterly GST Filing Checklist",
+    subtitle: "Documents shared by active clients before the 8th (GSTR-1) and 17th (GSTR-3B) each month.",
+    items: [
+      { label: "Sales Invoice Register (Excel / Tally / Zoho)", detail: "B2B GSTIN-wise invoices, B2C summaries, HSN summary, and credit/debit notes." },
+      { label: "Purchase Register & Vendor Bills", detail: "Used for 100% line-item matching against portal-generated GSTR-2B before claiming ITC." },
+      { label: "E-Way Bill & E-Invoice Summary (if applicable)", detail: "Ensures outward supply figures match government NIC portal records with zero variance." },
+      { label: "GST Portal OTP / EVC Approval", detail: "Every GSTR-1 and GSTR-3B is filed strictly after client sign-off on the draft tax challan." },
+    ],
+  },
+  tds: {
+    title: "Quarterly e-TDS Filing Checklist (24Q / 26Q / 27Q)",
+    subtitle: "Documents shared before the 20th of the month following each quarter-end.",
+    items: [
+      { label: "TAN & TRACES Login Confirmation", detail: "Used for validating deductee PANs, verifying challans, and generating Form 16 / 16A." },
+      { label: "Challan 281 Counterfoils (BSR Code, Date & Serial No.)", detail: "All monthly TDS deposit challans paid by the 7th of each month." },
+      { label: "Deductee Party-Wise Ledger (PAN, Section, Amount)", detail: "Covers Section 192 salary (24Q) and 194C/194I/194J/194H vendor payments (26Q)." },
+      { label: "Lower Deduction Certificates (if any)", detail: "Valid Section 197 certificates issued by the Income Tax Department." },
+    ],
+  },
+  itr: {
+    title: "Income Tax Return (ITR-1 to ITR-4) Checklist",
+    subtitle: "Standard records reconciled against AIS, TIS, and Form 26AS before e-filing.",
+    items: [
+      { label: "PAN, Aadhaar & Active Bank Account Details", detail: "Required for pre-validation of refund bank account and e-verification on incometax.gov.in." },
+      { label: "Form 16 / Form 16A / Capital Gains Statements", detail: "Broker P&L tax statements, dividend summaries, and interest certificates." },
+      { label: "AIS / TIS & Form 26AS Verification", detail: "Cross-checked to prevent Section 143(1) defective return notices or tax credit mismatches." },
+      { label: "Business P&L / Balance Sheet (for ITR-3 & ITR-4)", detail: "Bank statements and gross turnover proof for Section 44AD / 44ADA presumptive or regular filings." },
+    ],
+  },
+  accounting: {
+    title: "Monthly Bookkeeping & Bank Reconciliation Checklist",
+    subtitle: "Shared monthly or fortnightly into your isolated client cloud folder.",
+    items: [
+      { label: "Current Account & Credit Card Statements (PDF + Excel)", detail: "Every bank debit and credit entry is matched and categorized with zero suspense balances." },
+      { label: "Sales, Purchase & Expense Vouchers", detail: "Organized month-wise in Tally Prime or Zoho Books with GST & TDS applicability tagged." },
+      { label: "Payroll, Rent & Loan EMI Schedules", detail: "Ensures accurate accrual entries, interest/principal split, and TDS compliance." },
+      { label: "Debtors & Creditors Ageing Review", detail: "Monthly receivable/payable statement and Section 43B(h) MSME 45-day payment alerts." },
+    ],
+  },
+};
+
 export default function CustomerPortalPage() {
-  const [activeTab, setActiveTab] = useState<"checklist" | "status" | "deliverables">("checklist");
-  const [uploadedFiles, setUploadedFiles] = useState<
-    { name: string; size: string; status: "Verified" | "Under Review"; date: string }[]
-  >([
-    { name: "Bank_Statement_Sept_2026.pdf", size: "1.4 MB", status: "Verified", date: "Oct 05, 2026" },
-    { name: "Sales_Register_Sept_2026.xlsx", size: "840 KB", status: "Verified", date: "Oct 07, 2026" },
-    { name: "Vendor_Purchase_Bills_Batch1.zip", size: "4.2 MB", status: "Under Review", date: "Oct 12, 2026" }
-  ]);
-
-  const [dragOver, setDragOver] = useState(false);
-  const [uploadMessage, setUploadMessage] = useState("");
-
-  const handleSimulatedUpload = (fileName: string) => {
-    setUploadMessage(`Uploaded "${fileName}" successfully for compliance verification!`);
-    setUploadedFiles((prev) => [
-      {
-        name: fileName,
-        size: "1.1 MB",
-        status: "Under Review",
-        date: "Today, just now"
-      },
-      ...prev
-    ]);
-    setTimeout(() => setUploadMessage(""), 4000);
-  };
+  const [activeTab, setActiveTab] = useState<ChecklistKey>("gst");
+  const currentChecklist = CHECKLISTS[activeTab];
 
   return (
     <div className="min-h-screen flex flex-col bg-surface-bg text-text-main">
       <Navbar />
 
       <main className="flex-1 pb-16">
-        {/* Portal Header */}
-        <section className="bg-white border-b border-surface-border py-8 sm:py-12">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        {/* Header */}
+        <section className="bg-white border-b border-surface-border py-10 sm:py-14">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
               <div>
-                <div className="flex items-center gap-2 mb-2">
-                  <span className="text-xs font-bold text-teal bg-teal-light px-3 py-0.5 rounded-full uppercase tracking-wider inline-flex items-center gap-1.5">
-                    <Lock className="w-3 h-3" />
-                    Encrypted Client Workspace
-                  </span>
-                  <span className="text-xs font-mono text-text-muted bg-slate-100 px-2 py-0.5 rounded">
-                    Account: TV-CLI-8492
+                <div className="flex flex-wrap items-center gap-2 mb-3">
+                  <span className="text-xs font-bold text-teal bg-teal-light px-3 py-1 rounded-full uppercase tracking-wider inline-flex items-center gap-1.5">
+                    <Lock className="w-3.5 h-3.5" />
+                    Private Client Onboarding Desk
                   </span>
                 </div>
-                <h1 className="text-2xl sm:text-3xl font-extrabold text-navy tracking-tight">
-                  Customer Compliance Portal
+                <h1 className="text-2xl sm:text-4xl font-extrabold text-navy tracking-tight">
+                  Client Compliance Workspace &amp; Document Checklist
                 </h1>
-                <p className="text-xs sm:text-sm text-text-muted mt-1">
-                  Track ongoing filing statuses, securely share financial records, and download government acknowledgement receipts.
+                <p className="text-xs sm:text-sm text-text-muted mt-2 max-w-2xl leading-relaxed">
+                  For strict confidentiality, Taxoras does not host open public file-upload boxes. Every onboarded client receives an isolated, access-controlled cloud folder plus a dedicated WhatsApp &amp; email desk for sharing invoices, bank statements, and receiving official ARN / ITR-V / Form 27A receipts.
                 </p>
               </div>
 
-              <div className="flex items-center gap-3">
+              <div className="flex flex-col sm:flex-row md:flex-col gap-2.5 shrink-0">
                 <a
-                  href={siteConfig.links.whatsappUrl("Portal Support")}
+                  href={siteConfig.links.whatsappUrl("Request Private Client Folder Access")}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold px-4 py-2.5 rounded-xl transition-colors shadow-xs"
+                  className="inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-5 py-3 rounded-xl transition-colors shadow-xs"
                 >
                   <WhatsAppIcon className="w-4 h-4 shrink-0" />
-                  <span>Assigned Advisor Chat</span>
+                  <span>Request Workspace Access</span>
                 </a>
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-navy border border-surface-border text-xs font-semibold px-5 py-2.5 rounded-xl transition-colors"
+                >
+                  <span>Contact Compliance Desk</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
               </div>
-            </div>
-
-            {/* Portal Tab Navigation */}
-            <div className="flex items-center gap-2 mt-6 pt-4 border-t border-slate-100 text-xs font-semibold">
-              <button
-                onClick={() => setActiveTab("checklist")}
-                className={`px-4 py-2 rounded-xl transition-all ${
-                  activeTab === "checklist"
-                    ? "bg-brand-blue text-white shadow-xs font-bold border border-amber-500/40"
-                    : "bg-[#1C1510] text-[#BCAE9F] hover:text-[#FAF4EF] hover:bg-[#251C16] border border-surface-border"
-                }`}
-              >
-                Document Checklist & Uploads
-              </button>
-              <button
-                onClick={() => setActiveTab("status")}
-                className={`px-4 py-2 rounded-xl transition-all ${
-                  activeTab === "status"
-                    ? "bg-brand-blue text-white shadow-xs font-bold border border-amber-500/40"
-                    : "bg-[#1C1510] text-[#BCAE9F] hover:text-[#FAF4EF] hover:bg-[#251C16] border border-surface-border"
-                }`}
-              >
-                Active Engagement Status
-              </button>
-              <button
-                onClick={() => setActiveTab("deliverables")}
-                className={`px-4 py-2 rounded-xl transition-all ${
-                  activeTab === "deliverables"
-                    ? "bg-brand-blue text-white shadow-xs font-bold border border-amber-500/40"
-                    : "bg-[#1C1510] text-[#BCAE9F] hover:text-[#FAF4EF] hover:bg-[#251C16] border border-surface-border"
-                }`}
-              >
-                Filed Acknowledgements & Proofs
-              </button>
             </div>
           </div>
         </section>
 
-        {/* Main Portal View */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8">
-          
-          {uploadMessage && (
-            <div className="mb-6 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs flex items-center gap-2 animate-in fade-in duration-150">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" />
-              <span>{uploadMessage}</span>
+        {/* How Workspace Access Works */}
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 space-y-10">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <div className="bg-white rounded-2xl border border-surface-border p-6 shadow-xs space-y-2.5">
+              <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center">
+                <FolderLock className="w-5 h-5" />
+              </div>
+              <h2 className="text-sm font-bold text-navy">1. Isolated Encrypted Folder</h2>
+              <p className="text-xs text-text-muted leading-relaxed">
+                Once onboarded, we provision a private client-only folder organized by Financial Year (FY 2026–27 / FY 2027–28) so your records are never mixed with any other account.
+              </p>
             </div>
-          )}
 
-          {/* Tab 1: Document Checklist & Uploads */}
-          {activeTab === "checklist" && (
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-              
-              {/* Left 7 Columns: Drag & Drop Upload Zone & Files List */}
-              <div className="lg:col-span-7 space-y-6">
-                
-                {/* Upload Card */}
-                <div className="bg-white rounded-2xl border border-surface-border p-6 shadow-xs">
-                  <h3 className="text-sm font-bold text-navy mb-1 flex items-center gap-2">
-                    <UploadCloud className="w-4 h-4 text-brand-blue" />
-                    <span>Upload Financial Records & Statements</span>
-                  </h3>
-                  <p className="text-xs text-text-muted mb-4">
-                    Upload PDF statements, Excel invoice registers, or scanned bills (Max 25MB per batch).
-                  </p>
+            <div className="bg-white rounded-2xl border border-surface-border p-6 shadow-xs space-y-2.5">
+              <div className="w-10 h-10 rounded-xl bg-blue-50 text-brand-blue flex items-center justify-center">
+                <ClipboardList className="w-5 h-5" />
+              </div>
+              <h2 className="text-sm font-bold text-navy">2. Draft Computation Sign-Off</h2>
+              <p className="text-xs text-text-muted leading-relaxed">
+                Before filing any GSTR-1, GSTR-3B, TDS 24Q/26Q, or ITR, we send you a clear Excel/PDF tax summary and challan figure for written confirmation.
+              </p>
+            </div>
 
-                  <div
-                    onDragOver={(e) => {
-                      e.preventDefault();
-                      setDragOver(true);
-                    }}
-                    onDragLeave={() => setDragOver(false)}
-                    onDrop={(e) => {
-                      e.preventDefault();
-                      setDragOver(false);
-                      handleSimulatedUpload("Bank_Statements_Oct_Batch.pdf");
-                    }}
-                    className={`border-2 border-dashed rounded-xl p-8 text-center transition-all ${
-                      dragOver ? "border-brand-blue bg-blue-50/50" : "border-slate-200 bg-slate-50/60"
+            <div className="bg-white rounded-2xl border border-surface-border p-6 shadow-xs space-y-2.5">
+              <div className="w-10 h-10 rounded-xl bg-teal-light text-teal flex items-center justify-center">
+                <FileCheck2 className="w-5 h-5" />
+              </div>
+              <h2 className="text-sm font-bold text-navy">3. Official Proof Archiving</h2>
+              <p className="text-xs text-text-muted leading-relaxed">
+                All filed ARN receipts, Challan 281 counterfoils, Form 27A receipts, and ITR-V acknowledgements are stored permanently in your private archive.
+              </p>
+            </div>
+          </div>
+
+          {/* Interactive Standard Document Checklists */}
+          <section className="bg-white rounded-2xl border border-surface-border p-6 sm:p-8 shadow-xs space-y-6">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-surface-border pb-4">
+              <div>
+                <h2 className="text-lg font-bold text-navy">Standard Filing Document Checklists</h2>
+                <p className="text-xs text-text-muted mt-1">
+                  Prepare these exact documents before sending your monthly, quarterly, or annual batch to your Taxoras desk.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2 text-xs font-semibold">
+                {(
+                  [
+                    { key: "gst", label: "GST Returns" },
+                    { key: "tds", label: "TDS (24Q/26Q)" },
+                    { key: "itr", label: "Income Tax (ITR)" },
+                    { key: "accounting", label: "Bookkeeping" },
+                  ] as const
+                ).map((tab) => (
+                  <button
+                    key={tab.key}
+                    type="button"
+                    onClick={() => setActiveTab(tab.key)}
+                    className={`px-3.5 py-2 rounded-xl transition-all ${
+                      activeTab === tab.key
+                        ? "bg-brand-blue text-white shadow-xs font-bold"
+                        : "bg-slate-100 text-text-muted hover:text-navy"
                     }`}
                   >
-                    <UploadCloud className="w-10 h-10 text-slate-400 mx-auto mb-2" />
-                    <p className="text-xs font-semibold text-navy">
-                      Drag and drop your statement files here, or{" "}
-                      <button
-                        type="button"
-                        onClick={() => handleSimulatedUpload(`Statement_Upload_${Date.now().toString().slice(-4)}.pdf`)}
-                        className="text-brand-blue hover:underline"
-                      >
-                        browse files
-                      </button>
-                    </p>
-                    <p className="text-[11px] text-text-muted mt-1">
-                      Supported formats: PDF, XLSX, CSV, ZIP • Bank-grade client encryption
-                    </p>
-                  </div>
-                </div>
-
-                {/* Upload History Table */}
-                <div className="bg-white rounded-2xl border border-surface-border p-6 shadow-xs">
-                  <h3 className="text-sm font-bold text-navy mb-4">Uploaded Files History</h3>
-                  <div className="space-y-2.5">
-                    {uploadedFiles.map((file, idx) => (
-                      <div
-                        key={idx}
-                        className="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-100 text-xs"
-                      >
-                        <div className="flex items-center gap-2.5 truncate mr-2">
-                          <FileText className="w-4 h-4 text-brand-blue shrink-0" />
-                          <div className="truncate">
-                            <span className="font-semibold text-navy block truncate">{file.name}</span>
-                            <span className="text-[10px] text-text-muted">{file.size} • {file.date}</span>
-                          </div>
-                        </div>
-
-                        <span
-                          className={`text-[10px] font-bold px-2 py-0.5 rounded-full shrink-0 border ${
-                            file.status === "Verified"
-                              ? "bg-emerald-50 text-emerald-700 border-emerald-200"
-                              : "bg-amber-50 text-amber-700 border-amber-200"
-                          }`}
-                        >
-                          {file.status}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-              </div>
-
-              {/* Right 5 Columns: Monthly Checklist Tracker */}
-              <div className="lg:col-span-5 space-y-6">
-                <div className="bg-white rounded-2xl border border-surface-border p-6 shadow-xs space-y-4">
-                  <h3 className="text-sm font-bold text-navy pb-3 border-b border-surface-border">
-                    Current Period Checklist (FY 26-27 Q2)
-                  </h3>
-
-                  <div className="space-y-3 text-xs">
-                    <div className="p-3 rounded-xl bg-emerald-50/50 border border-emerald-100 flex items-start gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
-                      <div>
-                        <span className="font-bold text-navy block">Sales Invoice Register</span>
-                        <p className="text-text-muted text-[11px]">Submitted & matched with e-Way bill summaries.</p>
-                      </div>
-                    </div>
-
-                    <div className="p-3 rounded-xl bg-emerald-50/50 border border-emerald-100 flex items-start gap-2.5">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />
-                      <div>
-                        <span className="font-bold text-navy block">Bank Statements (PDF / Excel)</span>
-                        <p className="text-text-muted text-[11px]">Reconciled against cash book entries.</p>
-                      </div>
-                    </div>
-
-                    <div className="p-3 rounded-xl bg-amber-50/50 border border-amber-100 flex items-start gap-2.5">
-                      <AlertCircle className="w-4 h-4 text-amber-600 mt-0.5 shrink-0" />
-                      <div>
-                        <span className="font-bold text-navy block">Vendor Purchase Bills (Batch 2)</span>
-                        <p className="text-text-muted text-[11px]">Awaiting 4 vendor bills to finalize GSTR-2B credit claims.</p>
-                      </div>
-                    </div>
-
-                    <div className="p-3 rounded-xl bg-slate-50 border border-slate-100 flex items-start gap-2.5">
-                      <Clock className="w-4 h-4 text-text-muted mt-0.5 shrink-0" />
-                      <div>
-                        <span className="font-bold text-navy block">TDS Challan Counterfoils (Challan 281)</span>
-                        <p className="text-text-muted text-[11px]">Scheduled for verification before 7th of next month.</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div className="p-3 rounded-xl bg-blue-50/60 border border-blue-100 text-[11px] text-text-muted flex items-start gap-2">
-                    <ShieldCheck className="w-4 h-4 text-brand-blue shrink-0 mt-0.5" />
-                    <span>
-                      Files uploaded here are stored in isolated encrypted cloud buckets and accessible only to your authorized compliance team.
-                    </span>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-          )}
-
-          {/* Tab 2: Active Engagement Status */}
-          {activeTab === "status" && (
-            <div className="bg-white rounded-2xl border border-surface-border p-6 sm:p-8 shadow-xs space-y-6 max-w-4xl mx-auto">
-              <h3 className="text-lg font-bold text-navy pb-3 border-b border-surface-border">
-                Live Compliance Status Tracker
-              </h3>
-
-              <div className="space-y-4">
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
-                  <div>
-                    <span className="text-[10px] font-bold text-teal bg-teal-light px-2 py-0.5 rounded uppercase">
-                      GSTR-1 Return
-                    </span>
-                    <h4 className="font-bold text-navy text-sm mt-1">Outward Supplies Return (September 2026)</h4>
-                    <p className="text-text-muted text-[11px]">ARN: AA0709260194827 • Filed on 10-Oct-2026 via OTP</p>
-                  </div>
-                  <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200 self-start sm:self-auto">
-                    Successfully Filed
-                  </span>
-                </div>
-
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
-                  <div>
-                    <span className="text-[10px] font-bold text-brand-blue bg-blue-50 px-2 py-0.5 rounded uppercase">
-                      GSTR-3B Summary
-                    </span>
-                    <h4 className="font-bold text-navy text-sm mt-1">Monthly Tax & ITC Settlement (September 2026)</h4>
-                    <p className="text-text-muted text-[11px]">2B reconciliation complete (₹1,48,250 ITC claimed). Draft challan sent for sign-off.</p>
-                  </div>
-                  <span className="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-1 rounded-full border border-blue-200 self-start sm:self-auto">
-                    Awaiting Client Approval
-                  </span>
-                </div>
-
-                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
-                  <div>
-                    <span className="text-[10px] font-bold text-purple-700 bg-purple-50 px-2 py-0.5 rounded uppercase">
-                      TDS Form 26Q
-                    </span>
-                    <h4 className="font-bold text-navy text-sm mt-1">Q2 Non-Salary Withholding Tax Return</h4>
-                    <p className="text-text-muted text-[11px]">Deductee PAN master validated with zero FVU format errors.</p>
-                  </div>
-                  <span className="text-xs font-bold text-purple-700 bg-purple-50 px-3 py-1 rounded-full border border-purple-200 self-start sm:self-auto">
-                    In Progress
-                  </span>
-                </div>
+                    {tab.label}
+                  </button>
+                ))}
               </div>
             </div>
-          )}
 
-          {/* Tab 3: Deliverables & Acknowledgements */}
-          {activeTab === "deliverables" && (
-            <div className="bg-white rounded-2xl border border-surface-border p-6 sm:p-8 shadow-xs space-y-6 max-w-4xl mx-auto">
-              <div className="flex items-center justify-between pb-3 border-b border-surface-border">
-                <div>
-                  <h3 className="text-lg font-bold text-navy">Government Acknowledgements & Certificates</h3>
-                  <p className="text-xs text-text-muted">Download official proofs and certificates archived by our team</p>
-                </div>
+            <div className="space-y-4">
+              <div>
+                <h3 className="text-base font-bold text-navy">{currentChecklist.title}</h3>
+                <p className="text-xs text-text-muted mt-0.5">{currentChecklist.subtitle}</p>
               </div>
 
-              <div className="space-y-3 text-xs">
-                {[
-                  {
-                    title: "GSTR-1 Official Filing Acknowledgement (September 2026)",
-                    type: "Form GSTR-1 ARN Receipt",
-                    date: "10-Oct-2026",
-                    size: "420 KB"
-                  },
-                  {
-                    title: "GST Registration Certificate (Form GST REG-06)",
-                    type: "Permanent GSTIN Certificate",
-                    date: "14-May-2025",
-                    size: "1.2 MB"
-                  },
-                  {
-                    title: "MSME Udyam Registration Certificate",
-                    type: "Ministry of MSME Permanent Certificate",
-                    date: "22-Jun-2025",
-                    size: "890 KB"
-                  },
-                  {
-                    title: "Form 27A TDS Quarterly Filing Provisional Receipt (Q1)",
-                    type: "Protean / TIN-FC Receipt",
-                    date: "28-Jul-2026",
-                    size: "340 KB"
-                  }
-                ].map((item, idx) => (
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {currentChecklist.items.map((item) => (
                   <div
-                    key={idx}
-                    className="flex items-center justify-between p-4 rounded-xl bg-slate-50 border border-slate-100 hover:border-brand-blue transition-all"
+                    key={item.label}
+                    className="p-4 rounded-xl bg-slate-50 border border-surface-border flex items-start gap-3"
                   >
-                    <div className="flex items-center gap-3">
-                      <div className="w-9 h-9 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-brand-blue">
-                        <FileCheck2 className="w-5 h-5" />
-                      </div>
-                      <div>
-                        <h4 className="font-bold text-navy">{item.title}</h4>
-                        <span className="text-[11px] text-text-muted">{item.type} • {item.date}</span>
-                      </div>
+                    <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <div>
+                      <p className="text-xs font-bold text-navy">{item.label}</p>
+                      <p className="text-xs text-text-muted mt-1 leading-relaxed">{item.detail}</p>
                     </div>
-
-                    <button
-                      type="button"
-                      onClick={() => alert(`Initiating download for ${item.title}`)}
-                      className="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-blue hover:text-brand-blue-hover bg-white px-3 py-1.5 rounded-lg border border-surface-border shadow-2xs"
-                    >
-                      <Download className="w-3.5 h-3.5" />
-                      <span>Download</span>
-                    </button>
                   </div>
                 ))}
               </div>
             </div>
-          )}
+          </section>
 
+          {/* Direct Support & Security Links */}
+          <section className="bg-slate-50 rounded-2xl border border-surface-border p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+            <div className="space-y-2 max-w-xl">
+              <div className="flex items-center gap-2 text-xs font-bold text-brand-blue uppercase tracking-wider">
+                <ShieldCheck className="w-4 h-4" />
+                <span>Existing Client Support Channels</span>
+              </div>
+              <p className="text-xs sm:text-sm text-text-muted leading-relaxed">
+                Need a fresh folder link, lost a previous financial year&apos;s ARN receipt, or want to review our confidentiality standards? Reach our New Delhi compliance desk directly.
+              </p>
+              <div className="flex flex-wrap gap-4 pt-1 text-xs font-semibold text-navy">
+                <a href={siteConfig.links.phoneUrl} className="inline-flex items-center gap-1.5 hover:text-brand-blue">
+                  <Phone className="w-3.5 h-3.5 text-brand-blue" />
+                  <span>{siteConfig.contact.phoneFormatted}</span>
+                </a>
+                <a href={siteConfig.links.emailUrl} className="inline-flex items-center gap-1.5 hover:text-brand-blue">
+                  <Mail className="w-3.5 h-3.5 text-brand-blue" />
+                  <span>{siteConfig.contact.email}</span>
+                </a>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap gap-3 shrink-0">
+              <Link
+                href="/document-security"
+                className="text-xs font-semibold bg-white border border-surface-border hover:border-brand-blue text-navy px-4 py-2.5 rounded-xl transition-colors"
+              >
+                Document Security Policy
+              </Link>
+              <Link
+                href="/tools"
+                className="text-xs font-semibold bg-brand-blue hover:bg-brand-blue-hover text-white px-4 py-2.5 rounded-xl transition-colors"
+              >
+                Free GST &amp; TDS Calculators
+              </Link>
+            </div>
+          </section>
         </div>
       </main>
 

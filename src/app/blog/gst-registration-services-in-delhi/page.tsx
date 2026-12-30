@@ -375,7 +375,7 @@ export default function GstRegistrationDelhiPage() {
             </div>
 
             <p className="text-[11px] text-amber-200 bg-amber-950/40 p-3 rounded-xl border border-amber-600/40 leading-relaxed">
-              <strong className="text-white">Co-Working Spaces in Connaught Place &amp; South Delhi:</strong> Delhi GST wards strictly examine desk allotment letters and NOCs from primary co-working operators. Taxoras ensures all paperwork passes trade tax scrutiny seamlessly.
+              <strong className="text-white">Co-Working Spaces in Connaught Place &amp; South Delhi:</strong> Delhi GST wards strictly examine desk allotment letters and NOCs from primary co-working operators. Taxoras pre-checks all paperwork so your application clears trade tax scrutiny without REG-03 back-and-forth.
             </p>
           </section>
 

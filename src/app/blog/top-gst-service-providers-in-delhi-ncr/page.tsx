@@ -357,7 +357,31 @@ export default function TopGstServiceProvidersInDelhiNcrPage() {
             "name": "What are the monthly GST return filing charges for Delhi NCR businesses?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "At Taxoras, monthly GST retainers start from ₹499/month for businesses with up to 50 invoices, including both GSTR-1 and GSTR-3B filing plus full GSTR-2B purchase matching."
+              "text": "At Taxoras, monthly GST retainers start from ₹499/month (Nil ₹299/mo) for businesses with up to 50 invoices, including both GSTR-1 and GSTR-3B filing plus full GSTR-2B purchase matching."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the intra-state E-Way Bill limit in Delhi vs Noida (UP) and Gurugram (Haryana)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Within Delhi NCT, the intra-state E-Way Bill limit is ₹1,00,000. Inside Uttar Pradesh (Noida/Ghaziabad) and Haryana (Gurugram/Faridabad), the intra-state limit is ₹50,000. Any cross-border dispatch across Delhi–UP–Haryana requires an inter-state E-Way Bill above ₹50,000."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I file Delhi GST returns online without visiting a local GST ward office?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. 100% of routine GSTR-1, GSTR-3B, GSTR-9, and RFD-11 LUT filings happen digitally on gst.gov.in via OTP/EVC or DSC—no physical ward visit is needed."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How fast can Taxoras onboard a Delhi, Noida, or Gurugram business?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Onboarding takes 24 to 48 hours after sharing your GSTIN/documents into your private encrypted folder, with transparent upfront pricing and written draft sign-off before every submission."
             }
           }
         ]
@@ -572,23 +596,42 @@ export default function TopGstServiceProvidersInDelhiNcrPage() {
             </h2>
             <div className="space-y-3 text-xs">
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-                <h4 className="font-bold text-navy">Can I file Delhi GST returns online without visiting the department?</h4>
-                <p className="text-text-muted">Yes, 100% of GST filings (GSTR-1, GSTR-3B, GSTR-9) and tax payments are conducted online via the GST Common Portal. Taxoras manages the complete digital process remotely.</p>
+                <h4 className="font-bold text-navy">How does cross-border Delhi NCR GST work between Delhi, Noida, and Gurgaon?</h4>
+                <p className="text-text-muted">Delhi (07), Uttar Pradesh (09), and Haryana (06) are distinct GST jurisdictions. Supplies moving across state borders attract IGST and require an inter-state E-Way Bill above ₹50,000.</p>
               </div>
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
-                <h4 className="font-bold text-navy">How quickly can Taxoras onboard my Delhi business?</h4>
-                <p className="text-text-muted">Onboarding takes 24 to 48 hours following document upload to your secure cloud folder and introduction to your designated compliance manager.</p>
+                <h4 className="font-bold text-navy">What is the intra-state E-Way Bill limit in Delhi vs Noida and Gurugram?</h4>
+                <p className="text-text-muted">Inside Delhi NCT, the intra-state E-Way Bill limit is ₹1,00,000. Inside UP (Noida/Ghaziabad) and Haryana (Gurugram/Faridabad), the intra-state limit is ₹50,000.</p>
+              </div>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                <h4 className="font-bold text-navy">Can Delhi startups register GST on co-working space addresses?</h4>
+                <p className="text-text-muted">Yes—provided you submit the operator&apos;s Rent Agreement, utility bill, signed NOC, and specific desk/cabin allotment letter so state ward officers approve Form REG-01 cleanly.</p>
+              </div>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                <h4 className="font-bold text-navy">What are the monthly GST return filing charges in Delhi NCR?</h4>
+                <p className="text-text-muted">Taxoras monthly GST retainers start at ₹499/month (Nil ₹299/mo) covering GSTR-1, GSTR-3B, and 100% GSTR-2B purchase matching.</p>
+              </div>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                <h4 className="font-bold text-navy">Can I file Delhi GST returns online without visiting the department?</h4>
+                <p className="text-text-muted">Yes, 100% of GST filings (GSTR-1, GSTR-3B, GSTR-9) and tax payments are conducted online via gst.gov.in. Taxoras manages the complete digital workflow remotely.</p>
+              </div>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                <h4 className="font-bold text-navy">How quickly can Taxoras onboard my Delhi NCR business?</h4>
+                <p className="text-text-muted">Onboarding takes 24 to 48 hours after sharing your GSTIN and invoices into your private encrypted folder, with written draft sign-off before every submission.</p>
               </div>
             </div>
+            <p className="text-[11px] text-text-muted pt-2 border-t border-slate-100">
+              Verified by Taxoras Compliance Research Desk against <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer" className="text-brand-blue underline">gst.gov.in</a> and <a href="https://www.cbic.gov.in/" target="_blank" rel="noopener noreferrer" className="text-brand-blue underline">cbic.gov.in</a>. Read our <Link href="/editorial-policy" className="text-brand-blue underline">Editorial Policy</Link>.
+            </p>
           </section>
 
           {/* CTA Box */}
           <section className="bg-[#120D0A] text-white rounded-2xl p-8 sm:p-10 border border-[#2E221B] text-center space-y-4">
             <h2 className="text-xl sm:text-2xl font-extrabold text-white">
-              Get Reliable, CA-Reviewed GST Compliance for Your Delhi NCR Business
+              Get Specialist-Reviewed GST Compliance for Your Delhi NCR Business
             </h2>
             <p className="text-xs sm:text-sm text-slate-400 max-w-2xl mx-auto">
-              Protect your business from late fees and input tax credit mismatches. Fixed retainers starting from ₹499/month.
+              Protect your business from late fees and input tax credit mismatches. Fixed retainers starting from ₹499/month (Nil ₹299/mo).
             </p>
             <div className="pt-2 flex flex-wrap justify-center gap-3">
               <Link

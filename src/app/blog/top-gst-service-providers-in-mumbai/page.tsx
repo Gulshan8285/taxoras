@@ -358,7 +358,31 @@ export default function TopGstServiceProvidersInMumbaiPage() {
             "name": "Can freelance media professionals in Andheri register for GST easily?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Freelancers earning over ₹20 Lakhs annually (or doing inter-state client contracts) require GST registration. Taxoras completes the process digitally with Aadhaar authentication in 3 to 7 working days."
+              "text": "Yes. Freelancers earning over ₹20 Lakhs annually (or doing inter-state client contracts) require GST registration. Taxoras completes Form REG-01 digitally with Aadhaar authentication, typically approved within 7 working days once premises NOC/utility bills are verified."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the intra-state E-Way Bill limit in Mumbai and Maharashtra?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For intra-state movement within Maharashtra (such as Mumbai to Pune, Thane, Navi Mumbai, or Nashik), an E-Way Bill is mandatory above ₹1,00,000 consignment value. Inter-state dispatches outside Maharashtra follow the national ₹50,000 threshold."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the monthly GST late fee in Maharashtra?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Under Section 47 of the CGST/MGST Act, late filing attracts ₹50 per day (₹25 CGST + ₹25 SGST) for returns with tax liability and ₹20 per day for Nil returns, subject to turnover-based maximum caps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does Taxoras help Mumbai firms avoid DRC-01B and DRC-01C mismatch notices?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Before uploading GSTR-3B every month, our desk reconciles outward sales against GSTR-1 and matches 100% of vendor bills against portal-generated GSTR-2B—flagging missing supplier filings early so automated ITC mismatch intimations do not trigger."
             }
           }
         ]
@@ -578,23 +602,42 @@ export default function TopGstServiceProvidersInMumbaiPage() {
             </h2>
             <div className="space-y-3 text-xs">
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                <h4 className="font-bold text-navy">How much does GST return filing cost in Mumbai per month?</h4>
+                <p className="text-text-muted">Monthly GST retainers in Mumbai range from ₹499/month (Taxoras all-inclusive with 100% GSTR-2B matching, Nil ₹299/mo) up to ₹5,000–₹15,000/month for traditional South Mumbai practices.</p>
+              </div>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                <h4 className="font-bold text-navy">Do Mumbai businesses need Professional Tax (PT) registration alongside GST?</h4>
+                <p className="text-text-muted">Yes. Maharashtra mandates PTEC (for the business/proprietor, ₹2,500/year) and PTRC (for deducting monthly PT from salaried employees earning above statutory slabs) via mahagst.gov.in.</p>
+              </div>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                <h4 className="font-bold text-navy">What is the intra-state E-Way Bill limit in Mumbai and Maharashtra?</h4>
+                <p className="text-text-muted">Within Maharashtra (Mumbai to Pune, Thane, Navi Mumbai, Nagpur), an E-Way Bill is mandatory above ₹1,00,000 consignment value; inter-state dispatches follow the ₹50,000 national rule.</p>
+              </div>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                <h4 className="font-bold text-navy">Can freelance media professionals in Andheri or Bandra register using a residential address?</h4>
+                <p className="text-text-muted">Yes. Independent producers, editors, and consultants can register with a residential electricity bill plus Rent Agreement or family Owner NOC without needing a commercial office lease.</p>
+              </div>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
                 <h4 className="font-bold text-navy">What is the monthly GST late fee in Maharashtra?</h4>
-                <p className="text-text-muted">Late fee under Section 47 is ₹50 per day (₹25 CGST + ₹25 SGST) for taxable returns and ₹20 per day for Nil returns, capped at ₹5,000 per return.</p>
+                <p className="text-text-muted">Late fee under Section 47 is ₹50 per day (₹25 CGST + ₹25 SGST) for taxable returns and ₹20 per day for Nil returns, subject to CBIC turnover-based maximum caps.</p>
               </div>
               <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
                 <h4 className="font-bold text-navy">How does Taxoras help avoid GST DRC-01B and DRC-01C notices?</h4>
-                <p className="text-text-muted">We reconcile your outward sales vs GSTR-1, and 100% of your supplier invoices in GSTR-2B before filing Form GSTR-3B, ensuring zero departmental auto-notices.</p>
+                <p className="text-text-muted">We reconcile your outward sales vs GSTR-1 and 100% of supplier invoices in GSTR-2B before filing Form GSTR-3B, catching missing vendor filings before portal auto-notices trigger.</p>
               </div>
             </div>
+            <p className="text-[11px] text-text-muted pt-2 border-t border-slate-100">
+              Verified by Taxoras Compliance Research Desk against <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer" className="text-brand-blue underline">gst.gov.in</a> and <a href="https://mahagst.gov.in/" target="_blank" rel="noopener noreferrer" className="text-brand-blue underline">mahagst.gov.in</a>. Read our <Link href="/editorial-policy" className="text-brand-blue underline">Editorial Policy</Link>.
+            </p>
           </section>
 
           {/* CTA Box */}
           <section className="bg-[#120D0A] text-white rounded-2xl p-8 sm:p-10 border border-[#2E221B] text-center space-y-4">
             <h2 className="text-xl sm:text-2xl font-extrabold text-white">
-              Get Reliable, CA-Reviewed GST Compliance for Your Mumbai Business
+              Get Specialist-Reviewed GST Compliance for Your Mumbai Business
             </h2>
             <p className="text-xs sm:text-sm text-slate-400 max-w-2xl mx-auto">
-              Join hundreds of Mumbai MSMEs, e-commerce sellers, and consultants who save time and avoid penalties with Taxoras. Fixed retainers starting from ₹499/month.
+              Transparent, human-verified GSTR-1, GSTR-3B, and 100% GSTR-2B reconciliation for Mumbai MSMEs, e-commerce sellers, and agencies. Fixed retainers starting from ₹499/month (Nil ₹299/mo).
             </p>
             <div className="pt-2 flex flex-wrap justify-center gap-3">
               <Link

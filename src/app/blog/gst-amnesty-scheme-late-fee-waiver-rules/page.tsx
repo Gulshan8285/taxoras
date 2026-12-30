@@ -422,7 +422,7 @@ export default function GstAmnestySchemePage() {
                 Get Your Backlog Cleared with Minimum Statutory Late Fees
               </h2>
               <p className="text-xs sm:text-sm text-[#DDD0C5] leading-relaxed">
-                Connect with our senior GST compliance coordinator. We will review your portal ARN history, calculate your exact net cash tax and capped late fee, and file your returns seamlessly.
+                Connect with our senior GST compliance coordinator. We will review your portal ARN history, calculate your exact net cash tax and capped late fee, and complete your filings cleanly.
               </p>
             </div>
 

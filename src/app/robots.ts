@@ -8,11 +8,13 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/portal/session", "/admin"],
+        disallow: ["/api/", "/portal", "/admin"],
       },
       {
         userAgent: [
           "Googlebot",
+          "Mediapartners-Google",
+          "Google-Display-Ads-Bot",
           "Bingbot",
           "OAI-SearchBot",
           "GPTBot",
@@ -31,7 +33,7 @@ export default function robots(): MetadataRoute.Robots {
           "AhrefsBot",
         ],
         allow: "/",
-        disallow: ["/api/", "/admin", "/portal/session"],
+        disallow: ["/api/", "/admin", "/portal"],
       },
     ],
     sitemap: [`${baseUrl}/sitemap.xml`],

@@ -11,22 +11,25 @@ import {
   ArrowRight,
   Check,
   Phone,
-  Sparkles
+  Sparkles,
+  BookOpenCheck,
+  AlertTriangle,
+  FileText,
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Online GST, TCS & Accounts Reconciliation Services (₹499+)",
+  title: "Online GST, TCS & Accounts Reconciliation Services India (₹499+ | 2027)",
   description:
-    "Managed accounts reconciliation services in India: GSTR-2B purchase matching, e-commerce TCS reconciliation (GSTR-8), Bank BRS, 26AS/AIS & state E-Way Bill limits (Rajasthan ₹1L/₹2L).",
+    "Practical 2027 guide to 5-way accounts reconciliation in India: GSTR-2B ITC matching, Amazon/Flipkart Section 52 GST TCS & 194-O TDS recovery, Bank BRS, Section 43B(h) MSME checks & state E-Way Bill limits.",
   keywords: [
     "reconciliation services",
     "accounts reconciliation services",
     "online reconciliation system",
-    "tcs reconciliation",
+    "tcs reconciliation amazon flipkart",
     "bank reconciliation services",
     "eway bill limit in rajasthan",
-    "eway bill rules",
-    "gstr 2b purchase reconciliation"
+    "gstr 2b purchase reconciliation",
+    "section 194-o ecommerce tds",
   ],
   alternates: {
     canonical: "https://www.taxoras.online/blog/gst-tds-tcs-accounts-reconciliation-services-india",
@@ -34,18 +37,18 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Online Accounts, GSTR-2B, E-Commerce TCS & Bank Reconciliation Services India (2027) | Taxoras",
     description:
-      "End-to-end reconciliation services for Indian MSMEs & e-commerce sellers: GSTR-2B ITC, Amazon/Flipkart Section 52 TCS, 26AS vs Books, Bank BRS & state E-Way Bill limits.",
+      "How Indian MSMEs and Amazon/Flipkart sellers recover stuck Section 52 GST TCS, reconcile GSTR-2B, clean up Tally/Zoho BRS, and match E-Way Bills with GSTR-1.",
     url: "https://www.taxoras.online/blog/gst-tds-tcs-accounts-reconciliation-services-india",
     type: "article",
     publishedTime: "2026-12-10T09:00:00+05:30",
-    modifiedTime: "2026-12-29T11:30:00+05:30",
+    modifiedTime: "2026-12-30T10:00:00+05:30",
     authors: ["Taxoras Compliance Research Desk"],
     images: [{ url: "https://www.taxoras.online/opengraph-image", width: 1200, height: 630, alt: "Accounts GST TCS and Bank Reconciliation Services India" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "Online GST, TCS & Accounts Reconciliation India (2027)",
-    description: "GSTR-2B, Amazon/Flipkart TCS, Bank BRS & 26AS reconciliation from ₹799–₹999/mo.",
+    description: "Worked Amazon/Flipkart TCS credit recovery, GSTR-2B matching, Bank BRS & E-Way Bill reconciliation.",
     images: ["https://www.taxoras.online/opengraph-image"],
   },
 };
@@ -56,10 +59,10 @@ export default function AccountsTcsReconciliationGuidePage() {
   const FAQS = [
     {
       "@type": "Question",
-      "name": "What does accounts and tax reconciliation cover for an Indian business?",
+      "name": "What are the five monthly reconciliations every Indian business should perform?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Complete business reconciliation covers five pillars: (1) Bank Reconciliation Statement (BRS) matching bank feeds with Tally/Zoho cash books, (2) GSTR-2B vs Purchase Register matching for 100% eligible ITC, (3) E-Commerce Section 52 GST TCS & Section 194-O TDS reconciliation across Amazon/Flipkart/Meesho settlements, (4) Form 26AS & AIS vs Revenue reconciliation, and (5) Debtors/Creditors aging with Section 43B(h) 45-day MSME tracking."
+        "text": "A reliable monthly close covers five checks: (1) Bank Reconciliation Statement (BRS) matching current account and Razorpay/UPI gateway settlements against Tally/Zoho, (2) GSTR-2B vs Purchase Register matching for Section 16(2)(aa) ITC, (3) E-Commerce Section 52 GST TCS (0.5%) & Section 194-O Income Tax TDS (0.1%) matching, (4) Form 26AS/AIS vs revenue books, and (5) Debtors/Creditors aging including Section 43B(h) 45-day MSME payment tracking."
       }
     },
     {
@@ -67,15 +70,55 @@ export default function AccountsTcsReconciliationGuidePage() {
       "name": "How does GST TCS reconciliation work for Amazon, Flipkart, and Meesho sellers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Marketplace operators collect 0.5% GST TCS (0.25% CGST + 0.25% SGST, or 0.5% IGST) under Section 52 and report it in GSTR-8. Sellers must reconcile marketplace MTR/tax reports against the 'TDS and TCS Credit Received' tile on gst.gov.in every month; once accepted, the TCS amount credits directly into your GST Electronic Cash Ledger to pay GSTR-3B tax."
+        "text": "E-commerce operators collect 0.5% GST TCS (0.25% CGST + 0.25% SGST for intra-state, or 0.5% IGST for inter-state) on net taxable supplies under Section 52 and report it in GSTR-8 by the 10th of the next month. Sellers must log in to gst.gov.in > Returns > TDS and TCS Credit Received, verify against marketplace MTR reports, accept matching rows, and file—which instantly credits cash into your GST Electronic Cash Ledger."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the E-Way Bill limit in Rajasthan vs all-India rules?",
+      "name": "What is the difference between Section 52 GST TCS (0.5%) and Section 194-O TDS (0.1%) for online sellers?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "For inter-state movement across India, an E-Way Bill is mandatory above ₹50,000 consignment value under Rule 138. Within Rajasthan (intra-state), the threshold is ₹1,00,000 for inter-city movement between districts, and ₹2,00,000 for intra-city movement within the same municipal limit (excluding specified goods such as tobacco, pan masala, wood, and iron/steel)."
+        "text": "Section 52 GST TCS (reduced from 1% to 0.5% via Notification 15/2024-CT) is collected under GST law and credited to your GST Cash Ledger on gst.gov.in to offset monthly GSTR-3B tax. Section 194-O TDS (reduced from 1% to 0.1% effective October 2024) is deducted under the Income Tax Act on gross sales and appears in your Form 26AS / AIS on incometax.gov.in to offset annual ITR tax."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if a seller forgets to claim GST TCS Credit Received on gst.gov.in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Unlike GSTR-2B ITC, GST TCS does not automatically enter your Electronic Cash Ledger until you explicitly open the 'TDS and TCS Credit Received' return on gst.gov.in, accept the rows, and submit with OTP/EVC. Leaving it unclaimed means paying extra cash out of pocket every month in GSTR-3B while thousands of rupees sit idle on the portal."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the E-Way Bill limit in Rajasthan compared to other major states?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For inter-state movement anywhere in India, an E-Way Bill is mandatory above ₹50,000 consignment value under Rule 138. Within Rajasthan (intra-state), the threshold is ₹1,00,000 for movement between different cities/districts and ₹2,00,000 for intra-city movement within the same municipal limit (except specified items like tobacco, pan masala, wood, and iron/steel)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why should E-Way Bill dispatches be reconciled with GSTR-1 every month?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "GSTN's automated analytics compare outward E-Way Bills generated on ewaybillgst.gov.in with sales declared in GSTR-1. Uncancelled duplicate E-Way Bills, rejected shipments, or missed delivery-challan tagging frequently trigger automated DRC-01B or ASMT-10 scrutiny notices if left unreconciled."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does Section 43B(h) impact creditors reconciliation at year-end?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under Section 43B(h) of the Income Tax Act, payments due to registered Micro and Small enterprises (holding a valid Udyam certificate) that remain unpaid beyond 45 days (or 15 days without a written agreement) as of 31 March are disallowed as a business expense in that year—directly increasing your taxable profit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does Taxoras charge for monthly GST, Bank BRS & E-Commerce TCS reconciliation?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "100% GSTR-2B purchase reconciliation is built into our ₹499/month active GST filing plan. Dedicated Bank Reconciliation (BRS), Tally/Zoho bookkeeping, Debtors/Creditors 43B(h) tracking, and Amazon/Flipkart TCS + 194-O reconciliation start at ₹999/month."
       }
     }
   ];
@@ -89,12 +132,12 @@ export default function AccountsTcsReconciliationGuidePage() {
         "isPartOf": { "@type": "WebPage", "@id": articleUrl },
         "headline": "Online Accounts, GSTR-2B, E-Commerce TCS & Bank Reconciliation Services in India (2027)",
         "description":
-          "Comprehensive guide to online accounts reconciliation, Amazon/Flipkart Section 52 TCS credit claiming, Bank BRS, Form 26AS matching, and state E-Way Bill limits.",
+          "Practical 5-way reconciliation guide for Indian MSMEs and e-commerce sellers: GSTR-2B ITC, Amazon/Flipkart Section 52 TCS & 194-O TDS, Bank BRS, Section 43B(h) & E-Way Bill limits.",
         "image": "https://www.taxoras.online/opengraph-image",
         "datePublished": "2026-12-10T09:00:00+05:30",
-        "dateModified": "2026-12-29T11:30:00+05:30",
+        "dateModified": "2026-12-30T10:00:00+05:30",
         "mainEntityOfPage": articleUrl,
-        "author": { "@type": "Organization", "name": "Taxoras Compliance Research Desk", "url": "https://www.taxoras.online" },
+        "author": { "@type": "Organization", "name": "Taxoras Compliance Research Desk", "url": "https://www.taxoras.online/editorial-policy" },
         "publisher": {
           "@type": "Organization",
           "name": "Taxoras Advisory & Compliance",
@@ -146,7 +189,7 @@ export default function AccountsTcsReconciliationGuidePage() {
               </span>
               <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#2A1E15] border border-[#3D2B1F] text-xs text-[#C5A880]">
                 <Clock className="w-3 h-3" />
-                7 min read
+                10 min read • Updated Dec 2026
               </span>
             </div>
 
@@ -154,12 +197,13 @@ export default function AccountsTcsReconciliationGuidePage() {
               Online Accounts, GSTR-2B, E-Commerce TCS &amp; Bank Reconciliation Services in India (2027)
             </h1>
             <p className="text-sm sm:text-base text-[#D4A373] leading-relaxed">
-              Eliminate unclaimed GST cash ledger TCS, lost GSTR-2B credits, bank book variances, and E-Way Bill dispatch mismatches with structured monthly reconciliation starting at ₹799–₹999/month.
+              Most cash leaks in Indian SMEs and Amazon/Flipkart stores don&apos;t come from low sales—they come from unreconciled books: unclaimed GST TCS sitting on gst.gov.in, suppliers who didn&apos;t file GSTR-1, payment gateway settlements stuck in suspense accounts, and E-Way Bills that don&apos;t match GSTR-1.
             </p>
           </div>
         </section>
 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 space-y-10">
+          {/* 5-Way Table */}
           <section className="bg-[#1C140E] border-2 border-emerald-600/40 rounded-2xl p-6 sm:p-7 shadow-lg space-y-3">
             <div className="flex items-center gap-2.5">
               <ShieldCheck className="w-5 h-5 text-emerald-400" />
@@ -172,8 +216,8 @@ export default function AccountsTcsReconciliationGuidePage() {
                 <thead className="bg-[#241912] text-amber-300 uppercase text-[11px] font-bold border-b border-[#3D2B1F]">
                   <tr>
                     <th className="p-3">Reconciliation Type</th>
-                    <th className="p-3">What Is Matched</th>
-                    <th className="p-3">Taxoras Starting Fee</th>
+                    <th className="p-3">Exact Datasets Matched</th>
+                    <th className="p-3">Taxoras 2027 Starting Fee</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-[#2E1F16] bg-[#18110C]">
@@ -184,12 +228,12 @@ export default function AccountsTcsReconciliationGuidePage() {
                   </tr>
                   <tr>
                     <td className="p-3 font-bold text-amber-200">2. E-Commerce TCS &amp; 194-O</td>
-                    <td className="p-3 text-[#C5A880]">Amazon/Flipkart MTR vs GSTR-8 TCS &amp; Form 26AS 194-O TDS</td>
+                    <td className="p-3 text-[#C5A880]">Amazon/Flipkart MTR vs GSTR-8 TCS (0.5%) &amp; 26AS 194-O (0.1%)</td>
                     <td className="p-3 text-emerald-400 font-bold">From ₹999/mo</td>
                   </tr>
                   <tr>
                     <td className="p-3 font-bold text-amber-200">3. Bank Reconciliation (BRS)</td>
-                    <td className="p-3 text-[#C5A880]">Current account statements, UPI/razorpay settlements vs Tally/Zoho</td>
+                    <td className="p-3 text-[#C5A880]">Bank statements, Razorpay/Cashfree/UPI payouts vs Tally/Zoho</td>
                     <td className="p-3 text-emerald-400 font-bold">From ₹999/mo</td>
                   </tr>
                   <tr>
@@ -200,20 +244,51 @@ export default function AccountsTcsReconciliationGuidePage() {
                   <tr>
                     <td className="p-3 font-bold text-amber-200">5. E-Way Bill vs GSTR-1 Sales</td>
                     <td className="p-3 text-[#C5A880]">ewaybillgst.gov.in dispatches vs outward B2B invoices</td>
-                    <td className="p-3 text-emerald-400 font-bold">Included in Standard ₹1,499/mo</td>
+                    <td className="p-3 text-emerald-400 font-bold">Included in Monthly Accounting</td>
                   </tr>
                 </tbody>
               </table>
             </div>
           </section>
 
-          {/* E-way Bill State Limits Table (Rajasthan + Major States) */}
+          {/* Section 1: Worked E-Commerce TCS & 194-O Example */}
           <section className="space-y-4">
             <h2 className="text-xl sm:text-2xl font-bold text-[#FAF4EF]">
-              E-Way Bill Threshold Limits (Rajasthan ₹1L / ₹2L Rule vs Major Indian States)
+              1. Worked Example: Recovering Stuck Money for an Amazon / Flipkart Seller
             </h2>
             <p className="text-xs sm:text-sm text-[#D4A373] leading-relaxed">
-              Before closing monthly sales reconciliation, always match E-Way Bill portal dispatches with GSTR-1. Note how intrastate limits differ across key trading states:
+              Consider a D2C apparel or home-decor seller doing <strong>₹10,00,000/month</strong> in net taxable sales (excluding returns and GST) across Amazon and Flipkart. Every single month, marketplaces withhold two separate taxes before transferring payouts to your bank:
+            </p>
+            <div className="bg-[#1C140E] border border-[#3D2B1F] rounded-2xl p-5 sm:p-6 space-y-3 text-xs sm:text-sm">
+              <div className="flex items-center gap-2 font-bold text-emerald-300">
+                <FileText className="w-4 h-4" />
+                <span>Monthly Marketplace Tax Credits on ₹10,00,000 Net Taxable Sales</span>
+              </div>
+              <ul className="list-disc pl-5 space-y-2 text-[#FAF4EF]/90">
+                <li><strong>Section 52 GST TCS (0.5%):</strong> ₹5,000/month = <strong>₹60,000/year</strong> deposited by Amazon/Flipkart under GSTR-8. You must open <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer" className="text-amber-300 underline">gst.gov.in</a> → Returns → <em>TDS and TCS Credit Received</em> → Accept &amp; File with OTP so the ₹5,000 drops straight into your GST Cash Ledger to pay GSTR-3B.</li>
+                <li><strong>Section 194-O Income Tax TDS (0.1%):</strong> ~₹1,000/month = <strong>₹12,000/year</strong> on gross sales, visible inside Form 26AS / AIS on <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer" className="text-amber-300 underline">incometax.gov.in</a>. Claim it in ITR-3/ITR-4 to cut income tax or take a refund.</li>
+                <li><strong>Marketplace Commission &amp; Shipping GST Invoices:</strong> Marketplaces charge 18% GST on referral, closing, and Easy Ship/FBA fees. Matching those monthly tax invoices against GSTR-2B routinely saves another ₹18,000–₹35,000/month in Input Tax Credit.</li>
+              </ul>
+            </div>
+          </section>
+
+          {/* Section 2: Bank BRS & Section 43B(h) */}
+          <section className="space-y-4">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#FAF4EF]">
+              2. Why Monthly Bank Reconciliation (BRS) &amp; Section 43B(h) Tracking Protect Your Profit
+            </h2>
+            <p className="text-xs sm:text-sm text-[#D4A373] leading-relaxed">
+              Leaving bank reconciliation until March creates two painful problems. First, payment gateways (Razorpay, Cashfree, Paytm, Stripe) settle net payouts after deducting 2% MDR + 18% GST—if you record only the net bank credit as &quot;sales&quot;, your books understate both turnover and deductible gateway fee GST. Second, under <strong>Section 43B(h)</strong> of the Income Tax Act, any unpaid invoice owed to a Micro or Small supplier (with a valid Udyam registration) aged past <strong>45 days</strong> (or 15 days without a written contract) on 31 March is disallowed as a tax expense for that year. Monthly BRS + Creditors aging catches overdue MSME bills in February while you still have time to clear them.
+            </p>
+          </section>
+
+          {/* Section 3: E-Way Bill State Limits Table */}
+          <section className="space-y-4">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#FAF4EF]">
+              3. E-Way Bill Threshold Limits (Rajasthan ₹1L / ₹2L Rule vs Major Indian States)
+            </h2>
+            <p className="text-xs sm:text-sm text-[#D4A373] leading-relaxed">
+              Before closing monthly sales reconciliation, always match <a href="https://ewaybillgst.gov.in/" target="_blank" rel="noopener noreferrer" className="text-amber-300 underline">ewaybillgst.gov.in</a> dispatches against GSTR-1. Intra-state thresholds differ significantly by state:
             </p>
             <div className="overflow-x-auto rounded-xl border border-[#3D2B1F]">
               <table className="w-full text-left text-xs sm:text-sm text-[#FAF4EF]">
@@ -241,9 +316,9 @@ export default function AccountsTcsReconciliationGuidePage() {
                     <td className="p-3 text-[#C5A880]">Excludes tobacco, pan masala, wood &amp; iron/steel items</td>
                   </tr>
                   <tr>
-                    <td className="p-3 font-bold text-amber-200">Delhi &amp; Maharashtra — Intra-State</td>
+                    <td className="p-3 font-bold text-amber-200">Delhi, Maharashtra &amp; Tamil Nadu (Intra-State)</td>
                     <td className="p-3 text-emerald-300 font-bold">₹1,00,000 (₹1 Lakh)</td>
-                    <td className="p-3 text-[#C5A880]">Movement within Delhi NCT or within Maharashtra state</td>
+                    <td className="p-3 text-[#C5A880]">Movement strictly within the same state/UT boundary</td>
                   </tr>
                   <tr>
                     <td className="p-3 font-bold text-amber-200">UP, Karnataka, Haryana, Telangana</td>
@@ -252,6 +327,12 @@ export default function AccountsTcsReconciliationGuidePage() {
                   </tr>
                 </tbody>
               </table>
+            </div>
+            <div className="flex items-start gap-2.5 p-4 rounded-xl bg-amber-950/30 border border-amber-600/30 text-xs text-[#D4A373]">
+              <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+              <p>
+                Need full SKD/CKD split-shipment rules and state-wise thresholds? Read our dedicated <Link href="/blog/state-wise-eway-bill-limit-india-rajasthan-maharashtra-skd-ckd-rules" className="text-amber-300 underline">State-Wise E-Way Bill Limit &amp; SKD/CKD Guide</Link>.
+              </p>
             </div>
           </section>
 
@@ -263,11 +344,11 @@ export default function AccountsTcsReconciliationGuidePage() {
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
               <div className="flex items-center gap-2 bg-[#160F0A] p-3 rounded-xl border border-[#3D2B1F]">
                 <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Claim 100% stuck Amazon/Flipkart GST TCS cash credits</span>
+                <span>Claim 100% stuck Amazon/Flipkart Section 52 GST TCS credits</span>
               </div>
               <div className="flex items-center gap-2 bg-[#160F0A] p-3 rounded-xl border border-[#3D2B1F]">
                 <Check className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Audit-ready Tally / Zoho Books BRS every month</span>
+                <span>Clean Tally / Zoho Books BRS + Section 43B(h) aging monthly</span>
               </div>
             </div>
             <div className="pt-2 flex flex-col sm:flex-row gap-3">
@@ -285,10 +366,27 @@ export default function AccountsTcsReconciliationGuidePage() {
             </div>
           </section>
 
+          {/* Editorial Verification Box */}
+          <section className="bg-[#18110C] border border-[#3D2B1F] rounded-2xl p-5 text-xs text-[#C5A880]">
+            <div className="flex items-start gap-3">
+              <BookOpenCheck className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
+              <div className="space-y-1">
+                <p className="font-bold text-[#FAF4EF]">Reviewed by Taxoras Compliance Research Desk (New Delhi)</p>
+                <p>
+                  TCS, Section 194-O, and E-Way Bill rules verified against{" "}
+                  <a href="https://www.cbic.gov.in/" target="_blank" rel="noopener noreferrer" className="text-amber-300 underline">cbic.gov.in</a>,{" "}
+                  <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer" className="text-amber-300 underline">gst.gov.in</a>, and{" "}
+                  <a href="https://ewaybillgst.gov.in/" target="_blank" rel="noopener noreferrer" className="text-amber-300 underline">ewaybillgst.gov.in</a>. Read our{" "}
+                  <Link href="/editorial-policy" className="text-amber-300 underline">Editorial Policy</Link>.
+                </p>
+              </div>
+            </div>
+          </section>
+
           <section className="space-y-4 pt-4 border-t border-[#3D2B1F]">
             <h2 className="text-xl sm:text-2xl font-bold text-[#FAF4EF] flex items-center gap-2">
               <HelpCircle className="w-5 h-5 text-amber-400" />
-              Frequently Asked Questions
+              Frequently Asked Questions (GST, TCS &amp; Accounts Reconciliation)
             </h2>
             <div className="space-y-3">
               {FAQS.map((faq, idx) => (

@@ -327,8 +327,13 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link href="/editorial-policy" className="hover:text-white transition-colors">
+                  Editorial &amp; Fact-Checking Policy
+                </Link>
+              </li>
+              <li>
                 <Link href="/document-security" className="hover:text-white transition-colors">
-                  Document Security & Confidentiality
+                  Document Security &amp; Confidentiality
                 </Link>
               </li>
               <li>
@@ -507,6 +512,10 @@ export const Footer: React.FC = () => {
             <span>•</span>
             <Link href="/terms" className="hover:text-white transition-colors">
               Terms
+            </Link>
+            <span>•</span>
+            <Link href="/editorial-policy" className="hover:text-white transition-colors">
+              Editorial Policy
             </Link>
             <span>•</span>
             <Link href="/refund-policy" className="hover:text-white transition-colors">

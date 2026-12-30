@@ -75,9 +75,9 @@ export default function DisclaimerPage() {
             </div>
 
             <div>
-              <h2 className="text-base font-bold text-navy mb-2">4. Informational Purpose of Website Articles</h2>
+              <h2 className="text-base font-bold text-navy mb-2">4. Informational Purpose &amp; Advertising Independence</h2>
               <p>
-                All articles, guides, and compliance timelines published on this website are provided solely for general educational purposes. They do not constitute formal tax advice or legal opinions. Taxpayers should consult with our advisory desk or their designated professional regarding their specific circumstances.
+                All articles, guides, calculators, and compliance timelines published on this website are provided solely for general educational purposes and do not constitute formal legal representation or statutory audit certification. Third-party display advertisements (such as Google AdSense) may appear on educational pages to support free public access; advertisers have zero editorial control over our compliance guides.
               </p>
             </div>
 

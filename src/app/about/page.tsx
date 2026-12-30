@@ -133,6 +133,41 @@ export default function AboutPage() {
             </div>
           </section>
 
+          {/* Editorial Standards & Transparency (YMYL E-E-A-T) */}
+          <section className="bg-white rounded-2xl border border-surface-border p-6 sm:p-8 shadow-xs space-y-4">
+            <h2 className="text-xl font-bold text-navy flex items-center gap-2">
+              <FileCheck2 className="w-5 h-5 text-brand-blue" />
+              <span>Editorial Research, Fact-Checking &amp; Independence</span>
+            </h2>
+            <p className="text-xs sm:text-sm text-text-muted leading-relaxed">
+              Every tax guide, GST fee comparison, TDS section table, and interactive calculator published on Taxoras is drafted and reviewed by our in-house <strong>Taxoras Compliance Research Desk</strong> in New Delhi against primary Indian statutory notifications from{" "}
+              <a href="https://www.cbic.gov.in/" target="_blank" rel="noopener noreferrer" className="text-brand-blue underline">CBIC</a>,{" "}
+              <a href="https://www.gst.gov.in/" target="_blank" rel="noopener noreferrer" className="text-brand-blue underline">GSTN</a>,{" "}
+              <a href="https://www.incometax.gov.in/" target="_blank" rel="noopener noreferrer" className="text-brand-blue underline">Income Tax India</a>, and{" "}
+              <a href="https://www.tdscpc.gov.in/" target="_blank" rel="noopener noreferrer" className="text-brand-blue underline">TRACES</a>.
+            </p>
+            <p className="text-xs sm:text-sm text-text-muted leading-relaxed">
+              Our educational articles remain completely independent of any advertising networks or third-party software vendors. Readers can verify our content governance, cookie disclosures, and data-handling policies across our published policy pages:
+            </p>
+            <div className="flex flex-wrap gap-2.5 pt-1 text-xs font-semibold">
+              <Link href="/editorial-policy" className="px-3.5 py-2 rounded-xl bg-slate-50 border border-surface-border text-navy hover:border-brand-blue transition-colors">
+                Editorial &amp; Fact-Checking Policy →
+              </Link>
+              <Link href="/privacy-policy" className="px-3.5 py-2 rounded-xl bg-slate-50 border border-surface-border text-navy hover:border-brand-blue transition-colors">
+                Privacy &amp; Ad Cookie Policy →
+              </Link>
+              <Link href="/document-security" className="px-3.5 py-2 rounded-xl bg-slate-50 border border-surface-border text-navy hover:border-brand-blue transition-colors">
+                Document Security →
+              </Link>
+              <Link href="/service-limitations" className="px-3.5 py-2 rounded-xl bg-slate-50 border border-surface-border text-navy hover:border-brand-blue transition-colors">
+                Service Scope &amp; Limitations →
+              </Link>
+              <Link href="/disclaimer" className="px-3.5 py-2 rounded-xl bg-slate-50 border border-surface-border text-navy hover:border-brand-blue transition-colors">
+                Legal Disclaimer →
+              </Link>
+            </div>
+          </section>
+
           {/* Professional Credentials & Regulatory Disclaimers */}
           <section className="bg-slate-50 rounded-2xl border border-surface-border p-6 sm:p-8 space-y-3 text-xs text-text-muted leading-relaxed">
             <h3 className="text-sm font-bold text-navy flex items-center gap-2">

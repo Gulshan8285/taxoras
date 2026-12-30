@@ -1,7 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { siteConfig } from "@/config/siteConfig";
+import { CookieConsent } from "@/components/common/CookieConsent";
 import "./globals.css";
+
+const adsensePublisherId = process.env.NEXT_PUBLIC_ADSENSE_PUBLISHER_ID?.trim() || "";
+const hasValidAdsenseId = /^ca-pub-\d{10,20}$/.test(adsensePublisherId);
 
 export const viewport: Viewport = {
   themeColor: "#D97706",
@@ -43,7 +47,7 @@ export const metadata: Metadata = {
     "Presumptive Taxation Section 44AD 44ADA",
     "MSME Udyam Registration Online Charges",
     "Balance Sheet Preparation for Bank Loan",
-    "GST Registration Online ₹999",
+    "GST Registration Online ₹699",
     "Small Business Accountant India",
     "GST Filing Services in Delhi Noida Gurgaon Mumbai Bangalore"
   ],
@@ -115,6 +119,7 @@ export const metadata: Metadata = {
     "geo.placename": "New Delhi",
     "geo.position": "28.6315;77.2167",
     ICBM: "28.6315, 77.2167",
+    ...(hasValidAdsenseId ? { "google-adsense-account": adsensePublisherId } : {}),
   },
 };
 
@@ -274,8 +279,23 @@ export default function RootLayout({
         {/* Preconnect for performance */}
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+        {hasValidAdsenseId && (
+          <>
+            <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
+            <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
+          </>
+        )}
       </head>
       <body className="min-h-full flex flex-col bg-surface-bg text-text-main antialiased font-sans">
+        {hasValidAdsenseId && (
+          <Script
+            id="google-adsense-script"
+            async
+            src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsensePublisherId}`}
+            crossOrigin="anonymous"
+            strategy="afterInteractive"
+          />
+        )}
         {gaMeasurementId && (
           <>
             <Script
@@ -297,6 +317,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
         {children}
+        <CookieConsent />
       </body>
     </html>
   );
